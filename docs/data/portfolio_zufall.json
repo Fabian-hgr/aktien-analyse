@@ -2,267 +2,8 @@
  "name": "zufall",
  "label": "Depot Zufall",
  "start_capital": 100000.0,
- "cash": 57013.39968917451,
+ "cash": 64967.507997645786,
  "positions": [
-  {
-   "symbol": "LRCX",
-   "name": "Lam Research",
-   "sector": "Technologie",
-   "score": 0.5979,
-   "target": 364.16,
-   "stop": 277.13,
-   "atr_at_entry": 19.75893430094444,
-   "ziel_atr": 2.72,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.3439,
-   "basis_erwartung_r": 0.1452,
-   "score_components": {
-    "trend": 0.341,
-    "setup": 0.888,
-    "volumen": 0.018,
-    "qualitaet": 0.974,
-    "bewertung": 0.352,
-    "analysten": 0.825
-   },
-   "target_methods": {
-    "atr": 352.27,
-    "struktur": 377.76
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-25",
-   "shares": 3.15526,
-   "entry_price": 316.7983,
-   "entry_date": "2026-08-25",
-   "entry_open": 316.64,
-   "days_held": 8,
-   "mfe_price": 321.875,
-   "mae_price": 278.17
-  },
-  {
-   "symbol": "KMI",
-   "name": "Kinder Morgan",
-   "sector": "Energie",
-   "score": 0.4328,
-   "target": 32.75,
-   "stop": 29.96,
-   "atr_at_entry": 0.7287417033280091,
-   "ziel_atr": 2.4,
-   "stop_atr": 1.43,
-   "basis_p_ziel": 0.3984,
-   "basis_erwartung_r": 0.2549,
-   "score_components": {
-    "trend": 0.279,
-    "setup": 0.625,
-    "volumen": 0.335,
-    "qualitaet": 0.544,
-    "bewertung": 0.027,
-    "analysten": 0.67
-   },
-   "target_methods": {
-    "atr": 32.6,
-    "struktur": 33.05
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-25",
-   "shares": 32.610222,
-   "entry_price": 30.6503,
-   "entry_date": "2026-08-25",
-   "entry_open": 30.635,
-   "days_held": 8,
-   "mfe_price": 32.69,
-   "mae_price": 30.635
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "sector": "Technologie",
-   "score": 0.3917,
-   "target": 276.45,
-   "stop": 199.04,
-   "atr_at_entry": 18.007252509537974,
-   "ziel_atr": 2.62,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.3573,
-   "basis_erwartung_r": 0.1389,
-   "score_components": {
-    "trend": 0.888,
-    "setup": 1.0,
-    "volumen": 0.02,
-    "qualitaet": 0.837,
-    "bewertung": 0.25,
-    "analysten": 0.718
-   },
-   "target_methods": {
-    "atr": 267.52,
-    "struktur": 290.75
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-25",
-   "shares": 4.22188,
-   "entry_price": 236.7683,
-   "entry_date": "2026-08-25",
-   "entry_open": 236.65,
-   "days_held": 8,
-   "mfe_price": 246.645,
-   "mae_price": 200.67
-  },
-  {
-   "symbol": "CINF",
-   "name": "Cincinnati Financial",
-   "sector": "Finanzen",
-   "score": 0.5441,
-   "target": 179.3,
-   "stop": 167.72,
-   "atr_at_entry": 2.8972956223060713,
-   "ziel_atr": 2.39,
-   "stop_atr": 1.61,
-   "basis_p_ziel": 0.3685,
-   "basis_erwartung_r": 0.1308,
-   "score_components": {
-    "trend": 0.479,
-    "setup": 0.891,
-    "volumen": 0.278,
-    "qualitaet": 0.897,
-    "bewertung": 0.119,
-    "analysten": 0.393
-   },
-   "target_methods": {
-    "atr": 178.22,
-    "struktur": 181.21
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-27",
-   "shares": 5.811701,
-   "entry_price": 171.6258,
-   "entry_date": "2026-09-01",
-   "entry_open": 171.54,
-   "days_held": 7,
-   "mfe_price": 174.97,
-   "mae_price": 168.045
-  },
-  {
-   "symbol": "ELV",
-   "name": "Elevance Health",
-   "sector": "Gesundheit",
-   "score": 0.6067,
-   "target": 429.26,
-   "stop": 387.41,
-   "atr_at_entry": 9.4604003012878,
-   "ziel_atr": 2.82,
-   "stop_atr": 1.6,
-   "basis_p_ziel": 0.2972,
-   "basis_erwartung_r": 0.1342,
-   "score_components": {
-    "trend": 0.763,
-    "setup": 1.0,
-    "volumen": 0.139,
-    "qualitaet": 0.289,
-    "bewertung": 0.646,
-    "analysten": 0.608
-   },
-   "target_methods": {
-    "atr": 421.73,
-    "struktur": 432.02
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-27",
-   "shares": 2.51137,
-   "entry_price": 397.1385,
-   "entry_date": "2026-09-01",
-   "entry_open": 396.94,
-   "days_held": 7,
-   "mfe_price": 421.56,
-   "mae_price": 391.4
-  },
-  {
-   "symbol": "JBHT",
-   "name": "J.B. Hunt",
-   "sector": "Industrie",
-   "score": 0.4327,
-   "target": 284.23,
-   "stop": 250.65,
-   "atr_at_entry": 7.874527520338118,
-   "ziel_atr": 2.64,
-   "stop_atr": 1.63,
-   "basis_p_ziel": 0.3423,
-   "basis_erwartung_r": 0.1467,
-   "score_components": {
-    "trend": 0.343,
-    "setup": 0.611,
-    "volumen": 0.0,
-    "qualitaet": 0.571,
-    "bewertung": 0.195,
-    "analysten": 0.684
-   },
-   "target_methods": {
-    "atr": 280.05,
-    "struktur": 289.04
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-27",
-   "shares": 3.809211,
-   "entry_price": 261.9009,
-   "entry_date": "2026-09-01",
-   "entry_open": 261.77,
-   "days_held": 7,
-   "mfe_price": 276.16,
-   "mae_price": 254.865
-  },
-  {
-   "symbol": "INTC",
-   "name": "Intel",
-   "sector": "Technologie",
-   "score": 0.3948,
-   "target": 107.73,
-   "stop": 82.33,
-   "atr_at_entry": 5.763980582790991,
-   "ziel_atr": 2.72,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.3439,
-   "basis_erwartung_r": 0.1452,
-   "score_components": {
-    "trend": 0.283,
-    "setup": 0.805,
-    "volumen": 0.056,
-    "qualitaet": 0.411,
-    "bewertung": 0.228,
-    "analysten": 0.739
-   },
-   "target_methods": {
-    "atr": 104.26,
-    "struktur": 111.69
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-28",
-   "shares": 11.472687,
-   "entry_price": 86.9284,
-   "entry_date": "2026-09-01",
-   "entry_open": 86.885,
-   "days_held": 7,
-   "mfe_price": 106.685,
-   "mae_price": 85.74
-  },
   {
    "symbol": "VMRK",
    "name": "Vivmark Residential",
@@ -296,231 +37,9 @@
    "entry_price": 65.0825,
    "entry_date": "2026-09-01",
    "entry_open": 65.05,
-   "days_held": 7,
+   "days_held": 8,
    "mfe_price": 66.34,
-   "mae_price": 64.275
-  },
-  {
-   "symbol": "ATO",
-   "name": "Atmos Energy",
-   "sector": "Versorger",
-   "score": 0.3849,
-   "target": 173.07,
-   "stop": 163.29,
-   "atr_at_entry": 2.437492848288279,
-   "ziel_atr": 2.45,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.3318,
-   "basis_erwartung_r": 0.104,
-   "score_components": {
-    "trend": 0.115,
-    "setup": 0.602,
-    "volumen": 0.227,
-    "qualitaet": 0.575,
-    "bewertung": 0.373,
-    "analysten": 0.451
-   },
-   "target_methods": {
-    "atr": 171.83,
-    "struktur": 174.15
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-28",
-   "shares": 5.947456,
-   "entry_price": 167.6438,
-   "entry_date": "2026-09-01",
-   "entry_open": 167.56,
-   "days_held": 7,
-   "mfe_price": 169.295,
-   "mae_price": 164.735
-  },
-  {
-   "symbol": "CAT",
-   "name": "Caterpillar Inc.",
-   "sector": "Industrie",
-   "score": 0.4759,
-   "target": 880.16,
-   "stop": 751.65,
-   "atr_at_entry": 29.604864559880188,
-   "ziel_atr": 2.72,
-   "stop_atr": 1.62,
-   "basis_p_ziel": 0.33,
-   "basis_erwartung_r": 0.1485,
-   "score_components": {
-    "trend": 0.256,
-    "setup": 0.554,
-    "volumen": 0.128,
-    "qualitaet": 0.68,
-    "bewertung": 0.346,
-    "analysten": 0.806
-   },
-   "target_methods": {
-    "atr": 861.99,
-    "struktur": 895.71
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-31",
-   "shares": 1.268494,
-   "entry_price": 786.0128,
-   "entry_date": "2026-09-01",
-   "entry_open": 785.62,
-   "days_held": 7,
-   "mfe_price": 830.13,
-   "mae_price": 772.0
-  },
-  {
-   "symbol": "GL",
-   "name": "Globe Life",
-   "sector": "Finanzen",
-   "score": 0.557,
-   "target": 181.56,
-   "stop": 167.81,
-   "atr_at_entry": 3.1229704513425633,
-   "ziel_atr": 2.79,
-   "stop_atr": 1.61,
-   "basis_p_ziel": 0.3038,
-   "basis_erwartung_r": 0.1408,
-   "score_components": {
-    "trend": 0.699,
-    "setup": 0.617,
-    "volumen": 0.071,
-    "qualitaet": 0.658,
-    "bewertung": 0.658,
-    "analysten": 0.464
-   },
-   "target_methods": {
-    "atr": 179.13,
-    "struktur": 182.36
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-31",
-   "shares": 5.753602,
-   "entry_price": 173.2766,
-   "entry_date": "2026-09-01",
-   "entry_open": 173.19,
-   "days_held": 7,
-   "mfe_price": 176.45,
-   "mae_price": 169.4
-  },
-  {
-   "symbol": "OXY",
-   "name": "Occidental Petroleum",
-   "sector": "Energie",
-   "score": 0.6904,
-   "target": 62.25,
-   "stop": 56.99,
-   "atr_at_entry": 1.4737600783290072,
-   "ziel_atr": 2.14,
-   "stop_atr": 1.43,
-   "basis_p_ziel": 0.4419,
-   "basis_erwartung_r": 0.2406,
-   "score_components": {
-    "trend": 0.82,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.779,
-    "bewertung": 0.591,
-    "analysten": 0.646
-   },
-   "target_methods": {
-    "atr": 62.33,
-    "struktur": 62.14
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-31",
-   "shares": 16.305745,
-   "entry_price": 61.1005,
-   "entry_date": "2026-09-01",
-   "entry_open": 61.07,
-   "days_held": 7,
-   "mfe_price": 62.195,
-   "mae_price": 59.35
-  },
-  {
-   "symbol": "RSG",
-   "name": "Republic Services",
-   "sector": "Industrie",
-   "score": 0.6195,
-   "target": 228.58,
-   "stop": 216.2,
-   "atr_at_entry": 3.621190613146244,
-   "ziel_atr": 1.8,
-   "stop_atr": 1.62,
-   "basis_p_ziel": 0.4777,
-   "basis_erwartung_r": 0.0997,
-   "score_components": {
-    "trend": 0.913,
-    "setup": 0.943,
-    "volumen": 0.242,
-    "qualitaet": 0.472,
-    "bewertung": 0.151,
-    "analysten": 0.615
-   },
-   "target_methods": {
-    "atr": 229.69,
-    "struktur": 228.07
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-08-31",
-   "shares": 4.447468,
-   "entry_price": 223.9619,
-   "entry_date": "2026-09-01",
-   "entry_open": 223.85,
-   "days_held": 7,
-   "mfe_price": 225.6,
-   "mae_price": 219.79
-  },
-  {
-   "symbol": "EXC",
-   "name": "Exelon",
-   "sector": "Versorger",
-   "score": 0.3518,
-   "target": 45.95,
-   "stop": 42.4,
-   "atr_at_entry": 0.8497738329363249,
-   "ziel_atr": 2.63,
-   "stop_atr": 1.55,
-   "basis_p_ziel": 0.3024,
-   "basis_erwartung_r": 0.1012,
-   "score_components": {
-    "trend": 0.152,
-    "setup": 0.517,
-    "volumen": 0.241,
-    "qualitaet": 0.361,
-    "bewertung": 0.408,
-    "analysten": 0.48
-   },
-   "target_methods": {
-    "atr": 45.36,
-    "struktur": 46.17
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-01",
-   "shares": 22.662996,
-   "entry_price": 43.942,
-   "entry_date": "2026-09-01",
-   "entry_open": 43.92,
-   "days_held": 7,
-   "mfe_price": 44.58,
-   "mae_price": 43.22
+   "mae_price": 64.16
   },
   {
    "symbol": "IBM",
@@ -555,83 +74,9 @@
    "entry_price": 230.8254,
    "entry_date": "2026-09-01",
    "entry_open": 230.71,
-   "days_held": 7,
-   "mfe_price": 242.21,
+   "days_held": 8,
+   "mfe_price": 250.76,
    "mae_price": 229.16
-  },
-  {
-   "symbol": "EVRG",
-   "name": "Evergy",
-   "sector": "Versorger",
-   "score": 0.4448,
-   "target": 84.13,
-   "stop": 79.08,
-   "atr_at_entry": 1.2516584321813105,
-   "ziel_atr": 2.48,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.3253,
-   "basis_erwartung_r": 0.0993,
-   "score_components": {
-    "trend": 0.37,
-    "setup": 0.594,
-    "volumen": 0.38,
-    "qualitaet": 0.375,
-    "bewertung": 0.352,
-    "analysten": 0.57
-   },
-   "target_methods": {
-    "atr": 83.45,
-    "struktur": 84.64
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-01",
-   "shares": 12.220482,
-   "entry_price": 81.4907,
-   "entry_date": "2026-09-01",
-   "entry_open": 81.45,
-   "days_held": 7,
-   "mfe_price": 82.59,
-   "mae_price": 80.5
-  },
-  {
-   "symbol": "CFG",
-   "name": "Citizens Financial Group",
-   "sector": "Finanzen",
-   "score": 0.6277,
-   "target": 72.6,
-   "stop": 66.77,
-   "atr_at_entry": 1.3146766079133374,
-   "ziel_atr": 2.82,
-   "stop_atr": 1.61,
-   "basis_p_ziel": 0.2989,
-   "basis_erwartung_r": 0.1418,
-   "score_components": {
-    "trend": 0.705,
-    "setup": 0.552,
-    "volumen": 0.577,
-    "qualitaet": 0.621,
-    "bewertung": 0.584,
-    "analysten": 0.671
-   },
-   "target_methods": {
-    "atr": 71.53,
-    "struktur": 72.89
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-01",
-   "shares": 14.491719,
-   "entry_price": 68.7193,
-   "entry_date": "2026-09-01",
-   "entry_open": 68.685,
-   "days_held": 7,
-   "mfe_price": 71.18,
-   "mae_price": 67.69
   },
   {
    "symbol": "COP",
@@ -666,8 +111,8 @@
    "entry_price": 135.0775,
    "entry_date": "2026-09-02",
    "entry_open": 135.01,
-   "days_held": 6,
-   "mfe_price": 138.76,
+   "days_held": 7,
+   "mfe_price": 142.69,
    "mae_price": 132.68
   },
   {
@@ -703,46 +148,9 @@
    "entry_price": 77.0185,
    "entry_date": "2026-09-02",
    "entry_open": 76.98,
-   "days_held": 6,
+   "days_held": 7,
    "mfe_price": 84.55,
    "mae_price": 76.98
-  },
-  {
-   "symbol": "USB",
-   "name": "U.S. Bancorp",
-   "sector": "Finanzen",
-   "score": 0.5764,
-   "target": 64.11,
-   "stop": 59.54,
-   "atr_at_entry": 1.0346140959464993,
-   "ziel_atr": 2.8,
-   "stop_atr": 1.61,
-   "basis_p_ziel": 0.3021,
-   "basis_erwartung_r": 0.1411,
-   "score_components": {
-    "trend": 0.692,
-    "setup": 0.543,
-    "volumen": 0.26,
-    "qualitaet": 0.631,
-    "bewertung": 0.495,
-    "analysten": 0.667
-   },
-   "target_methods": {
-    "atr": 63.29,
-    "struktur": 64.36
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-02",
-   "shares": 16.131694,
-   "entry_price": 61.7409,
-   "entry_date": "2026-09-02",
-   "entry_open": 61.71,
-   "days_held": 6,
-   "mfe_price": 63.705,
-   "mae_price": 61.53
   },
   {
    "symbol": "ECHO",
@@ -777,120 +185,9 @@
    "entry_price": 87.5337,
    "entry_date": "2026-09-03",
    "entry_open": 87.49,
-   "days_held": 5,
+   "days_held": 6,
    "mfe_price": 94.84,
    "mae_price": 87.095
-  },
-  {
-   "symbol": "VRSN",
-   "name": "Verisign",
-   "sector": "Technologie",
-   "score": 0.6353,
-   "target": 303.05,
-   "stop": 278.68,
-   "atr_at_entry": 6.989257351127629,
-   "ziel_atr": 1.83,
-   "stop_atr": 1.66,
-   "basis_p_ziel": 0.476,
-   "basis_erwartung_r": 0.0948,
-   "score_components": {
-    "trend": 0.755,
-    "setup": 0.941,
-    "volumen": 0.709,
-    "qualitaet": 0.712,
-    "bewertung": 0.181,
-    "analysten": 0.346
-   },
-   "target_methods": {
-    "atr": 305.13,
-    "struktur": 301.79
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-03",
-   "shares": 3.399399,
-   "entry_price": 294.0419,
-   "entry_date": "2026-09-03",
-   "entry_open": 293.895,
-   "days_held": 5,
-   "mfe_price": 295.38,
-   "mae_price": 280.17
-  },
-  {
-   "symbol": "FAST",
-   "name": "Fastenal",
-   "sector": "Industrie",
-   "score": 0.4775,
-   "target": 50.44,
-   "stop": 46.29,
-   "atr_at_entry": 1.020684275905207,
-   "ziel_atr": 2.44,
-   "stop_atr": 1.63,
-   "basis_p_ziel": 0.3708,
-   "basis_erwartung_r": 0.1358,
-   "score_components": {
-    "trend": 0.627,
-    "setup": 0.563,
-    "volumen": 0.346,
-    "qualitaet": 0.791,
-    "bewertung": 0.0,
-    "analysten": 0.286
-   },
-   "target_methods": {
-    "atr": 50.1,
-    "struktur": 51.26
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-03",
-   "shares": 20.678403,
-   "entry_price": 48.3442,
-   "entry_date": "2026-09-03",
-   "entry_open": 48.32,
-   "days_held": 5,
-   "mfe_price": 50.42,
-   "mae_price": 47.83
-  },
-  {
-   "symbol": "JBL",
-   "name": "Jabil",
-   "sector": "Technologie",
-   "score": 0.6059,
-   "target": 343.29,
-   "stop": 285.7,
-   "atr_at_entry": 12.219338591787334,
-   "ziel_atr": 3.05,
-   "stop_atr": 1.66,
-   "basis_p_ziel": 0.3033,
-   "basis_erwartung_r": 0.1733,
-   "score_components": {
-    "trend": 0.316,
-    "setup": 0.629,
-    "volumen": 1.0,
-    "qualitaet": 0.421,
-    "bewertung": 0.677,
-    "analysten": 0.844
-   },
-   "target_methods": {
-    "atr": 331.95,
-    "struktur": 347.72
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-04",
-   "shares": 3.226161,
-   "entry_price": 309.7098,
-   "entry_date": "2026-09-04",
-   "entry_open": 309.555,
-   "days_held": 4,
-   "mfe_price": 315.38,
-   "mae_price": 302.315
   },
   {
    "symbol": "AVGO",
@@ -925,83 +222,9 @@
    "entry_price": 360.17,
    "entry_date": "2026-09-04",
    "entry_open": 359.99,
-   "days_held": 4,
+   "days_held": 5,
    "mfe_price": 372.68,
-   "mae_price": 353.74
-  },
-  {
-   "symbol": "MTB",
-   "name": "M&T Bank",
-   "sector": "Finanzen",
-   "score": 0.5754,
-   "target": 250.72,
-   "stop": 233.52,
-   "atr_at_entry": 3.97715237098469,
-   "ziel_atr": 2.71,
-   "stop_atr": 1.61,
-   "basis_p_ziel": 0.3162,
-   "basis_erwartung_r": 0.1386,
-   "score_components": {
-    "trend": 0.692,
-    "setup": 0.941,
-    "volumen": 0.0,
-    "qualitaet": 0.563,
-    "bewertung": 0.619,
-    "analysten": 0.42
-   },
-   "target_methods": {
-    "atr": 247.94,
-    "struktur": 252.05
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-04",
-   "shares": 4.16303,
-   "entry_price": 240.06,
-   "entry_date": "2026-09-04",
-   "entry_open": 239.94,
-   "days_held": 4,
-   "mfe_price": 242.76,
-   "mae_price": 235.65
-  },
-  {
-   "symbol": "IEX",
-   "name": "IDEX Corporation",
-   "sector": "Industrie",
-   "score": 0.518,
-   "target": 235.31,
-   "stop": 215.91,
-   "atr_at_entry": 4.509220712204333,
-   "ziel_atr": 2.68,
-   "stop_atr": 1.62,
-   "basis_p_ziel": 0.3354,
-   "basis_erwartung_r": 0.1469,
-   "score_components": {
-    "trend": 0.626,
-    "setup": 0.56,
-    "volumen": 0.244,
-    "qualitaet": 0.511,
-    "bewertung": 0.402,
-    "analysten": 0.599
-   },
-   "target_methods": {
-    "atr": 232.71,
-    "struktur": 237.85
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-04",
-   "shares": 4.482677,
-   "entry_price": 222.9414,
-   "entry_date": "2026-09-04",
-   "entry_open": 222.83,
-   "days_held": 4,
-   "mfe_price": 226.695,
-   "mae_price": 219.79
+   "mae_price": 335.01
   },
   {
    "symbol": "RTX",
@@ -1036,120 +259,9 @@
    "entry_price": 199.4797,
    "entry_date": "2026-09-08",
    "entry_open": 199.38,
-   "days_held": 3,
-   "mfe_price": 201.52,
+   "days_held": 4,
+   "mfe_price": 204.575,
    "mae_price": 196.725
-  },
-  {
-   "symbol": "LYB",
-   "name": "LyondellBasell",
-   "sector": "Grundstoffe",
-   "score": 0.586,
-   "target": 68.61,
-   "stop": 60.13,
-   "atr_at_entry": 2.062623674114984,
-   "ziel_atr": 2.47,
-   "stop_atr": 1.64,
-   "basis_p_ziel": 0.3689,
-   "basis_erwartung_r": 0.134,
-   "score_components": {
-    "trend": 0.752,
-    "setup": 0.982,
-    "volumen": 0.217,
-    "qualitaet": 0.3,
-    "bewertung": 0.716,
-    "analysten": 0.414
-   },
-   "target_methods": {
-    "atr": 67.79,
-    "struktur": 68.41
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-08",
-   "shares": 15.392537,
-   "entry_price": 64.6923,
-   "entry_date": "2026-09-08",
-   "entry_open": 64.66,
-   "days_held": 3,
-   "mfe_price": 66.1,
-   "mae_price": 63.91
-  },
-  {
-   "symbol": "NI",
-   "name": "NiSource",
-   "sector": "Versorger",
-   "score": 0.4016,
-   "target": 43.24,
-   "stop": 40.24,
-   "atr_at_entry": 0.7445596406589813,
-   "ziel_atr": 2.47,
-   "stop_atr": 1.55,
-   "basis_p_ziel": 0.3234,
-   "basis_erwartung_r": 0.0974,
-   "score_components": {
-    "trend": 0.177,
-    "setup": 0.747,
-    "volumen": 0.0,
-    "qualitaet": 0.356,
-    "bewertung": 0.355,
-    "analysten": 0.7
-   },
-   "target_methods": {
-    "atr": 42.82,
-    "struktur": 43.53
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-08",
-   "shares": 23.969534,
-   "entry_price": 41.5308,
-   "entry_date": "2026-09-08",
-   "entry_open": 41.51,
-   "days_held": 3,
-   "mfe_price": 42.17,
-   "mae_price": 41.36
-  },
-  {
-   "symbol": "IVZ",
-   "name": "Invesco",
-   "sector": "Finanzen",
-   "score": 0.5972,
-   "target": 35.5,
-   "stop": 31.64,
-   "atr_at_entry": 0.8904416942591725,
-   "ziel_atr": 2.74,
-   "stop_atr": 1.6,
-   "basis_p_ziel": 0.3093,
-   "basis_erwartung_r": 0.1379,
-   "score_components": {
-    "trend": 0.921,
-    "setup": 0.773,
-    "volumen": 0.125,
-    "qualitaet": 0.403,
-    "bewertung": 0.775,
-    "analysten": 0.38
-   },
-   "target_methods": {
-    "atr": 34.83,
-    "struktur": 35.75
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-09-08",
-   "shares": 30.17188,
-   "entry_price": 32.9965,
-   "entry_date": "2026-09-08",
-   "entry_open": 32.98,
-   "days_held": 3,
-   "mfe_price": 33.11,
-   "mae_price": 31.7
   },
   {
    "symbol": "CDNS",
@@ -1184,120 +296,9 @@
    "entry_price": 283.9319,
    "entry_date": "2026-09-09",
    "entry_open": 283.79,
-   "days_held": 2,
-   "mfe_price": 288.68,
+   "days_held": 3,
+   "mfe_price": 311.38,
    "mae_price": 281.91
-  },
-  {
-   "symbol": "DG",
-   "name": "Dollar General",
-   "sector": "Konsum defensiv",
-   "score": 0.6016,
-   "target": 134.96,
-   "stop": 121.23,
-   "atr_at_entry": 3.9700935594721183,
-   "ziel_atr": 1.76,
-   "stop_atr": 1.7,
-   "basis_p_ziel": 0.4723,
-   "basis_erwartung_r": 0.064,
-   "score_components": {
-    "trend": 0.879,
-    "setup": 0.912,
-    "volumen": 0.133,
-    "qualitaet": 0.343,
-    "bewertung": 0.442,
-    "analysten": 0.587
-   },
-   "target_methods": {
-    "atr": 135.79,
-    "struktur": 133.82
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-09",
-   "shares": 7.765877,
-   "entry_price": 127.8389,
-   "entry_date": "2026-09-09",
-   "entry_open": 127.775,
-   "days_held": 2,
-   "mfe_price": 127.87,
-   "mae_price": 122.41
-  },
-  {
-   "symbol": "EOG",
-   "name": "EOG Resources",
-   "sector": "Energie",
-   "score": 0.7056,
-   "target": 154.01,
-   "stop": 140.69,
-   "atr_at_entry": 3.286739246721358,
-   "ziel_atr": 2.62,
-   "stop_atr": 1.43,
-   "basis_p_ziel": 0.3606,
-   "basis_erwartung_r": 0.2559,
-   "score_components": {
-    "trend": 0.766,
-    "setup": 0.989,
-    "volumen": 0.0,
-    "qualitaet": 0.904,
-    "bewertung": 0.685,
-    "analysten": 0.611
-   },
-   "target_methods": {
-    "atr": 152.63,
-    "struktur": 153.54
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-09",
-   "shares": 6.724145,
-   "entry_price": 147.5687,
-   "entry_date": "2026-09-09",
-   "entry_open": 147.495,
-   "days_held": 2,
-   "mfe_price": 148.85,
-   "mae_price": 144.39
-  },
-  {
-   "symbol": "NEM",
-   "name": "Newmont",
-   "sector": "Grundstoffe",
-   "score": 0.7172,
-   "target": 136.24,
-   "stop": 119.9,
-   "atr_at_entry": 4.357904235198425,
-   "ziel_atr": 2.11,
-   "stop_atr": 1.64,
-   "basis_p_ziel": 0.4256,
-   "basis_erwartung_r": 0.1147,
-   "score_components": {
-    "trend": 0.975,
-    "setup": 0.97,
-    "volumen": 0.204,
-    "qualitaet": 0.864,
-    "bewertung": 0.427,
-    "analysten": 0.498
-   },
-   "target_methods": {
-    "atr": 136.07,
-    "struktur": 134.99
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-09",
-   "shares": 7.696853,
-   "entry_price": 128.9144,
-   "entry_date": "2026-09-09",
-   "entry_open": 128.85,
-   "days_held": 2,
-   "mfe_price": 130.47,
-   "mae_price": 123.89
   },
   {
    "symbol": "J",
@@ -1332,46 +333,9 @@
    "entry_price": 143.1816,
    "entry_date": "2026-09-09",
    "entry_open": 143.11,
-   "days_held": 2,
-   "mfe_price": 143.635,
+   "days_held": 3,
+   "mfe_price": 152.15,
    "mae_price": 140.26
-  },
-  {
-   "symbol": "TPL",
-   "name": "Texas Pacific Land Corporation",
-   "sector": "Energie",
-   "score": 0.5258,
-   "target": 413.85,
-   "stop": 353.57,
-   "atr_at_entry": 13.658827790619322,
-   "ziel_atr": 2.98,
-   "stop_atr": 1.43,
-   "basis_p_ziel": 0.3041,
-   "basis_erwartung_r": 0.2671,
-   "score_components": {
-    "trend": 0.108,
-    "setup": 1.0,
-    "volumen": 0.466,
-    "qualitaet": 0.999,
-    "bewertung": 0.0,
-    "analysten": 0.488
-   },
-   "target_methods": {
-    "atr": 403.21,
-    "struktur": 417.74
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-10",
-   "shares": 2.647526,
-   "entry_price": 373.5767,
-   "entry_date": "2026-09-10",
-   "entry_open": 373.39,
-   "days_held": 1,
-   "mfe_price": 373.48,
-   "mae_price": 365.53
   },
   {
    "symbol": "GE",
@@ -1406,46 +370,9 @@
    "entry_price": 322.8864,
    "entry_date": "2026-09-10",
    "entry_open": 322.725,
-   "days_held": 1,
-   "mfe_price": 327.47,
+   "days_held": 2,
+   "mfe_price": 341.8,
    "mae_price": 321.88
-  },
-  {
-   "symbol": "PPL",
-   "name": "PPL Corporation",
-   "sector": "Versorger",
-   "score": 0.4206,
-   "target": 35.77,
-   "stop": 33.36,
-   "atr_at_entry": 0.5847618355996048,
-   "ziel_atr": 2.56,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.3106,
-   "basis_erwartung_r": 0.0983,
-   "score_components": {
-    "trend": 0.095,
-    "setup": 0.743,
-    "volumen": 0.062,
-    "qualitaet": 0.366,
-    "bewertung": 0.584,
-    "analysten": 0.684
-   },
-   "target_methods": {
-    "atr": 35.39,
-    "struktur": 35.94
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-10",
-   "shares": 28.757623,
-   "entry_price": 34.3872,
-   "entry_date": "2026-09-10",
-   "entry_open": 34.37,
-   "days_held": 1,
-   "mfe_price": 34.445,
-   "mae_price": 34.15
   },
   {
    "symbol": "TMUS",
@@ -1480,116 +407,9 @@
    "entry_price": 178.7293,
    "entry_date": "2026-09-10",
    "entry_open": 178.64,
-   "days_held": 1,
+   "days_held": 2,
    "mfe_price": 179.21,
-   "mae_price": 174.74
-  },
-  {
-   "symbol": "HAS",
-   "name": "Hasbro",
-   "sector": "Konsum zyklisch",
-   "score": 0.6667,
-   "target": 94.66,
-   "stop": 85.49,
-   "atr_at_entry": 2.010736238400505,
-   "ziel_atr": 2.84,
-   "stop_atr": 1.72,
-   "basis_p_ziel": 0.2943,
-   "basis_erwartung_r": 0.0833,
-   "score_components": {
-    "trend": 0.633,
-    "setup": 0.546,
-    "volumen": 0.863,
-    "qualitaet": 0.618,
-    "bewertung": 0.57,
-    "analysten": 0.819
-   },
-   "target_methods": {
-    "atr": 92.85,
-    "struktur": 95.06
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-10",
-   "shares": 11.230887,
-   "entry_price": 88.039,
-   "entry_date": "2026-09-10",
-   "entry_open": 87.995,
-   "days_held": 1,
-   "mfe_price": 90.16,
-   "mae_price": 87.995
-  },
-  {
-   "symbol": "AAPL",
-   "name": "Apple Inc.",
-   "sector": "Technologie",
-   "score": 0.719,
-   "target": 334.53,
-   "stop": 302.72,
-   "atr_at_entry": 7.575564872226613,
-   "ziel_atr": 2.52,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.3664,
-   "basis_erwartung_r": 0.131,
-   "score_components": {
-    "trend": 0.819,
-    "setup": 0.949,
-    "volumen": 1.0,
-    "qualitaet": 0.866,
-    "bewertung": 0.0,
-    "analysten": 0.499
-   },
-   "target_methods": {
-    "atr": 331.32,
-    "struktur": 341.09
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-09-10",
-   "shares": 3.120659,
-   "entry_price": 316.9184,
-   "entry_date": "2026-09-10",
-   "entry_open": 316.76,
-   "days_held": 1,
-   "mfe_price": 326.66,
-   "mae_price": 316.635
-  }
- ],
- "pending": [
-  {
-   "symbol": "TDY",
-   "name": "Teledyne Technologies",
-   "sector": "Technologie",
-   "score": 0.6742,
-   "target": 669.25,
-   "stop": 592.6,
-   "atr_at_entry": 18.29449966173633,
-   "ziel_atr": 2.57,
-   "stop_atr": 1.62,
-   "basis_p_ziel": 0.3602,
-   "basis_erwartung_r": 0.152,
-   "score_components": {
-    "trend": 0.424,
-    "setup": 0.867,
-    "volumen": 0.0,
-    "qualitaet": 0.539,
-    "bewertung": 0.322,
-    "analysten": 0.733
-   },
-   "target_methods": {
-    "atr": 661.2,
-    "struktur": 678.83
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "gestresst"
-   },
-   "order_date": "2026-11-25",
-   "tries": 2
+   "mae_price": 170.585
   },
   {
    "symbol": "COST",
@@ -1620,7 +440,13 @@
     "vix_level": "gestresst"
    },
    "order_date": "2026-11-25",
-   "tries": 2
+   "shares": 0.902681,
+   "entry_price": 1084.3819,
+   "entry_date": "2026-12-02",
+   "entry_open": 1083.84,
+   "days_held": 1,
+   "mfe_price": 1090.64,
+   "mae_price": 1080.03
   },
   {
    "symbol": "HD",
@@ -1651,7 +477,13 @@
     "vix_level": "gestresst"
    },
    "order_date": "2026-11-25",
-   "tries": 2
+   "shares": 2.744867,
+   "entry_price": 356.6182,
+   "entry_date": "2026-12-02",
+   "entry_open": 356.44,
+   "days_held": 1,
+   "mfe_price": 358.29,
+   "mae_price": 354.575
   },
   {
    "symbol": "NBIS",
@@ -1682,7 +514,13 @@
     "vix_level": "gestresst"
    },
    "order_date": "2026-11-25",
-   "tries": 2
+   "shares": 9.841855,
+   "entry_price": 99.4597,
+   "entry_date": "2026-12-02",
+   "entry_open": 99.41,
+   "days_held": 1,
+   "mfe_price": 105.2,
+   "mae_price": 98.46
   },
   {
    "symbol": "IBKR",
@@ -1713,7 +551,13 @@
     "vix_level": "gestresst"
    },
    "order_date": "2026-11-25",
-   "tries": 2
+   "shares": 13.116971,
+   "entry_price": 74.6473,
+   "entry_date": "2026-12-02",
+   "entry_open": 74.61,
+   "days_held": 1,
+   "mfe_price": 77.61,
+   "mae_price": 74.61
   },
   {
    "symbol": "IFF",
@@ -1744,7 +588,13 @@
     "vix_level": "gestresst"
    },
    "order_date": "2026-11-25",
-   "tries": 2
+   "shares": 11.676798,
+   "entry_price": 83.8819,
+   "entry_date": "2026-12-02",
+   "entry_open": 83.84,
+   "days_held": 1,
+   "mfe_price": 85.15,
+   "mae_price": 83.64
   },
   {
    "symbol": "SOLV",
@@ -1775,7 +625,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-11-27",
-   "tries": 1
+   "shares": 11.496514,
+   "entry_price": 85.2026,
+   "entry_date": "2026-12-02",
+   "entry_open": 85.16,
+   "days_held": 1,
+   "mfe_price": 85.67,
+   "mae_price": 84.645
   },
   {
    "symbol": "TXN",
@@ -1806,7 +662,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-11-27",
-   "tries": 1
+   "shares": 3.362903,
+   "entry_price": 291.2906,
+   "entry_date": "2026-12-02",
+   "entry_open": 291.145,
+   "days_held": 1,
+   "mfe_price": 292.39,
+   "mae_price": 283.97
   },
   {
    "symbol": "WM",
@@ -1837,7 +699,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-11-27",
-   "tries": 1
+   "shares": 4.013978,
+   "entry_price": 244.0019,
+   "entry_date": "2026-12-02",
+   "entry_open": 243.88,
+   "days_held": 1,
+   "mfe_price": 245.57,
+   "mae_price": 243.09
   },
   {
    "symbol": "DIS",
@@ -1868,7 +736,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-11-27",
-   "tries": 1
+   "shares": 7.4894,
+   "entry_price": 130.7804,
+   "entry_date": "2026-12-02",
+   "entry_open": 130.715,
+   "days_held": 1,
+   "mfe_price": 130.8,
+   "mae_price": 129.4
   },
   {
    "symbol": "SYY",
@@ -1899,38 +773,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-11-27",
-   "tries": 1
-  },
-  {
-   "symbol": "BAX",
-   "name": "Baxter International",
-   "sector": "Gesundheit",
-   "score": 0.4914,
-   "target": 29.92,
-   "stop": 25.8,
-   "atr_at_entry": 0.9389841167683171,
-   "ziel_atr": 2.85,
-   "stop_atr": 1.53,
-   "basis_p_ziel": 0.2929,
-   "basis_erwartung_r": 0.1635,
-   "score_components": {
-    "trend": 0.879,
-    "setup": 0.725,
-    "volumen": 1.0,
-    "qualitaet": 0.175,
-    "bewertung": 0.777,
-    "analysten": 0.261
-   },
-   "target_methods": {
-    "atr": 29.19,
-    "struktur": 30.21
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-11-27",
-   "tries": 1
+   "shares": 12.030052,
+   "entry_price": 81.4157,
+   "entry_date": "2026-12-02",
+   "entry_open": 81.375,
+   "days_held": 1,
+   "mfe_price": 81.86,
+   "mae_price": 80.95
   },
   {
    "symbol": "MSI",
@@ -1961,7 +810,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-01",
-   "tries": 1
+   "shares": 1.785419,
+   "entry_price": 548.6042,
+   "entry_date": "2026-12-02",
+   "entry_open": 548.33,
+   "days_held": 1,
+   "mfe_price": 554.26,
+   "mae_price": 548.33
   },
   {
    "symbol": "ALGN",
@@ -1992,7 +847,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-01",
-   "tries": 1
+   "shares": 6.134647,
+   "entry_price": 159.6798,
+   "entry_date": "2026-12-02",
+   "entry_open": 159.6,
+   "days_held": 1,
+   "mfe_price": 159.6,
+   "mae_price": 156.67
   },
   {
    "symbol": "PYPL",
@@ -2023,7 +884,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-01",
-   "tries": 1
+   "shares": 16.356303,
+   "entry_price": 59.8799,
+   "entry_date": "2026-12-02",
+   "entry_open": 59.85,
+   "days_held": 1,
+   "mfe_price": 60.615,
+   "mae_price": 59.81
   },
   {
    "symbol": "ASML",
@@ -2054,7 +921,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-01",
-   "tries": 1
+   "shares": 0.745001,
+   "entry_price": 1314.717,
+   "entry_date": "2026-12-02",
+   "entry_open": 1314.06,
+   "days_held": 1,
+   "mfe_price": 1317.27,
+   "mae_price": 1290.05
   },
   {
    "symbol": "NSC",
@@ -2085,7 +958,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-01",
-   "tries": 1
+   "shares": 2.952066,
+   "entry_price": 331.7908,
+   "entry_date": "2026-12-02",
+   "entry_open": 331.625,
+   "days_held": 1,
+   "mfe_price": 338.05,
+   "mae_price": 331.625
   },
   {
    "symbol": "FE",
@@ -2116,7 +995,13 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-01",
-   "tries": 1
+   "shares": 20.835288,
+   "entry_price": 47.0135,
+   "entry_date": "2026-12-02",
+   "entry_open": 46.99,
+   "days_held": 1,
+   "mfe_price": 47.465,
+   "mae_price": 46.99
   },
   {
    "symbol": "FISV",
@@ -2144,7 +1029,14 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-02"
+   "order_date": "2026-12-02",
+   "shares": 16.893124,
+   "entry_price": 57.989,
+   "entry_date": "2026-12-02",
+   "entry_open": 57.96,
+   "days_held": 1,
+   "mfe_price": 58.33,
+   "mae_price": 57.21
   },
   {
    "symbol": "ALL",
@@ -2174,7 +1066,14 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-02"
+   "order_date": "2026-12-02",
+   "shares": 3.704439,
+   "entry_price": 264.4121,
+   "entry_date": "2026-12-02",
+   "entry_open": 264.28,
+   "days_held": 1,
+   "mfe_price": 266.09,
+   "mae_price": 263.865
   },
   {
    "symbol": "FERG",
@@ -2204,7 +1103,14 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-02"
+   "order_date": "2026-12-02",
+   "shares": 3.793478,
+   "entry_price": 258.209,
+   "entry_date": "2026-12-02",
+   "entry_open": 258.08,
+   "days_held": 1,
+   "mfe_price": 261.51,
+   "mae_price": 258.08
   },
   {
    "symbol": "NFLX",
@@ -2234,7 +1140,14 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-02"
+   "order_date": "2026-12-02",
+   "shares": 16.045053,
+   "entry_price": 61.0505,
+   "entry_date": "2026-12-02",
+   "entry_open": 61.02,
+   "days_held": 1,
+   "mfe_price": 61.29,
+   "mae_price": 59.665
   },
   {
    "symbol": "AZO",
@@ -2264,7 +1177,14 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-02"
+   "order_date": "2026-12-02",
+   "shares": 0.303465,
+   "entry_price": 3227.4629,
+   "entry_date": "2026-12-02",
+   "entry_open": 3225.85,
+   "days_held": 1,
+   "mfe_price": 3238.49,
+   "mae_price": 3193.44
   },
   {
    "symbol": "ISRG",
@@ -2294,9 +1214,17 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-02"
+   "order_date": "2026-12-02",
+   "shares": 2.335687,
+   "entry_price": 419.3096,
+   "entry_date": "2026-12-02",
+   "entry_open": 419.1,
+   "days_held": 1,
+   "mfe_price": 419.35,
+   "mae_price": 415.12
   }
  ],
+ "pending": [],
  "closed": [
   {
    "symbol": "TRGP",
@@ -3888,6 +2816,1755 @@
     "vix_level": null,
     "chg_21d": -0.016417484296319285
    }
+  },
+  {
+   "symbol": "LRCX",
+   "name": "Lam Research",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-08-25",
+   "entry_price": 316.7983,
+   "exit_date": "2026-12-02",
+   "exit_price": 201.3843,
+   "exit_reason": "stop_luecke",
+   "shares": 3.15526,
+   "stop": 277.13,
+   "target": 364.16,
+   "pnl": -364.16,
+   "pnl_pct": -36.431,
+   "r_multiple": -2.909,
+   "days_held": 9,
+   "mfe_price": 321.875,
+   "mae_price": 195.425,
+   "mfe_r": 0.128,
+   "atr_at_entry": 19.75893430094444,
+   "ziel_atr": 2.72,
+   "stop_atr": 1.68,
+   "basis_p_ziel": 0.3439,
+   "basis_erwartung_r": 0.1452,
+   "score": 0.5979,
+   "score_components": {
+    "trend": 0.341,
+    "setup": 0.888,
+    "volumen": 0.018,
+    "qualitaet": 0.974,
+    "bewertung": 0.352,
+    "analysten": 0.825
+   },
+   "target_methods": {
+    "atr": 352.27,
+    "struktur": 377.76
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "KMI",
+   "name": "Kinder Morgan",
+   "sector": "Energie",
+   "depot": "zufall",
+   "entry_date": "2026-08-25",
+   "entry_price": 30.6503,
+   "exit_date": "2026-12-02",
+   "exit_price": 32.9535,
+   "exit_reason": "ziel_luecke",
+   "shares": 32.610222,
+   "stop": 29.96,
+   "target": 32.75,
+   "pnl": 75.11,
+   "pnl_pct": 7.514,
+   "r_multiple": 3.337,
+   "days_held": 9,
+   "mfe_price": 33.65,
+   "mae_price": 30.635,
+   "mfe_r": 4.346,
+   "atr_at_entry": 0.7287417033280091,
+   "ziel_atr": 2.4,
+   "stop_atr": 1.43,
+   "basis_p_ziel": 0.3984,
+   "basis_erwartung_r": 0.2549,
+   "score": 0.4328,
+   "score_components": {
+    "trend": 0.279,
+    "setup": 0.625,
+    "volumen": 0.335,
+    "qualitaet": 0.544,
+    "bewertung": 0.027,
+    "analysten": 0.67
+   },
+   "target_methods": {
+    "atr": 32.6,
+    "struktur": 33.05
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-08-25",
+   "entry_price": 236.7683,
+   "exit_date": "2026-12-02",
+   "exit_price": 144.1779,
+   "exit_reason": "stop_luecke",
+   "shares": 4.22188,
+   "stop": 199.04,
+   "target": 276.45,
+   "pnl": -390.91,
+   "pnl_pct": -39.106,
+   "r_multiple": -2.454,
+   "days_held": 9,
+   "mfe_price": 246.645,
+   "mae_price": 144.11,
+   "mfe_r": 0.262,
+   "atr_at_entry": 18.007252509537974,
+   "ziel_atr": 2.62,
+   "stop_atr": 1.68,
+   "basis_p_ziel": 0.3573,
+   "basis_erwartung_r": 0.1389,
+   "score": 0.3917,
+   "score_components": {
+    "trend": 0.888,
+    "setup": 1.0,
+    "volumen": 0.02,
+    "qualitaet": 0.837,
+    "bewertung": 0.25,
+    "analysten": 0.718
+   },
+   "target_methods": {
+    "atr": 267.52,
+    "struktur": 290.75
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "CINF",
+   "name": "Cincinnati Financial",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 171.6258,
+   "exit_date": "2026-12-02",
+   "exit_price": 189.3753,
+   "exit_reason": "ziel_luecke",
+   "shares": 5.811701,
+   "stop": 167.72,
+   "target": 179.3,
+   "pnl": 103.15,
+   "pnl_pct": 10.342,
+   "r_multiple": 4.544,
+   "days_held": 8,
+   "mfe_price": 190.245,
+   "mae_price": 168.045,
+   "mfe_r": 4.767,
+   "atr_at_entry": 2.8972956223060713,
+   "ziel_atr": 2.39,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3685,
+   "basis_erwartung_r": 0.1308,
+   "score": 0.5441,
+   "score_components": {
+    "trend": 0.479,
+    "setup": 0.891,
+    "volumen": 0.278,
+    "qualitaet": 0.897,
+    "bewertung": 0.119,
+    "analysten": 0.393
+   },
+   "target_methods": {
+    "atr": 178.22,
+    "struktur": 181.21
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "ELV",
+   "name": "Elevance Health",
+   "sector": "Gesundheit",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 397.1385,
+   "exit_date": "2026-12-02",
+   "exit_price": 381.2993,
+   "exit_reason": "stop_luecke",
+   "shares": 2.51137,
+   "stop": 387.41,
+   "target": 429.26,
+   "pnl": -39.78,
+   "pnl_pct": -3.988,
+   "r_multiple": -1.628,
+   "days_held": 8,
+   "mfe_price": 421.56,
+   "mae_price": 376.52,
+   "mfe_r": 2.51,
+   "atr_at_entry": 9.4604003012878,
+   "ziel_atr": 2.82,
+   "stop_atr": 1.6,
+   "basis_p_ziel": 0.2972,
+   "basis_erwartung_r": 0.1342,
+   "score": 0.6067,
+   "score_components": {
+    "trend": 0.763,
+    "setup": 1.0,
+    "volumen": 0.139,
+    "qualitaet": 0.289,
+    "bewertung": 0.646,
+    "analysten": 0.608
+   },
+   "target_methods": {
+    "atr": 421.73,
+    "struktur": 432.02
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "JBHT",
+   "name": "J.B. Hunt",
+   "sector": "Industrie",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 261.9009,
+   "exit_date": "2026-12-02",
+   "exit_price": 239.6401,
+   "exit_reason": "stop_luecke",
+   "shares": 3.809211,
+   "stop": 250.65,
+   "target": 284.23,
+   "pnl": -84.8,
+   "pnl_pct": -8.5,
+   "r_multiple": -1.979,
+   "days_held": 8,
+   "mfe_price": 276.16,
+   "mae_price": 239.25,
+   "mfe_r": 1.267,
+   "atr_at_entry": 7.874527520338118,
+   "ziel_atr": 2.64,
+   "stop_atr": 1.63,
+   "basis_p_ziel": 0.3423,
+   "basis_erwartung_r": 0.1467,
+   "score": 0.4327,
+   "score_components": {
+    "trend": 0.343,
+    "setup": 0.611,
+    "volumen": 0.0,
+    "qualitaet": 0.571,
+    "bewertung": 0.195,
+    "analysten": 0.684
+   },
+   "target_methods": {
+    "atr": 280.05,
+    "struktur": 289.04
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "INTC",
+   "name": "Intel",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 86.9284,
+   "exit_date": "2026-12-02",
+   "exit_price": 60.8496,
+   "exit_reason": "stop_luecke",
+   "shares": 11.472687,
+   "stop": 82.33,
+   "target": 107.73,
+   "pnl": -299.19,
+   "pnl_pct": -30.0,
+   "r_multiple": -5.671,
+   "days_held": 8,
+   "mfe_price": 106.685,
+   "mae_price": 58.83,
+   "mfe_r": 4.296,
+   "atr_at_entry": 5.763980582790991,
+   "ziel_atr": 2.72,
+   "stop_atr": 1.68,
+   "basis_p_ziel": 0.3439,
+   "basis_erwartung_r": 0.1452,
+   "score": 0.3948,
+   "score_components": {
+    "trend": 0.283,
+    "setup": 0.805,
+    "volumen": 0.056,
+    "qualitaet": 0.411,
+    "bewertung": 0.228,
+    "analysten": 0.739
+   },
+   "target_methods": {
+    "atr": 104.26,
+    "struktur": 111.69
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "ATO",
+   "name": "Atmos Energy",
+   "sector": "Versorger",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 167.6438,
+   "exit_date": "2026-12-02",
+   "exit_price": 172.9835,
+   "exit_reason": "ziel",
+   "shares": 5.947456,
+   "stop": 163.29,
+   "target": 173.07,
+   "pnl": 31.76,
+   "pnl_pct": 3.185,
+   "r_multiple": 1.226,
+   "days_held": 8,
+   "mfe_price": 174.02,
+   "mae_price": 164.735,
+   "mfe_r": 1.465,
+   "atr_at_entry": 2.437492848288279,
+   "ziel_atr": 2.45,
+   "stop_atr": 1.56,
+   "basis_p_ziel": 0.3318,
+   "basis_erwartung_r": 0.104,
+   "score": 0.3849,
+   "score_components": {
+    "trend": 0.115,
+    "setup": 0.602,
+    "volumen": 0.227,
+    "qualitaet": 0.575,
+    "bewertung": 0.373,
+    "analysten": 0.451
+   },
+   "target_methods": {
+    "atr": 171.83,
+    "struktur": 174.15
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "CAT",
+   "name": "Caterpillar Inc.",
+   "sector": "Industrie",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 786.0128,
+   "exit_date": "2026-12-02",
+   "exit_price": 587.3362,
+   "exit_reason": "stop_luecke",
+   "shares": 1.268494,
+   "stop": 751.65,
+   "target": 880.16,
+   "pnl": -252.02,
+   "pnl_pct": -25.277,
+   "r_multiple": -5.782,
+   "days_held": 8,
+   "mfe_price": 830.13,
+   "mae_price": 586.565,
+   "mfe_r": 1.284,
+   "atr_at_entry": 29.604864559880188,
+   "ziel_atr": 2.72,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.33,
+   "basis_erwartung_r": 0.1485,
+   "score": 0.4759,
+   "score_components": {
+    "trend": 0.256,
+    "setup": 0.554,
+    "volumen": 0.128,
+    "qualitaet": 0.68,
+    "bewertung": 0.346,
+    "analysten": 0.806
+   },
+   "target_methods": {
+    "atr": 861.99,
+    "struktur": 895.71
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "GL",
+   "name": "Globe Life",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 173.2766,
+   "exit_date": "2026-12-02",
+   "exit_price": 152.1739,
+   "exit_reason": "stop_luecke",
+   "shares": 5.753602,
+   "stop": 167.81,
+   "target": 181.56,
+   "pnl": -121.42,
+   "pnl_pct": -12.179,
+   "r_multiple": -3.86,
+   "days_held": 8,
+   "mfe_price": 176.45,
+   "mae_price": 152.045,
+   "mfe_r": 0.581,
+   "atr_at_entry": 3.1229704513425633,
+   "ziel_atr": 2.79,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3038,
+   "basis_erwartung_r": 0.1408,
+   "score": 0.557,
+   "score_components": {
+    "trend": 0.699,
+    "setup": 0.617,
+    "volumen": 0.071,
+    "qualitaet": 0.658,
+    "bewertung": 0.658,
+    "analysten": 0.464
+   },
+   "target_methods": {
+    "atr": 179.13,
+    "struktur": 182.36
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "OXY",
+   "name": "Occidental Petroleum",
+   "sector": "Energie",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 61.1005,
+   "exit_date": "2026-12-02",
+   "exit_price": 56.4218,
+   "exit_reason": "stop_luecke",
+   "shares": 16.305745,
+   "stop": 56.99,
+   "target": 62.25,
+   "pnl": -76.29,
+   "pnl_pct": -7.657,
+   "r_multiple": -1.138,
+   "days_held": 8,
+   "mfe_price": 62.195,
+   "mae_price": 56.125,
+   "mfe_r": 0.266,
+   "atr_at_entry": 1.4737600783290072,
+   "ziel_atr": 2.14,
+   "stop_atr": 1.43,
+   "basis_p_ziel": 0.4419,
+   "basis_erwartung_r": 0.2406,
+   "score": 0.6904,
+   "score_components": {
+    "trend": 0.82,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.779,
+    "bewertung": 0.591,
+    "analysten": 0.646
+   },
+   "target_methods": {
+    "atr": 62.33,
+    "struktur": 62.14
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "RSG",
+   "name": "Republic Services",
+   "sector": "Industrie",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 223.9619,
+   "exit_date": "2026-12-02",
+   "exit_price": 249.6751,
+   "exit_reason": "ziel_luecke",
+   "shares": 4.447468,
+   "stop": 216.2,
+   "target": 228.58,
+   "pnl": 114.36,
+   "pnl_pct": 11.481,
+   "r_multiple": 3.313,
+   "days_held": 8,
+   "mfe_price": 251.03,
+   "mae_price": 219.79,
+   "mfe_r": 3.487,
+   "atr_at_entry": 3.621190613146244,
+   "ziel_atr": 1.8,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.4777,
+   "basis_erwartung_r": 0.0997,
+   "score": 0.6195,
+   "score_components": {
+    "trend": 0.913,
+    "setup": 0.943,
+    "volumen": 0.242,
+    "qualitaet": 0.472,
+    "bewertung": 0.151,
+    "analysten": 0.615
+   },
+   "target_methods": {
+    "atr": 229.69,
+    "struktur": 228.07
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "EXC",
+   "name": "Exelon",
+   "sector": "Versorger",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 43.942,
+   "exit_date": "2026-12-02",
+   "exit_price": 45.927,
+   "exit_reason": "ziel",
+   "shares": 22.662996,
+   "stop": 42.4,
+   "target": 45.95,
+   "pnl": 44.99,
+   "pnl_pct": 4.517,
+   "r_multiple": 1.287,
+   "days_held": 8,
+   "mfe_price": 46.285,
+   "mae_price": 43.22,
+   "mfe_r": 1.519,
+   "atr_at_entry": 0.8497738329363249,
+   "ziel_atr": 2.63,
+   "stop_atr": 1.55,
+   "basis_p_ziel": 0.3024,
+   "basis_erwartung_r": 0.1012,
+   "score": 0.3518,
+   "score_components": {
+    "trend": 0.152,
+    "setup": 0.517,
+    "volumen": 0.241,
+    "qualitaet": 0.361,
+    "bewertung": 0.408,
+    "analysten": 0.48
+   },
+   "target_methods": {
+    "atr": 45.36,
+    "struktur": 46.17
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "EVRG",
+   "name": "Evergy",
+   "sector": "Versorger",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 81.4907,
+   "exit_date": "2026-12-02",
+   "exit_price": 87.4263,
+   "exit_reason": "ziel_luecke",
+   "shares": 12.220482,
+   "stop": 79.08,
+   "target": 84.13,
+   "pnl": 72.54,
+   "pnl_pct": 7.284,
+   "r_multiple": 2.462,
+   "days_held": 8,
+   "mfe_price": 88.485,
+   "mae_price": 80.5,
+   "mfe_r": 2.901,
+   "atr_at_entry": 1.2516584321813105,
+   "ziel_atr": 2.48,
+   "stop_atr": 1.56,
+   "basis_p_ziel": 0.3253,
+   "basis_erwartung_r": 0.0993,
+   "score": 0.4448,
+   "score_components": {
+    "trend": 0.37,
+    "setup": 0.594,
+    "volumen": 0.38,
+    "qualitaet": 0.375,
+    "bewertung": 0.352,
+    "analysten": 0.57
+   },
+   "target_methods": {
+    "atr": 83.45,
+    "struktur": 84.64
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "CFG",
+   "name": "Citizens Financial Group",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 68.7193,
+   "exit_date": "2026-12-02",
+   "exit_price": 61.5942,
+   "exit_reason": "stop_luecke",
+   "shares": 14.491719,
+   "stop": 66.77,
+   "target": 72.6,
+   "pnl": -103.26,
+   "pnl_pct": -10.368,
+   "r_multiple": -3.655,
+   "days_held": 8,
+   "mfe_price": 71.18,
+   "mae_price": 61.45,
+   "mfe_r": 1.262,
+   "atr_at_entry": 1.3146766079133374,
+   "ziel_atr": 2.82,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.2989,
+   "basis_erwartung_r": 0.1418,
+   "score": 0.6277,
+   "score_components": {
+    "trend": 0.705,
+    "setup": 0.552,
+    "volumen": 0.577,
+    "qualitaet": 0.621,
+    "bewertung": 0.584,
+    "analysten": 0.671
+   },
+   "target_methods": {
+    "atr": 71.53,
+    "struktur": 72.89
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "USB",
+   "name": "U.S. Bancorp",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-09-02",
+   "entry_price": 61.7409,
+   "exit_date": "2026-12-02",
+   "exit_price": 58.3508,
+   "exit_reason": "stop_luecke",
+   "shares": 16.131694,
+   "stop": 59.54,
+   "target": 64.11,
+   "pnl": -54.69,
+   "pnl_pct": -5.491,
+   "r_multiple": -1.54,
+   "days_held": 7,
+   "mfe_price": 63.705,
+   "mae_price": 58.28,
+   "mfe_r": 0.892,
+   "atr_at_entry": 1.0346140959464993,
+   "ziel_atr": 2.8,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3021,
+   "basis_erwartung_r": 0.1411,
+   "score": 0.5764,
+   "score_components": {
+    "trend": 0.692,
+    "setup": 0.543,
+    "volumen": 0.26,
+    "qualitaet": 0.631,
+    "bewertung": 0.495,
+    "analysten": 0.667
+   },
+   "target_methods": {
+    "atr": 63.29,
+    "struktur": 64.36
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "VRSN",
+   "name": "Verisign",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-09-03",
+   "entry_price": 294.0419,
+   "exit_date": "2026-12-02",
+   "exit_price": 331.2843,
+   "exit_reason": "ziel_luecke",
+   "shares": 3.399399,
+   "stop": 278.68,
+   "target": 303.05,
+   "pnl": 126.6,
+   "pnl_pct": 12.666,
+   "r_multiple": 2.424,
+   "days_held": 6,
+   "mfe_price": 336.57,
+   "mae_price": 280.17,
+   "mfe_r": 2.768,
+   "atr_at_entry": 6.989257351127629,
+   "ziel_atr": 1.83,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.476,
+   "basis_erwartung_r": 0.0948,
+   "score": 0.6353,
+   "score_components": {
+    "trend": 0.755,
+    "setup": 0.941,
+    "volumen": 0.709,
+    "qualitaet": 0.712,
+    "bewertung": 0.181,
+    "analysten": 0.346
+   },
+   "target_methods": {
+    "atr": 305.13,
+    "struktur": 301.79
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "FAST",
+   "name": "Fastenal",
+   "sector": "Industrie",
+   "depot": "zufall",
+   "entry_date": "2026-09-03",
+   "entry_price": 48.3442,
+   "exit_date": "2026-12-02",
+   "exit_price": 53.4882,
+   "exit_reason": "ziel_luecke",
+   "shares": 20.678403,
+   "stop": 46.29,
+   "target": 50.44,
+   "pnl": 106.37,
+   "pnl_pct": 10.64,
+   "r_multiple": 2.504,
+   "days_held": 6,
+   "mfe_price": 53.96,
+   "mae_price": 47.83,
+   "mfe_r": 2.734,
+   "atr_at_entry": 1.020684275905207,
+   "ziel_atr": 2.44,
+   "stop_atr": 1.63,
+   "basis_p_ziel": 0.3708,
+   "basis_erwartung_r": 0.1358,
+   "score": 0.4775,
+   "score_components": {
+    "trend": 0.627,
+    "setup": 0.563,
+    "volumen": 0.346,
+    "qualitaet": 0.791,
+    "bewertung": 0.0,
+    "analysten": 0.286
+   },
+   "target_methods": {
+    "atr": 50.1,
+    "struktur": 51.26
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "JBL",
+   "name": "Jabil",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-09-04",
+   "entry_price": 309.7098,
+   "exit_date": "2026-12-02",
+   "exit_price": 256.1419,
+   "exit_reason": "stop_luecke",
+   "shares": 3.226161,
+   "stop": 285.7,
+   "target": 343.29,
+   "pnl": -172.82,
+   "pnl_pct": -17.296,
+   "r_multiple": -2.231,
+   "days_held": 5,
+   "mfe_price": 315.38,
+   "mae_price": 253.785,
+   "mfe_r": 0.236,
+   "atr_at_entry": 12.219338591787334,
+   "ziel_atr": 3.05,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.3033,
+   "basis_erwartung_r": 0.1733,
+   "score": 0.6059,
+   "score_components": {
+    "trend": 0.316,
+    "setup": 0.629,
+    "volumen": 1.0,
+    "qualitaet": 0.421,
+    "bewertung": 0.677,
+    "analysten": 0.844
+   },
+   "target_methods": {
+    "atr": 331.95,
+    "struktur": 347.72
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "MTB",
+   "name": "M&T Bank",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-09-04",
+   "entry_price": 240.06,
+   "exit_date": "2026-12-02",
+   "exit_price": 209.905,
+   "exit_reason": "stop_luecke",
+   "shares": 4.16303,
+   "stop": 233.52,
+   "target": 250.72,
+   "pnl": -125.54,
+   "pnl_pct": -12.561,
+   "r_multiple": -4.611,
+   "days_held": 5,
+   "mfe_price": 242.76,
+   "mae_price": 210.01,
+   "mfe_r": 0.413,
+   "atr_at_entry": 3.97715237098469,
+   "ziel_atr": 2.71,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3162,
+   "basis_erwartung_r": 0.1386,
+   "score": 0.5754,
+   "score_components": {
+    "trend": 0.692,
+    "setup": 0.941,
+    "volumen": 0.0,
+    "qualitaet": 0.563,
+    "bewertung": 0.619,
+    "analysten": 0.42
+   },
+   "target_methods": {
+    "atr": 247.94,
+    "struktur": 252.05
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "IEX",
+   "name": "IDEX Corporation",
+   "sector": "Industrie",
+   "depot": "zufall",
+   "entry_date": "2026-09-04",
+   "entry_price": 222.9414,
+   "exit_date": "2026-12-02",
+   "exit_price": 238.4207,
+   "exit_reason": "ziel_luecke",
+   "shares": 4.482677,
+   "stop": 215.91,
+   "target": 235.31,
+   "pnl": 69.39,
+   "pnl_pct": 6.943,
+   "r_multiple": 2.201,
+   "days_held": 5,
+   "mfe_price": 242.05,
+   "mae_price": 219.79,
+   "mfe_r": 2.718,
+   "atr_at_entry": 4.509220712204333,
+   "ziel_atr": 2.68,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.3354,
+   "basis_erwartung_r": 0.1469,
+   "score": 0.518,
+   "score_components": {
+    "trend": 0.626,
+    "setup": 0.56,
+    "volumen": 0.244,
+    "qualitaet": 0.511,
+    "bewertung": 0.402,
+    "analysten": 0.599
+   },
+   "target_methods": {
+    "atr": 232.71,
+    "struktur": 237.85
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "LYB",
+   "name": "LyondellBasell",
+   "sector": "Grundstoffe",
+   "depot": "zufall",
+   "entry_date": "2026-09-08",
+   "entry_price": 64.6923,
+   "exit_date": "2026-12-02",
+   "exit_price": 57.2164,
+   "exit_reason": "stop_luecke",
+   "shares": 15.392537,
+   "stop": 60.13,
+   "target": 68.61,
+   "pnl": -115.07,
+   "pnl_pct": -11.556,
+   "r_multiple": -1.639,
+   "days_held": 4,
+   "mfe_price": 66.1,
+   "mae_price": 56.415,
+   "mfe_r": 0.309,
+   "atr_at_entry": 2.062623674114984,
+   "ziel_atr": 2.47,
+   "stop_atr": 1.64,
+   "basis_p_ziel": 0.3689,
+   "basis_erwartung_r": 0.134,
+   "score": 0.586,
+   "score_components": {
+    "trend": 0.752,
+    "setup": 0.982,
+    "volumen": 0.217,
+    "qualitaet": 0.3,
+    "bewertung": 0.716,
+    "analysten": 0.414
+   },
+   "target_methods": {
+    "atr": 67.79,
+    "struktur": 68.41
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "NI",
+   "name": "NiSource",
+   "sector": "Versorger",
+   "depot": "zufall",
+   "entry_date": "2026-09-08",
+   "entry_price": 41.5308,
+   "exit_date": "2026-12-02",
+   "exit_price": 45.2274,
+   "exit_reason": "ziel_luecke",
+   "shares": 23.969534,
+   "stop": 40.24,
+   "target": 43.24,
+   "pnl": 88.61,
+   "pnl_pct": 8.901,
+   "r_multiple": 2.864,
+   "days_held": 4,
+   "mfe_price": 45.28,
+   "mae_price": 41.36,
+   "mfe_r": 2.905,
+   "atr_at_entry": 0.7445596406589813,
+   "ziel_atr": 2.47,
+   "stop_atr": 1.55,
+   "basis_p_ziel": 0.3234,
+   "basis_erwartung_r": 0.0974,
+   "score": 0.4016,
+   "score_components": {
+    "trend": 0.177,
+    "setup": 0.747,
+    "volumen": 0.0,
+    "qualitaet": 0.356,
+    "bewertung": 0.355,
+    "analysten": 0.7
+   },
+   "target_methods": {
+    "atr": 42.82,
+    "struktur": 43.53
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "IVZ",
+   "name": "Invesco",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-09-08",
+   "entry_price": 32.9965,
+   "exit_date": "2026-12-02",
+   "exit_price": 29.7151,
+   "exit_reason": "stop_luecke",
+   "shares": 30.17188,
+   "stop": 31.64,
+   "target": 35.5,
+   "pnl": -99.0,
+   "pnl_pct": -9.945,
+   "r_multiple": -2.419,
+   "days_held": 4,
+   "mfe_price": 33.11,
+   "mae_price": 29.245,
+   "mfe_r": 0.084,
+   "atr_at_entry": 0.8904416942591725,
+   "ziel_atr": 2.74,
+   "stop_atr": 1.6,
+   "basis_p_ziel": 0.3093,
+   "basis_erwartung_r": 0.1379,
+   "score": 0.5972,
+   "score_components": {
+    "trend": 0.921,
+    "setup": 0.773,
+    "volumen": 0.125,
+    "qualitaet": 0.403,
+    "bewertung": 0.775,
+    "analysten": 0.38
+   },
+   "target_methods": {
+    "atr": 34.83,
+    "struktur": 35.75
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "DG",
+   "name": "Dollar General",
+   "sector": "Konsum defensiv",
+   "depot": "zufall",
+   "entry_date": "2026-09-09",
+   "entry_price": 127.8389,
+   "exit_date": "2026-12-02",
+   "exit_price": 134.8925,
+   "exit_reason": "ziel",
+   "shares": 7.765877,
+   "stop": 121.23,
+   "target": 134.96,
+   "pnl": 54.78,
+   "pnl_pct": 5.518,
+   "r_multiple": 1.067,
+   "days_held": 3,
+   "mfe_price": 135.02,
+   "mae_price": 122.41,
+   "mfe_r": 1.087,
+   "atr_at_entry": 3.9700935594721183,
+   "ziel_atr": 1.76,
+   "stop_atr": 1.7,
+   "basis_p_ziel": 0.4723,
+   "basis_erwartung_r": 0.064,
+   "score": 0.6016,
+   "score_components": {
+    "trend": 0.879,
+    "setup": 0.912,
+    "volumen": 0.133,
+    "qualitaet": 0.343,
+    "bewertung": 0.442,
+    "analysten": 0.587
+   },
+   "target_methods": {
+    "atr": 135.79,
+    "struktur": 133.82
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "EOG",
+   "name": "EOG Resources",
+   "sector": "Energie",
+   "depot": "zufall",
+   "entry_date": "2026-09-09",
+   "entry_price": 147.5687,
+   "exit_date": "2026-12-02",
+   "exit_price": 154.1529,
+   "exit_reason": "ziel_luecke",
+   "shares": 6.724145,
+   "stop": 140.69,
+   "target": 154.01,
+   "pnl": 44.27,
+   "pnl_pct": 4.462,
+   "r_multiple": 0.957,
+   "days_held": 3,
+   "mfe_price": 156.37,
+   "mae_price": 144.39,
+   "mfe_r": 1.28,
+   "atr_at_entry": 3.286739246721358,
+   "ziel_atr": 2.62,
+   "stop_atr": 1.43,
+   "basis_p_ziel": 0.3606,
+   "basis_erwartung_r": 0.2559,
+   "score": 0.7056,
+   "score_components": {
+    "trend": 0.766,
+    "setup": 0.989,
+    "volumen": 0.0,
+    "qualitaet": 0.904,
+    "bewertung": 0.685,
+    "analysten": 0.611
+   },
+   "target_methods": {
+    "atr": 152.63,
+    "struktur": 153.54
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "NEM",
+   "name": "Newmont",
+   "sector": "Grundstoffe",
+   "depot": "zufall",
+   "entry_date": "2026-09-09",
+   "entry_price": 128.9144,
+   "exit_date": "2026-12-02",
+   "exit_price": 108.2608,
+   "exit_reason": "stop_luecke",
+   "shares": 7.696853,
+   "stop": 119.9,
+   "target": 136.24,
+   "pnl": -158.97,
+   "pnl_pct": -16.021,
+   "r_multiple": -2.291,
+   "days_held": 3,
+   "mfe_price": 130.47,
+   "mae_price": 106.97,
+   "mfe_r": 0.173,
+   "atr_at_entry": 4.357904235198425,
+   "ziel_atr": 2.11,
+   "stop_atr": 1.64,
+   "basis_p_ziel": 0.4256,
+   "basis_erwartung_r": 0.1147,
+   "score": 0.7172,
+   "score_components": {
+    "trend": 0.975,
+    "setup": 0.97,
+    "volumen": 0.204,
+    "qualitaet": 0.864,
+    "bewertung": 0.427,
+    "analysten": 0.498
+   },
+   "target_methods": {
+    "atr": 136.07,
+    "struktur": 134.99
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "sector": "Energie",
+   "depot": "zufall",
+   "entry_date": "2026-09-10",
+   "entry_price": 373.5767,
+   "exit_date": "2026-12-02",
+   "exit_price": 277.1414,
+   "exit_reason": "stop_luecke",
+   "shares": 2.647526,
+   "stop": 353.57,
+   "target": 413.85,
+   "pnl": -255.32,
+   "pnl_pct": -25.814,
+   "r_multiple": -4.82,
+   "days_held": 2,
+   "mfe_price": 373.48,
+   "mae_price": 273.02,
+   "mfe_r": -0.005,
+   "atr_at_entry": 13.658827790619322,
+   "ziel_atr": 2.98,
+   "stop_atr": 1.43,
+   "basis_p_ziel": 0.3041,
+   "basis_erwartung_r": 0.2671,
+   "score": 0.5258,
+   "score_components": {
+    "trend": 0.108,
+    "setup": 1.0,
+    "volumen": 0.466,
+    "qualitaet": 0.999,
+    "bewertung": 0.0,
+    "analysten": 0.488
+   },
+   "target_methods": {
+    "atr": 403.21,
+    "struktur": 417.74
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "PPL",
+   "name": "PPL Corporation",
+   "sector": "Versorger",
+   "depot": "zufall",
+   "entry_date": "2026-09-10",
+   "entry_price": 34.3872,
+   "exit_date": "2026-12-02",
+   "exit_price": 35.7521,
+   "exit_reason": "ziel",
+   "shares": 28.757623,
+   "stop": 33.36,
+   "target": 35.77,
+   "pnl": 39.25,
+   "pnl_pct": 3.969,
+   "r_multiple": 1.329,
+   "days_held": 2,
+   "mfe_price": 35.895,
+   "mae_price": 34.15,
+   "mfe_r": 1.468,
+   "atr_at_entry": 0.5847618355996048,
+   "ziel_atr": 2.56,
+   "stop_atr": 1.56,
+   "basis_p_ziel": 0.3106,
+   "basis_erwartung_r": 0.0983,
+   "score": 0.4206,
+   "score_components": {
+    "trend": 0.095,
+    "setup": 0.743,
+    "volumen": 0.062,
+    "qualitaet": 0.366,
+    "bewertung": 0.584,
+    "analysten": 0.684
+   },
+   "target_methods": {
+    "atr": 35.39,
+    "struktur": 35.94
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "HAS",
+   "name": "Hasbro",
+   "sector": "Konsum zyklisch",
+   "depot": "zufall",
+   "entry_date": "2026-09-10",
+   "entry_price": 88.039,
+   "exit_date": "2026-12-02",
+   "exit_price": 110.9245,
+   "exit_reason": "ziel_luecke",
+   "shares": 11.230887,
+   "stop": 85.49,
+   "target": 94.66,
+   "pnl": 257.02,
+   "pnl_pct": 25.995,
+   "r_multiple": 8.978,
+   "days_held": 2,
+   "mfe_price": 114.81,
+   "mae_price": 87.995,
+   "mfe_r": 10.503,
+   "atr_at_entry": 2.010736238400505,
+   "ziel_atr": 2.84,
+   "stop_atr": 1.72,
+   "basis_p_ziel": 0.2943,
+   "basis_erwartung_r": 0.0833,
+   "score": 0.6667,
+   "score_components": {
+    "trend": 0.633,
+    "setup": 0.546,
+    "volumen": 0.863,
+    "qualitaet": 0.618,
+    "bewertung": 0.57,
+    "analysten": 0.819
+   },
+   "target_methods": {
+    "atr": 92.85,
+    "struktur": 95.06
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-09-10",
+   "entry_price": 316.9184,
+   "exit_date": "2026-12-02",
+   "exit_price": 351.804,
+   "exit_reason": "ziel_luecke",
+   "shares": 3.120659,
+   "stop": 302.72,
+   "target": 334.53,
+   "pnl": 108.87,
+   "pnl_pct": 11.008,
+   "r_multiple": 2.457,
+   "days_held": 2,
+   "mfe_price": 352.29,
+   "mae_price": 316.635,
+   "mfe_r": 2.491,
+   "atr_at_entry": 7.575564872226613,
+   "ziel_atr": 2.52,
+   "stop_atr": 1.68,
+   "basis_p_ziel": 0.3664,
+   "basis_erwartung_r": 0.131,
+   "score": 0.719,
+   "score_components": {
+    "trend": 0.819,
+    "setup": 0.949,
+    "volumen": 1.0,
+    "qualitaet": 0.866,
+    "bewertung": 0.0,
+    "analysten": 0.499
+   },
+   "target_methods": {
+    "atr": 331.32,
+    "struktur": 341.09
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "TDY",
+   "name": "Teledyne Technologies",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-12-02",
+   "entry_price": 664.9723,
+   "exit_date": "2026-12-02",
+   "exit_price": 668.9154,
+   "exit_reason": "ziel",
+   "shares": 1.471954,
+   "stop": 592.6,
+   "target": 669.25,
+   "pnl": 5.8,
+   "pnl_pct": 0.593,
+   "r_multiple": 0.054,
+   "days_held": 1,
+   "mfe_price": 675.28,
+   "mae_price": 664.64,
+   "mfe_r": 0.142,
+   "atr_at_entry": 18.29449966173633,
+   "ziel_atr": 2.57,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.3602,
+   "basis_erwartung_r": 0.152,
+   "score": 0.6742,
+   "score_components": {
+    "trend": 0.424,
+    "setup": 0.867,
+    "volumen": 0.0,
+    "qualitaet": 0.539,
+    "bewertung": 0.322,
+    "analysten": 0.733
+   },
+   "target_methods": {
+    "atr": 661.2,
+    "struktur": 678.83
+   },
+   "regime_at_entry": {
+    "trend": "abwaerts",
+    "vix_level": "gestresst"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
+  },
+  {
+   "symbol": "BAX",
+   "name": "Baxter International",
+   "sector": "Gesundheit",
+   "depot": "zufall",
+   "entry_date": "2026-12-02",
+   "entry_price": 25.8229,
+   "exit_date": "2026-12-02",
+   "exit_price": 25.7871,
+   "exit_reason": "stop",
+   "shares": 37.930667,
+   "stop": 25.8,
+   "target": 29.92,
+   "pnl": -1.36,
+   "pnl_pct": -0.139,
+   "r_multiple": -1.563,
+   "days_held": 1,
+   "mfe_price": 26.05,
+   "mae_price": 25.72,
+   "mfe_r": 9.917,
+   "atr_at_entry": 0.9389841167683171,
+   "ziel_atr": 2.85,
+   "stop_atr": 1.53,
+   "basis_p_ziel": 0.2929,
+   "basis_erwartung_r": 0.1635,
+   "score": 0.4914,
+   "score_components": {
+    "trend": 0.879,
+    "setup": 0.725,
+    "volumen": 1.0,
+    "qualitaet": 0.175,
+    "bewertung": 0.777,
+    "analysten": 0.261
+   },
+   "target_methods": {
+    "atr": 29.19,
+    "struktur": 30.21
+   },
+   "regime_at_entry": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 738.84,
+    "benchmark_sma200": 731.87,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009529239220233299,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.017552257858624465
+   }
   }
  ],
  "equity_curve": [
@@ -4346,6 +5023,14 @@
    "positions": 42,
    "invested_pct": 42.31,
    "return_pct": -1.173
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 97859.11,
+   "cash": 64967.51,
+   "positions": 33,
+   "invested_pct": 33.61,
+   "return_pct": -2.141
   }
  ],
  "skipped": [
