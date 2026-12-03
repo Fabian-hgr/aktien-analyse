@@ -1224,7 +1224,188 @@
    "mae_price": 415.12
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "symbol": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Technologie",
+   "score": 0.3476,
+   "target": 247.86,
+   "stop": 210.08,
+   "atr_at_entry": 7.905483545316957,
+   "ziel_atr": 3.17,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.2847,
+   "basis_erwartung_r": 0.1906,
+   "score_components": {
+    "trend": 0.068,
+    "setup": 0.565,
+    "volumen": 0.016,
+    "qualitaet": 0.853,
+    "bewertung": 0.777,
+    "analysten": 0.66
+   },
+   "target_methods": {
+    "atr": 239.69,
+    "struktur": 249.49
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "STLD",
+   "name": "Steel Dynamics",
+   "sector": "Grundstoffe",
+   "score": 0.6954,
+   "target": 247.21,
+   "stop": 207.94,
+   "atr_at_entry": 8.37569512143808,
+   "ziel_atr": 3.07,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.2843,
+   "basis_erwartung_r": 0.1561,
+   "score_components": {
+    "trend": 0.158,
+    "setup": 0.842,
+    "volumen": 0.788,
+    "qualitaet": 0.678,
+    "bewertung": 0.525,
+    "analysten": 0.726
+   },
+   "target_methods": {
+    "atr": 238.68,
+    "struktur": 248.79
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "ROP",
+   "name": "Roper Technologies",
+   "sector": "Technologie",
+   "score": 0.6456,
+   "target": 507.96,
+   "stop": 471.45,
+   "atr_at_entry": 10.77189761847495,
+   "ziel_atr": 1.78,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.4829,
+   "basis_erwartung_r": 0.1062,
+   "score_components": {
+    "trend": 1.0,
+    "setup": 0.899,
+    "volumen": 0.011,
+    "qualitaet": 0.647,
+    "bewertung": 0.563,
+    "analysten": 0.316
+   },
+   "target_methods": {
+    "atr": 511.79,
+    "struktur": 506.98
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "LEN",
+   "name": "Lennar",
+   "sector": "Konsum zyklisch",
+   "score": 0.3641,
+   "target": 87.8,
+   "stop": 74.34,
+   "atr_at_entry": 3.129352939931674,
+   "ziel_atr": 2.64,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.3242,
+   "basis_erwartung_r": 0.094,
+   "score_components": {
+    "trend": 0.382,
+    "setup": 0.621,
+    "volumen": 0.432,
+    "qualitaet": 0.236,
+    "bewertung": 0.377,
+    "analysten": 0.16
+   },
+   "target_methods": {
+    "atr": 85.67,
+    "struktur": 89.15
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "VLO",
+   "name": "Valero Energy",
+   "sector": "Energie",
+   "score": 0.7441,
+   "target": 400.8,
+   "stop": 337.22,
+   "atr_at_entry": 14.025143063364379,
+   "ziel_atr": 3.13,
+   "stop_atr": 1.41,
+   "basis_p_ziel": 0.2883,
+   "basis_erwartung_r": 0.2873,
+   "score_components": {
+    "trend": 0.433,
+    "setup": 1.0,
+    "volumen": 0.366,
+    "qualitaet": 0.778,
+    "bewertung": 0.951,
+    "analysten": 0.557
+   },
+   "target_methods": {
+    "atr": 387.76,
+    "struktur": 403.2
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "KEY",
+   "name": "KeyCorp",
+   "sector": "Finanzen",
+   "score": 0.6557,
+   "target": 21.3,
+   "stop": 19.25,
+   "atr_at_entry": 0.456324929633579,
+   "ziel_atr": 2.94,
+   "stop_atr": 1.56,
+   "basis_p_ziel": 0.28,
+   "basis_erwartung_r": 0.1602,
+   "score_components": {
+    "trend": 0.171,
+    "setup": 0.729,
+    "volumen": 0.0,
+    "qualitaet": 0.624,
+    "bewertung": 0.464,
+    "analysten": 0.828
+   },
+   "target_methods": {
+    "atr": 20.86,
+    "struktur": 21.35
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  }
+ ],
  "closed": [
   {
    "symbol": "TRGP",

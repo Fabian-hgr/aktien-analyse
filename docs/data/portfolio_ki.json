@@ -1088,7 +1088,190 @@
    "mae_price": 463.96
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "symbol": "NU",
+   "name": "Nu Holdings Ltd.",
+   "sector": "Finanzen",
+   "score": 0.8579,
+   "target": 14.18,
+   "stop": 11.55,
+   "atr_at_entry": 0.605276245206864,
+   "ziel_atr": 2.8,
+   "stop_atr": 1.54,
+   "basis_p_ziel": 0.2991,
+   "basis_erwartung_r": 0.155,
+   "score_components": {
+    "trend": 0.099,
+    "setup": 0.992,
+    "volumen": 0.31,
+    "qualitaet": 1.0,
+    "bewertung": 0.752,
+    "analysten": 0.911
+   },
+   "target_methods": {
+    "atr": 13.68,
+    "struktur": 14.33
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+   "sector": "Technologie",
+   "score": 0.8293,
+   "target": 432.68,
+   "stop": 337.8,
+   "atr_at_entry": 20.495728322758918,
+   "ziel_atr": 3.02,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3023,
+   "basis_erwartung_r": 0.184,
+   "score_components": {
+    "trend": 0.167,
+    "setup": 0.935,
+    "volumen": 0.0,
+    "qualitaet": 0.988,
+    "bewertung": 0.724,
+    "analysten": 0.951,
+    "sentiment": 0.65
+   },
+   "target_methods": {
+    "atr": 414.56,
+    "struktur": 439.97
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "B",
+   "name": "Barrick Mining Corporation",
+   "sector": "Grundstoffe",
+   "score": 0.8276,
+   "target": 41.09,
+   "stop": 33.82,
+   "atr_at_entry": 1.5299221909359837,
+   "ziel_atr": 3.13,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.2767,
+   "basis_erwartung_r": 0.1585,
+   "score_components": {
+    "trend": 0.108,
+    "setup": 0.989,
+    "volumen": 0.42,
+    "qualitaet": 0.938,
+    "bewertung": 0.955,
+    "analysten": 0.83
+   },
+   "target_methods": {
+    "atr": 39.43,
+    "struktur": 41.28
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "DVN",
+   "name": "Devon Energy",
+   "sector": "Energie",
+   "score": 0.8246,
+   "target": 49.56,
+   "stop": 42.7,
+   "atr_at_entry": 1.4756682289236245,
+   "ziel_atr": 3.24,
+   "stop_atr": 1.4,
+   "basis_p_ziel": 0.2741,
+   "basis_erwartung_r": 0.2919,
+   "score_components": {
+    "trend": 0.175,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.7,
+    "bewertung": 0.872,
+    "analysten": 1.0
+   },
+   "target_methods": {
+    "atr": 48.01,
+    "struktur": 49.64
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "sector": "Technologie",
+   "score": 0.8171,
+   "target": 928.29,
+   "stop": 616.12,
+   "atr_at_entry": 64.19354665603636,
+   "ziel_atr": 3.25,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.2748,
+   "basis_erwartung_r": 0.1942,
+   "score_components": {
+    "trend": 0.156,
+    "setup": 0.95,
+    "volumen": 0.007,
+    "qualitaet": 0.997,
+    "bewertung": 1.0,
+    "analysten": 1.0,
+    "sentiment": 0.8
+   },
+   "target_methods": {
+    "atr": 856.53,
+    "struktur": 936.13
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  },
+  {
+   "symbol": "SKHY",
+   "name": "SK hynix Inc. American Depositary Shares",
+   "sector": "Technologie",
+   "score": 0.8155,
+   "target": 165.17,
+   "stop": 114.67,
+   "atr_at_entry": 10.385040603042885,
+   "ziel_atr": 3.25,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.2748,
+   "basis_erwartung_r": 0.1942,
+   "score_components": {
+    "trend": 0.141,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.995,
+    "bewertung": 1.0,
+    "analysten": 0.925
+   },
+   "target_methods": {
+    "atr": 153.56,
+    "struktur": 166.44
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-03"
+  }
+ ],
  "closed": [
   {
    "symbol": "BSX",
