@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T17:20:04+00:00",
+ "updated_at": "2026-12-03T21:25:11+00:00",
  "ki": [
   {
    "symbol": "BSX",
@@ -3581,6 +3581,166 @@
     "vix_level": null,
     "chg_21d": -0.017552257858624465
    }
+  },
+  {
+   "symbol": "ZBRA",
+   "name": "Zebra Technologies",
+   "sector": "Technologie",
+   "depot": "ki",
+   "entry_date": "2026-09-02",
+   "entry_price": 345.7028,
+   "exit_date": "2026-12-03",
+   "exit_price": 326.1568,
+   "exit_reason": "stop",
+   "shares": 2.894031,
+   "stop": 326.32,
+   "target": 376.84,
+   "pnl": -56.57,
+   "pnl_pct": -5.654,
+   "r_multiple": -1.008,
+   "days_held": 8,
+   "mfe_price": 364.75,
+   "mae_price": 325.56,
+   "mfe_r": 0.983,
+   "atr_at_entry": 10.421966081647719,
+   "ziel_atr": 3.19,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.2879,
+   "basis_erwartung_r": 0.1795,
+   "score": 0.7987,
+   "score_components": {
+    "trend": 0.982,
+    "setup": 0.807,
+    "volumen": 0.907,
+    "qualitaet": 0.556,
+    "bewertung": 0.82,
+    "analysten": 0.702
+   },
+   "target_methods": {
+    "atr": 365.77,
+    "struktur": 379.22
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "DXCM",
+   "name": "Dexcom",
+   "sector": "Gesundheit",
+   "depot": "ki",
+   "entry_date": "2026-09-09",
+   "entry_price": 83.8419,
+   "exit_date": "2026-12-03",
+   "exit_price": 72.7586,
+   "exit_reason": "stop_luecke",
+   "shares": 11.862304,
+   "stop": 80.63,
+   "target": 90.38,
+   "pnl": -131.47,
+   "pnl_pct": -13.219,
+   "r_multiple": -3.451,
+   "days_held": 4,
+   "mfe_price": 86.185,
+   "mae_price": 70.725,
+   "mfe_r": 0.73,
+   "atr_at_entry": 2.4360926295776935,
+   "ziel_atr": 2.42,
+   "stop_atr": 1.58,
+   "basis_p_ziel": 0.3552,
+   "basis_erwartung_r": 0.1278,
+   "score": 0.7349,
+   "score_components": {
+    "trend": 0.903,
+    "setup": 0.642,
+    "volumen": 1.0,
+    "qualitaet": 0.8,
+    "bewertung": 0.222,
+    "analysten": 0.708
+   },
+   "target_methods": {
+    "atr": 89.41,
+    "struktur": 92.04
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "ADSK",
+   "name": "Autodesk",
+   "sector": "Technologie",
+   "depot": "ki",
+   "entry_date": "2026-12-02",
+   "entry_price": 250.5752,
+   "exit_date": "2026-12-03",
+   "exit_price": 240.2498,
+   "exit_reason": "stop_luecke",
+   "shares": 3.79452,
+   "stop": 242.04,
+   "target": 277.23,
+   "pnl": -39.18,
+   "pnl_pct": -4.121,
+   "r_multiple": -1.21,
+   "days_held": 2,
+   "mfe_price": 254.66,
+   "mae_price": 234.65,
+   "mfe_r": 0.479,
+   "atr_at_entry": 8.646857152395787,
+   "ziel_atr": 2.45,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.3768,
+   "basis_erwartung_r": 0.1449,
+   "score": 0.8567,
+   "score_components": {
+    "trend": 0.896,
+    "setup": 1.0,
+    "volumen": 0.665,
+    "qualitaet": 0.791,
+    "bewertung": 0.614,
+    "analysten": 0.857,
+    "sentiment": 0.6
+   },
+   "target_methods": {
+    "atr": 274.46,
+    "struktur": 278.88
+   },
+   "regime_at_entry": {
+    "trend": "abwaerts",
+    "vix_level": "gestresst"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
   }
  ],
  "zufall": [
@@ -6923,58 +7083,374 @@
     "vix_level": null,
     "chg_21d": -0.017552257858624465
    }
+  },
+  {
+   "symbol": "IBM",
+   "name": "IBM",
+   "sector": "Technologie",
+   "depot": "zufall",
+   "entry_date": "2026-09-01",
+   "entry_price": 230.8254,
+   "exit_date": "2026-12-03",
+   "exit_price": 264.7526,
+   "exit_reason": "ziel_luecke",
+   "shares": 4.314229,
+   "stop": 222.18,
+   "target": 254.5,
+   "pnl": 146.37,
+   "pnl_pct": 14.698,
+   "r_multiple": 3.924,
+   "days_held": 9,
+   "mfe_price": 277.58,
+   "mae_price": 229.16,
+   "mfe_r": 5.408,
+   "atr_at_entry": 6.979362579794042,
+   "ziel_atr": 2.97,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.3132,
+   "basis_erwartung_r": 0.1689,
+   "score": 0.4685,
+   "score_components": {
+    "trend": 0.248,
+    "setup": 0.988,
+    "volumen": 0.0,
+    "qualitaet": 0.536,
+    "bewertung": 0.427,
+    "analysten": 0.515
+   },
+   "target_methods": {
+    "atr": 248.6,
+    "struktur": 257.61
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "ECHO",
+   "name": "EchoStar",
+   "sector": "Kommunikation",
+   "depot": "zufall",
+   "entry_date": "2026-09-03",
+   "entry_price": 87.5337,
+   "exit_date": "2026-12-03",
+   "exit_price": 95.1724,
+   "exit_reason": "ziel",
+   "shares": 11.416252,
+   "stop": 81.48,
+   "target": 95.22,
+   "pnl": 87.21,
+   "pnl_pct": 8.727,
+   "r_multiple": 1.262,
+   "days_held": 7,
+   "mfe_price": 96.09,
+   "mae_price": 87.095,
+   "mfe_r": 1.413,
+   "atr_at_entry": 2.9541046605945502,
+   "ziel_atr": 2.89,
+   "stop_atr": 1.76,
+   "basis_p_ziel": 0.2808,
+   "basis_erwartung_r": 0.0599,
+   "score": 0.4297,
+   "score_components": {
+    "trend": 0.092,
+    "setup": 0.822,
+    "volumen": 0.0,
+    "qualitaet": 0.109,
+    "bewertung": 0.834,
+    "analysten": 0.825
+   },
+   "target_methods": {
+    "atr": 92.28,
+    "struktur": 95.54
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "ruhig"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "J",
+   "name": "Jacobs Solutions",
+   "sector": "Industrie",
+   "depot": "zufall",
+   "entry_date": "2026-09-09",
+   "entry_price": 143.1816,
+   "exit_date": "2026-12-03",
+   "exit_price": 152.2438,
+   "exit_reason": "ziel",
+   "shares": 6.929812,
+   "stop": 139.52,
+   "target": 152.32,
+   "pnl": 62.8,
+   "pnl_pct": 6.329,
+   "r_multiple": 2.475,
+   "days_held": 4,
+   "mfe_price": 155.57,
+   "mae_price": 140.26,
+   "mfe_r": 3.383,
+   "atr_at_entry": 2.9219989008798954,
+   "ziel_atr": 2.75,
+   "stop_atr": 1.63,
+   "basis_p_ziel": 0.3236,
+   "basis_erwartung_r": 0.141,
+   "score": 0.716,
+   "score_components": {
+    "trend": 0.991,
+    "setup": 0.81,
+    "volumen": 0.611,
+    "qualitaet": 0.409,
+    "bewertung": 0.794,
+    "analysten": 0.584
+   },
+   "target_methods": {
+    "atr": 150.36,
+    "struktur": 153.0
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "TMUS",
+   "name": "T-Mobile US",
+   "sector": "Kommunikation",
+   "depot": "zufall",
+   "entry_date": "2026-09-10",
+   "entry_price": 178.7293,
+   "exit_date": "2026-12-03",
+   "exit_price": 168.5457,
+   "exit_reason": "stop_luecke",
+   "shares": 5.532644,
+   "stop": 169.43,
+   "target": 190.19,
+   "pnl": -56.34,
+   "pnl_pct": -5.698,
+   "r_multiple": -1.095,
+   "days_held": 3,
+   "mfe_price": 179.21,
+   "mae_price": 167.89,
+   "mfe_r": 0.052,
+   "atr_at_entry": 4.531718405851476,
+   "ziel_atr": 2.84,
+   "stop_atr": 1.74,
+   "basis_p_ziel": 0.2882,
+   "basis_erwartung_r": 0.0653,
+   "score": 0.5751,
+   "score_components": {
+    "trend": 0.307,
+    "setup": 0.728,
+    "volumen": 0.264,
+    "qualitaet": 0.404,
+    "bewertung": 0.788,
+    "analysten": 0.99
+   },
+   "target_methods": {
+    "atr": 185.94,
+    "struktur": 190.94
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "ALGN",
+   "name": "Align Technology",
+   "sector": "Gesundheit",
+   "depot": "zufall",
+   "entry_date": "2026-12-02",
+   "entry_price": 159.6798,
+   "exit_date": "2026-12-03",
+   "exit_price": 153.8231,
+   "exit_reason": "stop",
+   "shares": 6.134647,
+   "stop": 153.9,
+   "target": 176.65,
+   "pnl": -35.93,
+   "pnl_pct": -3.668,
+   "r_multiple": -1.013,
+   "days_held": 2,
+   "mfe_price": 159.6,
+   "mae_price": 153.345,
+   "mfe_r": -0.014,
+   "atr_at_entry": 5.239769898517296,
+   "ziel_atr": 2.83,
+   "stop_atr": 1.51,
+   "basis_p_ziel": 0.2988,
+   "basis_erwartung_r": 0.1759,
+   "score": 0.6919,
+   "score_components": {
+    "trend": 0.652,
+    "setup": 0.994,
+    "volumen": 0.0,
+    "qualitaet": 0.466,
+    "bewertung": 0.454,
+    "analysten": 0.611
+   },
+   "target_methods": {
+    "atr": 172.77,
+    "struktur": 177.0
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
+  },
+  {
+   "symbol": "FISV",
+   "name": "Fiserv",
+   "sector": "Finanzen",
+   "depot": "zufall",
+   "entry_date": "2026-12-02",
+   "entry_price": 57.989,
+   "exit_date": "2026-12-03",
+   "exit_price": 54.1029,
+   "exit_reason": "stop",
+   "shares": 16.893124,
+   "stop": 54.13,
+   "target": 63.38,
+   "pnl": -65.65,
+   "pnl_pct": -6.701,
+   "r_multiple": -1.007,
+   "days_held": 2,
+   "mfe_price": 58.33,
+   "mae_price": 53.585,
+   "mfe_r": 0.088,
+   "atr_at_entry": 2.2198170214805715,
+   "ziel_atr": 2.62,
+   "stop_atr": 1.55,
+   "basis_p_ziel": 0.3253,
+   "basis_erwartung_r": 0.1474,
+   "score": 0.748,
+   "score_components": {
+    "trend": 0.93,
+    "setup": 0.908,
+    "volumen": 0.0,
+    "analysten": 0.579
+   },
+   "target_methods": {
+    "atr": 61.94,
+    "struktur": 64.33
+   },
+   "regime_at_entry": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "regime_at_exit": {
+    "benchmark": "SPY",
+    "benchmark_close": 739.03,
+    "benchmark_sma200": 732.16,
+    "trend": "aufwaerts",
+    "gap_to_sma200": 0.009387537656719624,
+    "vix": null,
+    "vix_level": null,
+    "chg_21d": -0.02034783530846529
+   }
   }
  ],
  "statistik": {
   "ki": {
    "depot": "ki",
    "label": "Depot KI",
-   "equity": 95070.62,
-   "cash": 67002.05,
-   "open_positions": 29,
-   "return_pct": -4.93,
-   "trades": 67,
-   "max_drawdown_pct": -5.31,
-   "win_rate": 13.4,
+   "equity": 94954.67,
+   "cash": 64027.34,
+   "open_positions": 32,
+   "return_pct": -5.05,
+   "trades": 70,
+   "max_drawdown_pct": -5.42,
+   "win_rate": 12.9,
    "wins": 9,
-   "losses": 58,
-   "expectancy_r": -1.349,
+   "losses": 61,
+   "expectancy_r": -1.372,
    "avg_win_r": 2.373,
-   "avg_loss_r": -1.926,
+   "avg_loss_r": -1.924,
    "profit_factor": 0.12,
-   "avg_hold_days": 4.1,
+   "avg_hold_days": 4.2,
    "exit_reasons": {
-    "stop_luecke": 32,
-    "stop": 24,
+    "stop_luecke": 34,
+    "stop": 25,
     "ziel_luecke": 6,
     "ziel": 5
    },
-   "total_pnl": -5124.94
+   "total_pnl": -5352.16
   },
   "zufall": {
    "depot": "zufall",
    "label": "Depot Zufall",
-   "equity": 97859.11,
-   "cash": 64967.51,
+   "equity": 98019.85,
+   "cash": 65157.7,
    "open_positions": 33,
-   "return_pct": -2.14,
-   "trades": 63,
+   "return_pct": -1.98,
+   "trades": 69,
    "max_drawdown_pct": -2.16,
-   "win_rate": 30.2,
-   "wins": 19,
-   "losses": 44,
-   "expectancy_r": -0.613,
-   "avg_win_r": 2.339,
-   "avg_loss_r": -1.888,
-   "profit_factor": 0.36,
-   "avg_hold_days": 4.7,
+   "win_rate": 31.9,
+   "wins": 22,
+   "losses": 47,
+   "expectancy_r": -0.494,
+   "avg_win_r": 2.368,
+   "avg_loss_r": -1.834,
+   "profit_factor": 0.42,
+   "avg_hold_days": 4.6,
    "exit_reasons": {
-    "stop_luecke": 24,
-    "stop": 20,
-    "ziel_luecke": 12,
-    "ziel": 7
+    "stop_luecke": 25,
+    "stop": 22,
+    "ziel_luecke": 13,
+    "ziel": 9
    },
-   "total_pnl": -2545.03
+   "total_pnl": -2406.57
   }
  }
 }

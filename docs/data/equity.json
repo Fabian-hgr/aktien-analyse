@@ -1,56 +1,56 @@
 {
- "updated_at": "2026-12-02T17:20:04+00:00",
+ "updated_at": "2026-12-03T21:25:11+00:00",
  "start_capital": 100000.0,
  "statistik": {
   "ki": {
    "depot": "ki",
    "label": "Depot KI",
-   "equity": 95070.62,
-   "cash": 67002.05,
-   "open_positions": 29,
-   "return_pct": -4.93,
-   "trades": 67,
-   "max_drawdown_pct": -5.31,
-   "win_rate": 13.4,
+   "equity": 94954.67,
+   "cash": 64027.34,
+   "open_positions": 32,
+   "return_pct": -5.05,
+   "trades": 70,
+   "max_drawdown_pct": -5.42,
+   "win_rate": 12.9,
    "wins": 9,
-   "losses": 58,
-   "expectancy_r": -1.349,
+   "losses": 61,
+   "expectancy_r": -1.372,
    "avg_win_r": 2.373,
-   "avg_loss_r": -1.926,
+   "avg_loss_r": -1.924,
    "profit_factor": 0.12,
-   "avg_hold_days": 4.1,
+   "avg_hold_days": 4.2,
    "exit_reasons": {
-    "stop_luecke": 32,
-    "stop": 24,
+    "stop_luecke": 34,
+    "stop": 25,
     "ziel_luecke": 6,
     "ziel": 5
    },
-   "total_pnl": -5124.94
+   "total_pnl": -5352.16
   },
   "zufall": {
    "depot": "zufall",
    "label": "Depot Zufall",
-   "equity": 97859.11,
-   "cash": 64967.51,
+   "equity": 98019.85,
+   "cash": 65157.7,
    "open_positions": 33,
-   "return_pct": -2.14,
-   "trades": 63,
+   "return_pct": -1.98,
+   "trades": 69,
    "max_drawdown_pct": -2.16,
-   "win_rate": 30.2,
-   "wins": 19,
-   "losses": 44,
-   "expectancy_r": -0.613,
-   "avg_win_r": 2.339,
-   "avg_loss_r": -1.888,
-   "profit_factor": 0.36,
-   "avg_hold_days": 4.7,
+   "win_rate": 31.9,
+   "wins": 22,
+   "losses": 47,
+   "expectancy_r": -0.494,
+   "avg_win_r": 2.368,
+   "avg_loss_r": -1.834,
+   "profit_factor": 0.42,
+   "avg_hold_days": 4.6,
    "exit_reasons": {
-    "stop_luecke": 24,
-    "stop": 20,
-    "ziel_luecke": 12,
-    "ziel": 7
+    "stop_luecke": 25,
+    "stop": 22,
+    "ziel_luecke": 13,
+    "ziel": 9
    },
-   "total_pnl": -2545.03
+   "total_pnl": -2406.57
   }
  },
  "ki": [
@@ -517,6 +517,14 @@
    "positions": 29,
    "invested_pct": 29.52,
    "return_pct": -4.929
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 94954.67,
+   "cash": 64027.34,
+   "positions": 32,
+   "invested_pct": 32.57,
+   "return_pct": -5.045
   }
  ],
  "zufall": [
@@ -983,6 +991,14 @@
    "positions": 33,
    "invested_pct": 33.61,
    "return_pct": -2.141
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 98019.85,
+   "cash": 65157.7,
+   "positions": 33,
+   "invested_pct": 33.53,
+   "return_pct": -1.98
   }
  ],
  "spy": [
@@ -1408,8 +1424,14 @@
   },
   {
    "date": "2026-12-02",
-   "equity": 96775.21,
-   "return_pct": -3.225,
+   "equity": 96775.86,
+   "return_pct": -3.224,
+   "basis": 763.46
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 96800.09,
+   "return_pct": -3.2,
    "basis": 763.46
   }
  ]
