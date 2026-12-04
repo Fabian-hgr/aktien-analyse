@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T21:25:11+00:00",
+ "updated_at": "2026-12-04T10:58:28+00:00",
  "trades_seen": 70,
  "start": {
   "score_weights": {
@@ -17,13 +17,13 @@
   }
  },
  "score_weights": {
-  "trend": 0.0941,
-  "setup": 0.2975,
+  "trend": 0.0989,
+  "setup": 0.2912,
   "volumen": 0.0245,
-  "qualitaet": 0.2001,
-  "bewertung": 0.0222,
-  "analysten": 0.2789,
-  "sentiment": 0.0828
+  "qualitaet": 0.2027,
+  "bewertung": 0.0221,
+  "analysten": 0.2809,
+  "sentiment": 0.0797
  },
  "target_method_weights": {
   "atr": 0.9975,
@@ -32,7 +32,7 @@
  "sector_k_mult": {},
  "sector_multiplier": {},
  "regime_multiplier": {
-  "aufwaerts/ruhig": 0.839
+  "aufwaerts/ruhig": 0.801
  },
  "history": [
   {
@@ -1410,6 +1410,35 @@
     "Komponente «Analysten-Rückenwind» belohnt: obere Hälfte -1.29 R gegen untere -1.45 R aus 70 Trades (t = +0.27) → Gewicht 0.277 auf 0.279",
     "Komponente «News-Sentiment» bestraft: obere Hälfte -2.42 R gegen untere -1.13 R aus 31 Trades (t = -1.49) → Gewicht 0.086 auf 0.083",
     "Regime «aufwaerts/ruhig» bestraft: mittleres R -1.59 gegen Gesamtschnitt -1.37 aus 56 Trades (t = -1.10) → Multiplikator 0.90 auf 0.84"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "trades_total": 70,
+   "window": 70,
+   "damping": 0.342,
+   "mean_r": -1.372,
+   "score_weights": {
+    "trend": 0.0989,
+    "setup": 0.2912,
+    "volumen": 0.0245,
+    "qualitaet": 0.2027,
+    "bewertung": 0.0221,
+    "analysten": 0.2809,
+    "sentiment": 0.0797
+   },
+   "target_method_weights": {
+    "atr": 0.9975,
+    "struktur": 1.0025
+   },
+   "changes": [
+    "Komponente «Trend & relative Stärke» belohnt: obere Hälfte -0.77 R gegen untere -1.98 R aus 70 Trades (t = +2.10) → Gewicht 0.094 auf 0.099",
+    "Komponente «Setup-Qualität» bestraft: obere Hälfte -1.62 R gegen untere -1.12 R aus 70 Trades (t = -0.83) → Gewicht 0.297 auf 0.291",
+    "Komponente «Fundamentale Qualität» belohnt: obere Hälfte -1.22 R gegen untere -1.52 R aus 70 Trades (t = +0.51) → Gewicht 0.200 auf 0.203",
+    "Komponente «Bewertung vs. Branche» bestraft: obere Hälfte -1.42 R gegen untere -1.33 R aus 70 Trades (t = -0.15) → Gewicht 0.022 auf 0.022",
+    "Komponente «Analysten-Rückenwind» belohnt: obere Hälfte -1.29 R gegen untere -1.45 R aus 70 Trades (t = +0.27) → Gewicht 0.279 auf 0.281",
+    "Komponente «News-Sentiment» bestraft: obere Hälfte -2.42 R gegen untere -1.13 R aus 31 Trades (t = -1.49) → Gewicht 0.083 auf 0.080",
+    "Regime «aufwaerts/ruhig» bestraft: mittleres R -1.59 gegen Gesamtschnitt -1.37 aus 56 Trades (t = -1.10) → Multiplikator 0.84 auf 0.80"
    ]
   }
  ],
