@@ -1226,7 +1226,188 @@
    "mae_price": 19.35
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "symbol": "KDP",
+   "name": "Keurig Dr Pepper",
+   "sector": "Konsum defensiv",
+   "score": 0.6647,
+   "target": 37.79,
+   "stop": 33.23,
+   "atr_at_entry": 1.0411481250956578,
+   "ziel_atr": 2.69,
+   "stop_atr": 1.68,
+   "basis_p_ziel": 0.3056,
+   "basis_erwartung_r": 0.0621,
+   "score_components": {
+    "trend": 0.694,
+    "setup": 0.936,
+    "volumen": 0.018,
+    "qualitaet": 0.47,
+    "bewertung": 0.418,
+    "analysten": 0.59
+   },
+   "target_methods": {
+    "atr": 36.97,
+    "struktur": 38.11
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector": "Industrie",
+   "score": 0.7344,
+   "target": 488.08,
+   "stop": 433.41,
+   "atr_at_entry": 13.770180142010195,
+   "ziel_atr": 2.4,
+   "stop_atr": 1.57,
+   "basis_p_ziel": 0.3735,
+   "basis_erwartung_r": 0.14,
+   "score_components": {
+    "trend": 0.447,
+    "setup": 1.0,
+    "volumen": 0.232,
+    "qualitaet": 0.693,
+    "bewertung": 0.617,
+    "analysten": 0.643
+   },
+   "target_methods": {
+    "atr": 483.42,
+    "struktur": 489.58
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "VICI",
+   "name": "Vici Properties",
+   "sector": "Immobilien",
+   "score": 0.7442,
+   "target": 25.66,
+   "stop": 23.67,
+   "atr_at_entry": 0.46566174102735863,
+   "ziel_atr": 2.61,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.2857,
+   "basis_erwartung_r": 0.0392,
+   "score_components": {
+    "trend": 0.622,
+    "setup": 0.924,
+    "volumen": 0.237,
+    "qualitaet": 0.574,
+    "bewertung": 0.6,
+    "analysten": 0.779
+   },
+   "target_methods": {
+    "atr": 25.27,
+    "struktur": 25.71
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "EXPE",
+   "name": "Expedia Group",
+   "sector": "Konsum zyklisch",
+   "score": 0.755,
+   "target": 285.75,
+   "stop": 234.65,
+   "atr_at_entry": 11.035295637283767,
+   "ziel_atr": 2.97,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.2786,
+   "basis_erwartung_r": 0.1075,
+   "score_components": {
+    "trend": 0.115,
+    "setup": 0.969,
+    "volumen": 0.0,
+    "qualitaet": 0.591,
+    "bewertung": 0.984,
+    "analysten": 0.925
+   },
+   "target_methods": {
+    "atr": 274.6,
+    "struktur": 286.88
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "RVTY",
+   "name": "Revvity",
+   "sector": "Gesundheit",
+   "score": 0.6534,
+   "target": 168.84,
+   "stop": 147.43,
+   "atr_at_entry": 5.73787686993131,
+   "ziel_atr": 2.22,
+   "stop_atr": 1.51,
+   "basis_p_ziel": 0.3939,
+   "basis_erwartung_r": 0.1543,
+   "score_components": {
+    "trend": 0.866,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.35,
+    "bewertung": 0.085,
+    "analysten": 0.54
+   },
+   "target_methods": {
+    "atr": 168.09,
+    "struktur": 171.23
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "COIN",
+   "name": "Coinbase",
+   "sector": "Finanzen",
+   "score": 0.4486,
+   "target": 118.52,
+   "stop": 84.41,
+   "atr_at_entry": 8.400986538203608,
+   "ziel_atr": 2.51,
+   "stop_atr": 1.55,
+   "basis_p_ziel": 0.3417,
+   "basis_erwartung_r": 0.1426,
+   "score_components": {
+    "trend": 0.2,
+    "setup": 0.42,
+    "volumen": 1.0,
+    "qualitaet": 0.16,
+    "bewertung": 0.0,
+    "analysten": 0.925
+   },
+   "target_methods": {
+    "atr": 113.99,
+    "struktur": 123.04
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  }
+ ],
  "closed": [
   {
    "symbol": "TRGP",

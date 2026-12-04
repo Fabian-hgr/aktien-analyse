@@ -1200,7 +1200,190 @@
    "mae_price": 134.6
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "sector": "Technologie",
+   "score": 0.8476,
+   "target": 140.43,
+   "stop": 81.76,
+   "atr_at_entry": 12.065625671522923,
+   "ziel_atr": 3.25,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.2748,
+   "basis_erwartung_r": 0.1942,
+   "score_components": {
+    "trend": 0.182,
+    "setup": 0.915,
+    "volumen": 0.316,
+    "qualitaet": 0.999,
+    "bewertung": 1.0,
+    "analysten": 0.993,
+    "sentiment": 0.65
+   },
+   "target_methods": {
+    "atr": 126.94,
+    "struktur": 141.9
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "TER",
+   "name": "Teradyne",
+   "sector": "Technologie",
+   "score": 0.8272,
+   "target": 312.63,
+   "stop": 222.1,
+   "atr_at_entry": 20.46884138398719,
+   "ziel_atr": 2.81,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3288,
+   "basis_erwartung_r": 0.1727,
+   "score_components": {
+    "trend": 0.15,
+    "setup": 1.0,
+    "volumen": 0.204,
+    "qualitaet": 0.997,
+    "bewertung": 0.252,
+    "analysten": 0.864
+   },
+   "target_methods": {
+    "atr": 298.76,
+    "struktur": 324.14
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "sector": "Konsum zyklisch",
+   "score": 0.8259,
+   "target": 276.81,
+   "stop": 242.45,
+   "atr_at_entry": 9.775418169881917,
+   "ziel_atr": 1.85,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.4525,
+   "basis_erwartung_r": 0.0635,
+   "score_components": {
+    "trend": 0.782,
+    "setup": 0.948,
+    "volumen": 0.0,
+    "qualitaet": 0.73,
+    "bewertung": 0.583,
+    "analysten": 0.939,
+    "sentiment": 0.6
+   },
+   "target_methods": {
+    "atr": 277.84,
+    "struktur": 275.23
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco",
+   "sector": "Technologie",
+   "score": 0.804,
+   "target": 118.39,
+   "stop": 102.55,
+   "atr_at_entry": 4.0506593008863,
+   "ziel_atr": 2.3,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3996,
+   "basis_erwartung_r": 0.142,
+   "score_components": {
+    "trend": 0.652,
+    "setup": 0.87,
+    "volumen": 0.943,
+    "qualitaet": 0.914,
+    "bewertung": 0.329,
+    "analysten": 0.734
+   },
+   "target_methods": {
+    "atr": 117.72,
+    "struktur": 118.64
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "ABNB",
+   "name": "Airbnb",
+   "sector": "Konsum zyklisch",
+   "score": 0.8026,
+   "target": 195.03,
+   "stop": 172.29,
+   "atr_at_entry": 5.9547774120155115,
+   "ziel_atr": 2.15,
+   "stop_atr": 1.66,
+   "basis_p_ziel": 0.3995,
+   "basis_erwartung_r": 0.0751,
+   "score_components": {
+    "trend": 0.792,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.904,
+    "bewertung": 0.052,
+    "analysten": 0.658
+   },
+   "target_methods": {
+    "atr": 193.85,
+    "struktur": 197.57
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  },
+  {
+   "symbol": "ECHO",
+   "name": "EchoStar",
+   "sector": "Kommunikation",
+   "score": 0.8,
+   "target": 105.09,
+   "stop": 85.86,
+   "atr_at_entry": 4.478539198615964,
+   "ziel_atr": 2.59,
+   "stop_atr": 1.71,
+   "basis_p_ziel": 0.3039,
+   "basis_erwartung_r": 0.037,
+   "score_components": {
+    "trend": 0.277,
+    "setup": 1.0,
+    "volumen": 0.022,
+    "qualitaet": 0.704,
+    "bewertung": 1.0,
+    "analysten": 0.898
+   },
+   "target_methods": {
+    "atr": 101.78,
+    "struktur": 104.85
+   },
+   "regime": {
+    "trend": "aufwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-04"
+  }
+ ],
  "closed": [
   {
    "symbol": "BSX",
