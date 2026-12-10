@@ -1785,6 +1785,186 @@
    },
    "order_date": "2026-12-08",
    "tries": 1
+  },
+  {
+   "symbol": "CF",
+   "name": "CF Industries",
+   "sector": "Grundstoffe",
+   "score": 0.6465,
+   "target": 125.85,
+   "stop": 111.58,
+   "atr_at_entry": 3.447014283594061,
+   "ziel_atr": 2.52,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.3536,
+   "basis_erwartung_r": 0.1316,
+   "score_components": {
+    "trend": 0.068,
+    "setup": 0.864,
+    "volumen": 0.531,
+    "qualitaet": 0.86,
+    "bewertung": 0.92,
+    "analysten": 0.488
+   },
+   "target_methods": {
+    "atr": 124.18,
+    "struktur": 125.62
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-10"
+  },
+  {
+   "symbol": "DDOG",
+   "name": "Datadog",
+   "sector": "Technologie",
+   "score": 0.7346,
+   "target": 218.95,
+   "stop": 165.11,
+   "atr_at_entry": 12.315398935822197,
+   "ziel_atr": 2.77,
+   "stop_atr": 1.61,
+   "basis_p_ziel": 0.3355,
+   "basis_erwartung_r": 0.1729,
+   "score_components": {
+    "trend": 0.125,
+    "setup": 0.988,
+    "volumen": 0.004,
+    "qualitaet": 0.516,
+    "bewertung": 0.0,
+    "analysten": 1.0
+   },
+   "target_methods": {
+    "atr": 211.3,
+    "struktur": 226.56
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-10"
+  },
+  {
+   "symbol": "ILMN",
+   "name": "Illumina, Inc.",
+   "sector": "Gesundheit",
+   "score": 0.7196,
+   "target": 240.08,
+   "stop": 195.56,
+   "atr_at_entry": 10.87856189860238,
+   "ziel_atr": 2.58,
+   "stop_atr": 1.51,
+   "basis_p_ziel": 0.3354,
+   "basis_erwartung_r": 0.1674,
+   "score_components": {
+    "trend": 0.468,
+    "setup": 0.915,
+    "volumen": 0.0,
+    "qualitaet": 0.704,
+    "bewertung": 0.0,
+    "analysten": 0.753
+   },
+   "target_methods": {
+    "atr": 234.8,
+    "struktur": 246.84
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-10"
+  },
+  {
+   "symbol": "AEP",
+   "name": "American Electric Power",
+   "sector": "Versorger",
+   "score": 0.6933,
+   "target": 131.56,
+   "stop": 124.23,
+   "atr_at_entry": 2.192987946802094,
+   "ziel_atr": 1.78,
+   "stop_atr": 1.56,
+   "basis_p_ziel": 0.442,
+   "basis_erwartung_r": 0.0526,
+   "score_components": {
+    "trend": 0.85,
+    "setup": 0.932,
+    "volumen": 0.631,
+    "qualitaet": 0.453,
+    "bewertung": 0.312,
+    "analysten": 0.61
+   },
+   "target_methods": {
+    "atr": 131.62,
+    "struktur": 131.29
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-10"
+  },
+  {
+   "symbol": "YUM",
+   "name": "Yum! Brands",
+   "sector": "Konsum zyklisch",
+   "score": 0.656,
+   "target": 176.57,
+   "stop": 163.95,
+   "atr_at_entry": 3.1614462569521544,
+   "ziel_atr": 2.34,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.3701,
+   "basis_erwartung_r": 0.0905,
+   "score_components": {
+    "trend": 0.961,
+    "setup": 0.715,
+    "volumen": 0.368,
+    "qualitaet": 0.679,
+    "bewertung": 0.483,
+    "analysten": 0.503
+   },
+   "target_methods": {
+    "atr": 175.38,
+    "struktur": 178.89
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-10"
+  },
+  {
+   "symbol": "CMCSA",
+   "name": "Comcast",
+   "sector": "Kommunikation",
+   "score": 0.506,
+   "target": 29.34,
+   "stop": 25.76,
+   "atr_at_entry": 0.8303464591794699,
+   "ziel_atr": 2.63,
+   "stop_atr": 1.69,
+   "basis_p_ziel": 0.2988,
+   "basis_erwartung_r": 0.0453,
+   "score_components": {
+    "trend": 0.96,
+    "setup": 0.639,
+    "volumen": 0.095,
+    "qualitaet": 0.299,
+    "bewertung": 0.6,
+    "analysten": 0.381
+   },
+   "target_methods": {
+    "atr": 28.7,
+    "struktur": 29.58
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-10"
   }
  ],
  "closed": [
