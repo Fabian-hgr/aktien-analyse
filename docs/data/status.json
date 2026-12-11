@@ -1,10 +1,25 @@
 {
- "letzter_lauf": "2026-12-11T06:05:21+00:00",
- "lauf": "vorboerse",
+ "letzter_lauf": "2026-12-11T11:28:06+00:00",
+ "lauf": "abrechnung",
  "ergebnis": "fertig",
- "handelbare_ideen": 511,
- "sprachmodell": true,
- "sekunden": 492.3,
+ "tag": "2026-12-11",
+ "gefuellt": {
+  "ki": 0,
+  "zufall": 0
+ },
+ "geschlossen": {
+  "ki": 0,
+  "zufall": 0
+ },
+ "lernschritte": [
+  "Komponente \u00abTrend & relative St\u00e4rke\u00bb belohnt: obere H\u00e4lfte -0.77 R gegen untere -1.98 R aus 70 Trades (t = +2.10) \u2192 Gewicht 0.115 auf 0.120",
+  "Komponente \u00abSetup-Qualit\u00e4t\u00bb bestraft: obere H\u00e4lfte -1.62 R gegen untere -1.12 R aus 70 Trades (t = -0.83) \u2192 Gewicht 0.272 auf 0.266",
+  "Komponente \u00abFundamentale Qualit\u00e4t\u00bb belohnt: obere H\u00e4lfte -1.22 R gegen untere -1.52 R aus 70 Trades (t = +0.51) \u2192 Gewicht 0.210 auf 0.213",
+  "Komponente \u00abBewertung vs. Branche\u00bb bestraft: obere H\u00e4lfte -1.42 R gegen untere -1.33 R aus 70 Trades (t = -0.15) \u2192 Gewicht 0.022 auf 0.022",
+  "Komponente \u00abAnalysten-R\u00fcckenwind\u00bb belohnt: obere H\u00e4lfte -1.29 R gegen untere -1.45 R aus 70 Trades (t = +0.27) \u2192 Gewicht 0.286 auf 0.288",
+  "Komponente \u00abNews-Sentiment\u00bb bestraft: obere H\u00e4lfte -2.42 R gegen untere -1.13 R aus 31 Trades (t = -1.49) \u2192 Gewicht 0.071 auf 0.068"
+ ],
+ "sekunden": 0.7,
  "steuerung": {
   "paused": false,
   "changed_at": null,
