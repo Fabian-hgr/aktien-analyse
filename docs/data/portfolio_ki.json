@@ -1577,6 +1577,189 @@
    },
    "order_date": "2026-12-11",
    "tries": 1
+  },
+  {
+   "symbol": "PDD",
+   "name": "PDD Holdings Inc. American Depositary Shares",
+   "sector": "Konsum zyklisch",
+   "score": 0.8505,
+   "target": 93.81,
+   "stop": 80.93,
+   "atr_at_entry": 3.126387356053338,
+   "ziel_atr": 2.47,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.349,
+   "basis_erwartung_r": 0.0943,
+   "score_components": {
+    "trend": 0.747,
+    "setup": 1.0,
+    "volumen": 0.468,
+    "qualitaet": 0.65,
+    "bewertung": 1.0,
+    "analysten": 0.925
+   },
+   "target_methods": {
+    "atr": 92.25,
+    "struktur": 93.02
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-15"
+  },
+  {
+   "symbol": "KEYS",
+   "name": "Keysight Technologies",
+   "sector": "Technologie",
+   "score": 0.8363,
+   "target": 342.02,
+   "stop": 281.7,
+   "atr_at_entry": 13.388193821866,
+   "ziel_atr": 2.88,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.3171,
+   "basis_erwartung_r": 0.1652,
+   "score_components": {
+    "trend": 0.452,
+    "setup": 1.0,
+    "volumen": 1.0,
+    "qualitaet": 0.858,
+    "bewertung": 0.266,
+    "analysten": 0.879,
+    "sentiment": 0.75
+   },
+   "target_methods": {
+    "atr": 331.72,
+    "struktur": 348.36
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-15"
+  },
+  {
+   "symbol": "ARGX",
+   "name": "argenx SE American Depositary Shares",
+   "sector": "Gesundheit",
+   "score": 0.8322,
+   "target": 1202.34,
+   "stop": 1072.42,
+   "atr_at_entry": 35.39475802368007,
+   "ziel_atr": 2.16,
+   "stop_atr": 1.51,
+   "basis_p_ziel": 0.4032,
+   "basis_erwartung_r": 0.1478,
+   "score_components": {
+    "trend": 0.994,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.999,
+    "bewertung": 0.162,
+    "analysten": 0.627,
+    "sentiment": 0.75
+   },
+   "target_methods": {
+    "atr": 1199.59,
+    "struktur": 1213.84
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-15"
+  },
+  {
+   "symbol": "TDG",
+   "name": "TransDigm Group",
+   "sector": "Industrie",
+   "score": 0.8004,
+   "target": 1314.23,
+   "stop": 1204.56,
+   "atr_at_entry": 33.33586326768221,
+   "ziel_atr": 1.72,
+   "stop_atr": 1.57,
+   "basis_p_ziel": 0.483,
+   "basis_erwartung_r": 0.0911,
+   "score_components": {
+    "trend": 0.891,
+    "setup": 0.896,
+    "volumen": 0.723,
+    "qualitaet": 0.854,
+    "bewertung": 0.475,
+    "analysten": 0.665
+   },
+   "target_methods": {
+    "atr": 1325.17,
+    "struktur": 1302.95
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-15"
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "sector": "Konsum zyklisch",
+   "score": 0.7877,
+   "target": 272.93,
+   "stop": 239.47,
+   "atr_at_entry": 8.418317823965582,
+   "ziel_atr": 2.33,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.3727,
+   "basis_erwartung_r": 0.0887,
+   "score_components": {
+    "trend": 0.442,
+    "setup": 0.895,
+    "volumen": 0.073,
+    "qualitaet": 0.73,
+    "bewertung": 0.551,
+    "analysten": 0.987,
+    "sentiment": 0.65
+   },
+   "target_methods": {
+    "atr": 269.94,
+    "struktur": 275.23
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-15"
+  },
+  {
+   "symbol": "UAL",
+   "name": "United Airlines Holdings",
+   "sector": "Industrie",
+   "score": 0.7808,
+   "target": 122.71,
+   "stop": 100.87,
+   "atr_at_entry": 5.0582017202205005,
+   "ziel_atr": 2.74,
+   "stop_atr": 1.57,
+   "basis_p_ziel": 0.3208,
+   "basis_erwartung_r": 0.1544,
+   "score_components": {
+    "trend": 0.476,
+    "setup": 1.0,
+    "volumen": 0.119,
+    "qualitaet": 0.471,
+    "bewertung": 0.844,
+    "analysten": 0.986
+   },
+   "target_methods": {
+    "atr": 119.17,
+    "struktur": 122.02
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-15"
   }
  ],
  "closed": [
