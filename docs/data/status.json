@@ -1,10 +1,28 @@
 {
- "letzter_lauf": "2026-12-15T10:23:21+00:00",
- "lauf": "vorboerse",
+ "letzter_lauf": "2026-12-15T15:57:49+00:00",
+ "lauf": "abrechnung",
  "ergebnis": "fertig",
- "handelbare_ideen": 515,
- "sprachmodell": true,
- "sekunden": 847.3,
+ "tag": "2026-12-15",
+ "gefuellt": {
+  "ki": 18,
+  "zufall": 18
+ },
+ "geschlossen": {
+  "ki": 15,
+  "zufall": 23
+ },
+ "lernschritte": [
+  "Komponente \u00abTrend & relative St\u00e4rke\u00bb belohnt: obere H\u00e4lfte -1.13 R gegen untere -1.42 R aus 85 Trades (t = +0.56) \u2192 Gewicht 0.120 auf 0.122",
+  "Komponente \u00abSetup-Qualit\u00e4t\u00bb bestraft: obere H\u00e4lfte -1.40 R gegen untere -1.12 R aus 85 Trades (t = -0.53) \u2192 Gewicht 0.266 auf 0.262",
+  "Komponente \u00abVolumenbest\u00e4tigung\u00bb belohnt: obere H\u00e4lfte -1.16 R gegen untere -1.33 R aus 85 Trades (t = +0.34) \u2192 Gewicht 0.025 auf 0.025",
+  "Komponente \u00abFundamentale Qualit\u00e4t\u00bb belohnt: obere H\u00e4lfte -1.18 R gegen untere -1.25 R aus 85 Trades (t = +0.15) \u2192 Gewicht 0.212 auf 0.213",
+  "Komponente \u00abBewertung vs. Branche\u00bb bestraft: obere H\u00e4lfte -1.27 R gegen untere -1.21 R aus 85 Trades (t = -0.13) \u2192 Gewicht 0.022 auf 0.022",
+  "Komponente \u00abAnalysten-R\u00fcckenwind\u00bb belohnt: obere H\u00e4lfte -1.12 R gegen untere -1.39 R aus 85 Trades (t = +0.52) \u2192 Gewicht 0.287 auf 0.292",
+  "Komponente \u00abNews-Sentiment\u00bb bestraft: obere H\u00e4lfte -2.28 R gegen untere -1.27 R aus 35 Trades (t = -1.26) \u2192 Gewicht 0.068 auf 0.065",
+  "Zielweite Technologie: Ziel in 14 % der 28 Trades erreicht, Basisquote 34 % (t = -2.21) \u2192 Multiplikator von 1.00 auf 0.98",
+  "Regime \u00abaufwaerts/ruhig\u00bb bestraft: mittleres R -1.49 gegen Gesamtschnitt -1.26 aus 58 Trades (t = -1.28) \u2192 Multiplikator 0.75 auf 0.72"
+ ],
+ "sekunden": 0.8,
  "steuerung": {
   "paused": false,
   "changed_at": null,
