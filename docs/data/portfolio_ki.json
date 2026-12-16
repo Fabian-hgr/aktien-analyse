@@ -1315,7 +1315,189 @@
    "mae_price": 108.83
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "sector": "Kommunikation",
+   "score": 0.8578,
+   "target": 722.88,
+   "stop": 614.32,
+   "atr_at_entry": 25.912149484715204,
+   "ziel_atr": 2.5,
+   "stop_atr": 1.68,
+   "basis_p_ziel": 0.3211,
+   "basis_erwartung_r": 0.0527,
+   "score_components": {
+    "trend": 0.644,
+    "setup": 1.0,
+    "volumen": 0.001,
+    "qualitaet": 0.966,
+    "bewertung": 0.422,
+    "analysten": 0.97,
+    "sentiment": 0.3
+   },
+   "target_methods": {
+    "atr": 706.46,
+    "struktur": 734.94
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-16"
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Technologie",
+   "score": 0.8322,
+   "target": 130.78,
+   "stop": 97.02,
+   "atr_at_entry": 6.9963302997707695,
+   "ziel_atr": 3.2,
+   "stop_atr": 1.62,
+   "basis_p_ziel": 0.2787,
+   "basis_erwartung_r": 0.18,
+   "score_components": {
+    "trend": 0.093,
+    "setup": 1.0,
+    "volumen": 1.0,
+    "qualitaet": 0.805,
+    "bewertung": 0.58,
+    "analysten": 1.0,
+    "sentiment": 0.9
+   },
+   "target_methods": {
+    "atr": 122.84,
+    "struktur": 131.86
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-16"
+  },
+  {
+   "symbol": "HWM",
+   "name": "Howmet Aerospace",
+   "sector": "Industrie",
+   "score": 0.8189,
+   "target": 255.6,
+   "stop": 222.61,
+   "atr_at_entry": 7.925217896701564,
+   "ziel_atr": 2.59,
+   "stop_atr": 1.57,
+   "basis_p_ziel": 0.3428,
+   "basis_erwartung_r": 0.1473,
+   "score_components": {
+    "trend": 0.668,
+    "setup": 0.798,
+    "volumen": 0.498,
+    "qualitaet": 0.889,
+    "bewertung": 0.32,
+    "analysten": 0.914
+   },
+   "target_methods": {
+    "atr": 251.28,
+    "struktur": 260.37
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-16"
+  },
+  {
+   "symbol": "AMT",
+   "name": "American Tower",
+   "sector": "Immobilien",
+   "score": 0.7908,
+   "target": 201.37,
+   "stop": 185.05,
+   "atr_at_entry": 3.9729515115893403,
+   "ziel_atr": 2.47,
+   "stop_atr": 1.64,
+   "basis_p_ziel": 0.3042,
+   "basis_erwartung_r": 0.0404,
+   "score_components": {
+    "trend": 0.876,
+    "setup": 1.0,
+    "volumen": 0.66,
+    "qualitaet": 0.613,
+    "bewertung": 0.432,
+    "analysten": 0.736
+   },
+   "target_methods": {
+    "atr": 198.58,
+    "struktur": 202.23
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-16"
+  },
+  {
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies Corp. Class A Common Stock",
+   "sector": "Industrie",
+   "score": 0.7868,
+   "target": 167.98,
+   "stop": 137.93,
+   "atr_at_entry": 7.1660095356339175,
+   "ziel_atr": 2.62,
+   "stop_atr": 1.57,
+   "basis_p_ziel": 0.3386,
+   "basis_erwartung_r": 0.1487,
+   "score_components": {
+    "trend": 0.548,
+    "setup": 1.0,
+    "volumen": 0.676,
+    "qualitaet": 0.576,
+    "bewertung": 0.0,
+    "analysten": 0.925,
+    "sentiment": 0.75
+   },
+   "target_methods": {
+    "atr": 163.86,
+    "struktur": 172.08
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-16"
+  },
+  {
+   "symbol": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "sector": "Kommunikation",
+   "score": 0.783,
+   "target": 64.93,
+   "stop": 59.22,
+   "atr_at_entry": 1.6076779742746106,
+   "ziel_atr": 1.86,
+   "stop_atr": 1.69,
+   "basis_p_ziel": 0.4313,
+   "basis_erwartung_r": 0.0407,
+   "score_components": {
+    "trend": 0.863,
+    "setup": 0.943,
+    "volumen": 0.0,
+    "qualitaet": 0.631
+   },
+   "target_methods": {
+    "atr": 64.94,
+    "struktur": 64.6
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-16"
+  }
+ ],
  "closed": [
   {
    "symbol": "BSX",
