@@ -1042,194 +1042,6 @@
  ],
  "pending": [
   {
-   "symbol": "SPCX",
-   "name": "Space Exploration Technologies Corp. Class A Common Stock",
-   "sector": "Industrie",
-   "score": 0.7868,
-   "target": 167.98,
-   "stop": 137.93,
-   "atr_at_entry": 7.1660095356339175,
-   "ziel_atr": 2.62,
-   "stop_atr": 1.57,
-   "basis_p_ziel": 0.3386,
-   "basis_erwartung_r": 0.1487,
-   "score_components": {
-    "trend": 0.548,
-    "setup": 1.0,
-    "volumen": 0.676,
-    "qualitaet": 0.576,
-    "bewertung": 0.0,
-    "analysten": 0.925,
-    "sentiment": 0.75
-   },
-   "target_methods": {
-    "atr": 163.86,
-    "struktur": 172.08
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "WAT",
-   "name": "Waters Corporation",
-   "sector": "Gesundheit",
-   "score": 0.658,
-   "target": 487.35,
-   "stop": 442.5,
-   "atr_at_entry": 12.16242616062608,
-   "ziel_atr": 2.18,
-   "stop_atr": 1.51,
-   "basis_p_ziel": 0.4004,
-   "basis_erwartung_r": 0.1485,
-   "score_components": {
-    "trend": 0.873,
-    "setup": 0.861,
-    "volumen": 0.242,
-    "qualitaet": 0.442,
-    "bewertung": 0.012,
-    "analysten": 0.627
-   },
-   "target_methods": {
-    "atr": 486.2,
-    "struktur": 491.59
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "EBAY",
-   "name": "eBay Inc.",
-   "sector": "Konsum zyklisch",
-   "score": 0.5994,
-   "target": 111.14,
-   "stop": 94.13,
-   "atr_at_entry": 3.739405438837472,
-   "ziel_atr": 2.9,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.2893,
-   "basis_erwartung_r": 0.1131,
-   "score_components": {
-    "trend": 0.26,
-    "setup": 0.452,
-    "volumen": 0.0,
-    "qualitaet": 0.678,
-    "bewertung": 0.465,
-    "analysten": 0.876
-   },
-   "target_methods": {
-    "atr": 107.67,
-    "struktur": 111.83
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "VST",
-   "name": "Vistra Corp.",
-   "sector": "Versorger",
-   "score": 0.7541,
-   "target": 145.83,
-   "stop": 119.89,
-   "atr_at_entry": 6.110677862292997,
-   "ziel_atr": 2.69,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.279,
-   "basis_erwartung_r": 0.0598,
-   "score_components": {
-    "trend": 0.174,
-    "setup": 0.981,
-    "volumen": 0.204,
-    "qualitaet": 0.658,
-    "bewertung": 0.644,
-    "analysten": 0.986,
-    "sentiment": 0.45
-   },
-   "target_methods": {
-    "atr": 140.39,
-    "struktur": 146.32
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "PEP",
-   "name": "PepsiCo",
-   "sector": "Konsum defensiv",
-   "score": 0.5753,
-   "target": 144.64,
-   "stop": 132.58,
-   "atr_at_entry": 2.905386550571355,
-   "ziel_atr": 2.49,
-   "stop_atr": 1.66,
-   "basis_p_ziel": 0.3332,
-   "basis_erwartung_r": 0.062,
-   "score_components": {
-    "trend": 0.475,
-    "setup": 0.936,
-    "volumen": 0.603,
-    "qualitaet": 0.487,
-    "bewertung": 0.34,
-    "analysten": 0.373
-   },
-   "target_methods": {
-    "atr": 142.93,
-    "struktur": 146.08
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "TKO",
-   "name": "TKO Group Holdings",
-   "sector": "Kommunikation",
-   "score": 0.5354,
-   "target": 234.28,
-   "stop": 210.91,
-   "atr_at_entry": 5.9510691785827206,
-   "ziel_atr": 2.24,
-   "stop_atr": 1.69,
-   "basis_p_ziel": 0.3638,
-   "basis_erwartung_r": 0.0469,
-   "score_components": {
-    "trend": 0.922,
-    "setup": 0.406,
-    "volumen": 0.331,
-    "qualitaet": 0.479,
-    "bewertung": 0.228,
-    "analysten": 0.571
-   },
-   "target_methods": {
-    "atr": 232.07,
-    "struktur": 238.61
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
    "symbol": "FOX",
    "name": "Fox Corporation (Class B)",
    "sector": "Kommunikation",
@@ -1256,7 +1068,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-16",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "WYNN",
@@ -1287,7 +1099,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-16",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "GS",
@@ -1318,7 +1130,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-16",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "HAS",
@@ -1349,7 +1161,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-16",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "KEY",
@@ -1380,7 +1192,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-16",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "PHM",
@@ -1411,7 +1223,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-16",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "RL",
@@ -1441,7 +1253,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-17"
+   "order_date": "2026-12-17",
+   "tries": 1
   },
   {
    "symbol": "HWM",
@@ -1472,7 +1285,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-17"
+   "order_date": "2026-12-17",
+   "tries": 1
   },
   {
    "symbol": "HII",
@@ -1502,7 +1316,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-17"
+   "order_date": "2026-12-17",
+   "tries": 1
   },
   {
    "symbol": "OXY",
@@ -1532,7 +1347,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-17"
+   "order_date": "2026-12-17",
+   "tries": 1
   },
   {
    "symbol": "CLX",
@@ -1562,7 +1378,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-17"
+   "order_date": "2026-12-17",
+   "tries": 1
   },
   {
    "symbol": "USB",
@@ -1592,7 +1409,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-17"
+   "order_date": "2026-12-17",
+   "tries": 1
   }
  ],
  "closed": [
@@ -7008,6 +6826,14 @@
    "positions": 28,
    "invested_pct": 28.22,
    "return_pct": -3.41
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 96589.94,
+   "cash": 69332.88,
+   "positions": 28,
+   "invested_pct": 28.22,
+   "return_pct": -3.41
   }
  ],
  "skipped": [
@@ -8659,6 +8485,36 @@
   {
    "date": "2026-12-11",
    "symbol": "CRM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "SPCX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "WAT",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "EBAY",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "VST",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "PEP",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "TKO",
    "reason": "Kein Kurs an drei Handelstagen"
   }
  ]
