@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'flashcards.dart';
 import 'quiz.dart';
 import 'store.dart';
+import 'wordlist.dart';
 
 late Store store;
 
@@ -169,6 +170,13 @@ class _HomePageState extends State<HomePage> {
           Text('${p.length} Wörter ausgewählt',
               style: TextStyle(color: cs.outline)),
           const SizedBox(height: 12),
+          FilledButton.tonalIcon(
+            style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
+            onPressed: () => open(WordListPage(units: {...selected})),
+            icon: const Icon(Icons.list_alt),
+            label: const Text('Wortliste (alle Wörter ansehen)'),
+          ),
+          const SizedBox(height: 10),
           FilledButton.icon(
             style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(56)),
             onPressed: () => start('cards'),
