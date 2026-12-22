@@ -1317,193 +1317,6 @@
  ],
  "pending": [
   {
-   "symbol": "RDDT",
-   "name": "Reddit",
-   "sector": "Kommunikation",
-   "score": 0.7686,
-   "target": 111.24,
-   "stop": 87.11,
-   "atr_at_entry": 5.313502837096141,
-   "ziel_atr": 2.86,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.2757,
-   "basis_erwartung_r": 0.0648,
-   "score_components": {
-    "trend": 0.151,
-    "setup": 0.872,
-    "volumen": 0.694,
-    "qualitaet": 0.999,
-    "bewertung": 0.907,
-    "analysten": 0.925
-   },
-   "target_methods": {
-    "atr": 106.0,
-    "struktur": 111.84
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "GE",
-   "name": "GE Aerospace",
-   "sector": "Industrie",
-   "score": 0.7678,
-   "target": 348.14,
-   "stop": 313.9,
-   "atr_at_entry": 9.698407786294931,
-   "ziel_atr": 1.96,
-   "stop_atr": 1.57,
-   "basis_p_ziel": 0.44,
-   "basis_erwartung_r": 0.1063,
-   "score_components": {
-    "trend": 0.863,
-    "setup": 0.908,
-    "volumen": 0.173,
-    "qualitaet": 0.739,
-    "bewertung": 0.266,
-    "analysten": 0.738,
-    "sentiment": 0.65
-   },
-   "target_methods": {
-    "atr": 348.99,
-    "struktur": 349.11
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "NRG",
-   "name": "NRG Energy",
-   "sector": "Versorger",
-   "score": 0.767,
-   "target": 111.0,
-   "stop": 93.8,
-   "atr_at_entry": 4.582221527626207,
-   "ziel_atr": 2.2,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.3574,
-   "basis_erwartung_r": 0.0533,
-   "score_components": {
-    "trend": 0.386,
-    "setup": 0.987,
-    "volumen": 0.23,
-    "qualitaet": 0.535,
-    "bewertung": 0.794,
-    "analysten": 0.945
-   },
-   "target_methods": {
-    "atr": 109.17,
-    "struktur": 109.76
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "EW",
-   "name": "Edwards Lifesciences",
-   "sector": "Gesundheit",
-   "score": 0.7584,
-   "target": 108.88,
-   "stop": 101.2,
-   "atr_at_entry": 2.24372503382023,
-   "ziel_atr": 1.91,
-   "stop_atr": 1.51,
-   "basis_p_ziel": 0.4475,
-   "basis_erwartung_r": 0.1344,
-   "score_components": {
-    "trend": 0.923,
-    "setup": 0.989,
-    "volumen": 0.183,
-    "qualitaet": 0.551,
-    "bewertung": 0.0,
-    "analysten": 0.742
-   },
-   "target_methods": {
-    "atr": 109.27,
-    "struktur": 108.93
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "HUM",
-   "name": "Humana",
-   "sector": "Gesundheit",
-   "score": 0.7574,
-   "target": 458.79,
-   "stop": 392.3,
-   "atr_at_entry": 16.559055733704078,
-   "ziel_atr": 2.51,
-   "stop_atr": 1.51,
-   "basis_p_ziel": 0.3439,
-   "basis_erwartung_r": 0.1617,
-   "score_components": {
-    "trend": 0.859,
-    "setup": 0.984,
-    "volumen": 0.0,
-    "qualitaet": 0.42,
-    "bewertung": 0.43,
-    "analysten": 0.849
-   },
-   "target_methods": {
-    "atr": 451.8,
-    "struktur": 462.73
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
-   "symbol": "SN",
-   "name": "SharkNinja",
-   "sector": "Konsum zyklisch",
-   "score": 0.7537,
-   "target": 263.45,
-   "stop": 228.94,
-   "atr_at_entry": 8.765730231536626,
-   "ziel_atr": 2.29,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.3789,
-   "basis_erwartung_r": 0.0872,
-   "score_components": {
-    "trend": 0.965,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.785,
-    "bewertung": 0.0,
-    "analysten": 0.546
-   },
-   "target_methods": {
-    "atr": 260.67,
-    "struktur": 269.33
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-16",
-   "tries": 2
-  },
-  {
    "symbol": "SNDK",
    "name": "Sandisk",
    "sector": "Technologie",
@@ -1533,7 +1346,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-17",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "ASML",
@@ -1564,7 +1377,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-17",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "TXN",
@@ -1595,7 +1408,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-17",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "CEG",
@@ -1626,7 +1439,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-17",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "NFLX",
@@ -1657,7 +1470,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-17",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "MLM",
@@ -1688,7 +1501,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-17",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "META",
@@ -1719,7 +1532,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-18"
+   "order_date": "2026-12-18",
+   "tries": 1
   },
   {
    "symbol": "APH",
@@ -1749,7 +1563,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-18"
+   "order_date": "2026-12-18",
+   "tries": 1
   },
   {
    "symbol": "GOOGL",
@@ -1779,7 +1594,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-18"
+   "order_date": "2026-12-18",
+   "tries": 1
   },
   {
    "symbol": "TSM",
@@ -1810,7 +1626,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-18"
+   "order_date": "2026-12-18",
+   "tries": 1
   },
   {
    "symbol": "FOX",
@@ -1838,7 +1655,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-18"
+   "order_date": "2026-12-18",
+   "tries": 1
   },
   {
    "symbol": "AMAT",
@@ -1869,7 +1687,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-18"
+   "order_date": "2026-12-18",
+   "tries": 1
   },
   {
    "symbol": "MSFT",
@@ -1900,7 +1719,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-21"
+   "order_date": "2026-12-21",
+   "tries": 1
   },
   {
    "symbol": "ORCL",
@@ -1931,7 +1751,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-21"
+   "order_date": "2026-12-21",
+   "tries": 1
   },
   {
    "symbol": "GOOG",
@@ -1962,7 +1783,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-21"
+   "order_date": "2026-12-21",
+   "tries": 1
   },
   {
    "symbol": "TER",
@@ -1992,7 +1814,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-21"
+   "order_date": "2026-12-21",
+   "tries": 1
   },
   {
    "symbol": "SPCX",
@@ -2023,7 +1846,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-21"
+   "order_date": "2026-12-21",
+   "tries": 1
   },
   {
    "symbol": "SBAC",
@@ -2053,7 +1877,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-21"
+   "order_date": "2026-12-21",
+   "tries": 1
   }
  ],
  "closed": [
@@ -7142,6 +6967,14 @@
    "positions": 35,
    "invested_pct": 35.26,
    "return_pct": -6.12
+  },
+  {
+   "date": "2026-12-22",
+   "equity": 93879.79,
+   "cash": 60776.61,
+   "positions": 35,
+   "invested_pct": 35.26,
+   "return_pct": -6.12
   }
  ],
  "skipped": [
@@ -8823,6 +8656,36 @@
   {
    "date": "2026-12-18",
    "symbol": "FOX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "RDDT",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "GE",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "NRG",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "EW",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "HUM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-22",
+   "symbol": "SN",
    "reason": "Kein Kurs an drei Handelstagen"
   }
  ]
