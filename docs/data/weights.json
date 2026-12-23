@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T03:10:25+00:00",
+ "updated_at": "2026-12-23T02:01:58+00:00",
  "trades_seen": 85,
  "start": {
   "score_weights": {
@@ -17,20 +17,20 @@
   }
  },
  "score_weights": {
-  "trend": 0.1291,
-  "setup": 0.245,
-  "volumen": 0.0255,
-  "qualitaet": 0.2156,
-  "bewertung": 0.0212,
-  "analysten": 0.3073,
-  "sentiment": 0.0563
+  "trend": 0.1309,
+  "setup": 0.2409,
+  "volumen": 0.0257,
+  "qualitaet": 0.2161,
+  "bewertung": 0.0211,
+  "analysten": 0.3112,
+  "sentiment": 0.0542
  },
  "target_method_weights": {
   "atr": 0.9975,
   "struktur": 1.0025
  },
  "sector_k_mult": {
-  "Technologie": 0.906
+  "Technologie": 0.891
  },
  "sector_multiplier": {},
  "regime_multiplier": {
@@ -1709,6 +1709,36 @@
     "Komponente «Analysten-Rückenwind» belohnt: obere Hälfte -1.12 R gegen untere -1.39 R aus 85 Trades (t = +0.52) → Gewicht 0.303 auf 0.308",
     "Komponente «News-Sentiment» bestraft: obere Hälfte -2.28 R gegen untere -1.27 R aus 35 Trades (t = -1.26) → Gewicht 0.059 auf 0.056",
     "Zielweite Technologie: Ziel in 14 % der 28 Trades erreicht, Basisquote 34 % (t = -2.21) → Multiplikator von 0.92 auf 0.91"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "trades_total": 85,
+   "window": 85,
+   "damping": 0.376,
+   "mean_r": -1.255,
+   "score_weights": {
+    "trend": 0.1309,
+    "setup": 0.2409,
+    "volumen": 0.0257,
+    "qualitaet": 0.2161,
+    "bewertung": 0.0211,
+    "analysten": 0.3112,
+    "sentiment": 0.0542
+   },
+   "target_method_weights": {
+    "atr": 0.9975,
+    "struktur": 1.0025
+   },
+   "changes": [
+    "Komponente «Trend & relative Stärke» belohnt: obere Hälfte -1.13 R gegen untere -1.42 R aus 85 Trades (t = +0.56) → Gewicht 0.129 auf 0.131",
+    "Komponente «Setup-Qualität» bestraft: obere Hälfte -1.40 R gegen untere -1.12 R aus 85 Trades (t = -0.53) → Gewicht 0.245 auf 0.241",
+    "Komponente «Volumenbestätigung» belohnt: obere Hälfte -1.16 R gegen untere -1.33 R aus 85 Trades (t = +0.34) → Gewicht 0.025 auf 0.026",
+    "Komponente «Fundamentale Qualität» belohnt: obere Hälfte -1.18 R gegen untere -1.25 R aus 85 Trades (t = +0.15) → Gewicht 0.216 auf 0.216",
+    "Komponente «Bewertung vs. Branche» bestraft: obere Hälfte -1.27 R gegen untere -1.21 R aus 85 Trades (t = -0.13) → Gewicht 0.021 auf 0.021",
+    "Komponente «Analysten-Rückenwind» belohnt: obere Hälfte -1.12 R gegen untere -1.39 R aus 85 Trades (t = +0.52) → Gewicht 0.307 auf 0.312",
+    "Komponente «News-Sentiment» bestraft: obere Hälfte -2.28 R gegen untere -1.27 R aus 35 Trades (t = -1.26) → Gewicht 0.056 auf 0.054",
+    "Zielweite Technologie: Ziel in 14 % der 28 Trades erreicht, Basisquote 34 % (t = -2.21) → Multiplikator von 0.91 auf 0.89"
    ]
   }
  ],

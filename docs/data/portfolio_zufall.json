@@ -1042,193 +1042,6 @@
  ],
  "pending": [
   {
-   "symbol": "RL",
-   "name": "Ralph Lauren Corporation",
-   "sector": "Konsum zyklisch",
-   "score": 0.6927,
-   "target": 411.48,
-   "stop": 363.96,
-   "atr_at_entry": 11.93900656084324,
-   "ziel_atr": 2.33,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.3717,
-   "basis_erwartung_r": 0.0889,
-   "score_components": {
-    "trend": 0.67,
-    "setup": 0.833,
-    "volumen": 0.333,
-    "qualitaet": 0.63,
-    "bewertung": 0.647,
-    "analysten": 0.661
-   },
-   "target_methods": {
-    "atr": 407.18,
-    "struktur": 413.4
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-17",
-   "tries": 2
-  },
-  {
-   "symbol": "HWM",
-   "name": "Howmet Aerospace",
-   "sector": "Industrie",
-   "score": 0.8101,
-   "target": 254.93,
-   "stop": 222.83,
-   "atr_at_entry": 7.709130904080461,
-   "ziel_atr": 2.59,
-   "stop_atr": 1.57,
-   "basis_p_ziel": 0.3427,
-   "basis_erwartung_r": 0.1474,
-   "score_components": {
-    "trend": 0.669,
-    "setup": 0.804,
-    "volumen": 0.1,
-    "qualitaet": 0.889,
-    "bewertung": 0.32,
-    "analysten": 0.915,
-    "sentiment": 0.8
-   },
-   "target_methods": {
-    "atr": 250.72,
-    "struktur": 259.56
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-17",
-   "tries": 2
-  },
-  {
-   "symbol": "HII",
-   "name": "Huntington Ingalls Industries",
-   "sector": "Industrie",
-   "score": 0.6145,
-   "target": 316.01,
-   "stop": 281.44,
-   "atr_at_entry": 7.514134761042364,
-   "ziel_atr": 3.03,
-   "stop_atr": 1.57,
-   "basis_p_ziel": 0.2813,
-   "basis_erwartung_r": 0.1668,
-   "score_components": {
-    "trend": 0.669,
-    "setup": 0.648,
-    "volumen": 0.462,
-    "qualitaet": 0.444,
-    "bewertung": 0.449,
-    "analysten": 0.71
-   },
-   "target_methods": {
-    "atr": 308.62,
-    "struktur": 317.24
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-17",
-   "tries": 2
-  },
-  {
-   "symbol": "OXY",
-   "name": "Occidental Petroleum",
-   "sector": "Energie",
-   "score": 0.6111,
-   "target": 52.82,
-   "stop": 46.33,
-   "atr_at_entry": 1.4241125688347254,
-   "ziel_atr": 3.16,
-   "stop_atr": 1.4,
-   "basis_p_ziel": 0.2818,
-   "basis_erwartung_r": 0.2819,
-   "score_components": {
-    "trend": 0.202,
-    "setup": 0.333,
-    "volumen": 0.275,
-    "qualitaet": 0.759,
-    "bewertung": 0.818,
-    "analysten": 0.925
-   },
-   "target_methods": {
-    "atr": 51.44,
-    "struktur": 52.99
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-17",
-   "tries": 2
-  },
-  {
-   "symbol": "CLX",
-   "name": "Clorox",
-   "sector": "Konsum defensiv",
-   "score": 0.614,
-   "target": 114.84,
-   "stop": 104.74,
-   "atr_at_entry": 2.7633400533057753,
-   "ziel_atr": 2.0,
-   "stop_atr": 1.66,
-   "basis_p_ziel": 0.4129,
-   "basis_erwartung_r": 0.0515,
-   "score_components": {
-    "trend": 0.97,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.613,
-    "bewertung": 0.364,
-    "analysten": 0.209
-   },
-   "target_methods": {
-    "atr": 114.58,
-    "struktur": 115.51
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-17",
-   "tries": 2
-  },
-  {
-   "symbol": "USB",
-   "name": "U.S. Bancorp",
-   "sector": "Finanzen",
-   "score": 0.5645,
-   "target": 54.65,
-   "stop": 48.63,
-   "atr_at_entry": 1.340751763102573,
-   "ziel_atr": 2.93,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.2769,
-   "basis_erwartung_r": 0.1481,
-   "score_components": {
-    "trend": 0.209,
-    "setup": 0.333,
-    "volumen": 0.293,
-    "qualitaet": 0.613,
-    "bewertung": 0.466,
-    "analysten": 0.905
-   },
-   "target_methods": {
-    "atr": 53.33,
-    "struktur": 54.77
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-17",
-   "tries": 2
-  },
-  {
    "symbol": "PNW",
    "name": "Pinnacle West Capital",
    "sector": "Versorger",
@@ -1257,7 +1070,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-18",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "HAL",
@@ -1288,7 +1101,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-18",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "ETR",
@@ -1319,7 +1132,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-18",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "RBLX",
@@ -1349,7 +1162,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-18",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "PSX",
@@ -1380,7 +1193,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-18",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "SBUX",
@@ -1411,7 +1224,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-18",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "SMCI",
@@ -1442,7 +1255,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-21",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "URI",
@@ -1473,7 +1286,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-21",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "XOM",
@@ -1504,7 +1317,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-21",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "HPQ",
@@ -1535,7 +1348,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-21",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "OMC",
@@ -1566,7 +1379,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-21",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "COIN",
@@ -1597,7 +1410,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-21",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "VICI",
@@ -1627,7 +1440,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-22"
+   "order_date": "2026-12-22",
+   "tries": 1
   },
   {
    "symbol": "PPG",
@@ -1657,7 +1471,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-22"
+   "order_date": "2026-12-22",
+   "tries": 1
   },
   {
    "symbol": "MCD",
@@ -1687,7 +1502,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-22"
+   "order_date": "2026-12-22",
+   "tries": 1
   },
   {
    "symbol": "PEP",
@@ -1717,7 +1533,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-22"
+   "order_date": "2026-12-22",
+   "tries": 1
   },
   {
    "symbol": "DTE",
@@ -1747,7 +1564,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-22"
+   "order_date": "2026-12-22",
+   "tries": 1
   },
   {
    "symbol": "VLO",
@@ -1777,7 +1595,8 @@
     "trend": "abwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-22"
+   "order_date": "2026-12-22",
+   "tries": 1
   }
  ],
  "closed": [
@@ -7209,6 +7028,14 @@
    "positions": 28,
    "invested_pct": 28.22,
    "return_pct": -3.41
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 96589.94,
+   "cash": 69332.88,
+   "positions": 28,
+   "invested_pct": 28.22,
+   "return_pct": -3.41
   }
  ],
  "skipped": [
@@ -8920,6 +8747,36 @@
   {
    "date": "2026-12-22",
    "symbol": "PHM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "RL",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "HWM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "HII",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "OXY",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "CLX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-23",
+   "symbol": "USB",
    "reason": "Kein Kurs an drei Handelstagen"
   }
  ]
