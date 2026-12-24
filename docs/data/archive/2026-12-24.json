@@ -1,0 +1,2229 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T19:00:43+00:00",
+ "regime": {
+  "benchmark": "SPY",
+  "benchmark_close": 734.48,
+  "benchmark_sma200": 732.48,
+  "trend": "aufwaerts",
+  "gap_to_sma200": 0.00273661030300687,
+  "vix": 14.82,
+  "vix_level": "ruhig",
+  "chg_21d": 0.01981366545868557
+ },
+ "kalibrierung": {
+  "gemessen_am": "2026-12-19T12:39:48+00:00",
+  "beobachtungen": 212349,
+  "horizont": 15,
+  "text": "Kalibriert am 19.12.2026 \u00fcber 212'349 Beobachtungen: Median aufw\u00e4rts 1.996 ATR, abw\u00e4rts 1.598 ATR in 15 Handelstagen."
+ },
+ "universe_size": 529,
+ "position_pct": 0.01,
+ "picks_per_day": 6,
+ "scored": 527,
+ "excluded": 2,
+ "sector_median_pe": {
+  "Konsum zyklisch": 17.45,
+  "Industrie": 19.57,
+  "Gesundheit": 17.91,
+  "Finanzen": 12.19,
+  "Immobilien": 32.99,
+  "Technologie": 15.69,
+  "Versorger": 17.42,
+  "Kommunikation": 15.37,
+  "Grundstoffe": 14.12,
+  "Konsum defensiv": 16.34,
+  "Energie": 12.03
+ },
+ "basisquote_gesamt": {
+  "p_ziel": 0.4291,
+  "p_stop": 0.4562,
+  "p_zeit": 0.1147,
+  "erwartung_r": 0.0994,
+  "n": 212349,
+  "quelle": "_gesamt",
+  "geklemmt": false
+ },
+ "ideen": [
+  {
+   "symbol": "APH",
+   "name": "Amphenol",
+   "sector": "Technologie",
+   "score": 0.8427,
+   "coverage": 0.948,
+   "price": 78.29,
+   "target": 86.35,
+   "upside_pct": 10.3,
+   "stop": 72.93,
+   "reward_risk": 1.5,
+   "p_ziel": 0.4391,
+   "basis_erwartung_r": 0.1407,
+   "tradeable": true,
+   "reject_reason": "",
+   "snapshot": {
+    "bars": 275,
+    "date": "2026-12-23",
+    "close": 78.29,
+    "open": 77.27,
+    "high": 78.32,
+    "low": 76.84,
+    "volume": 476623.0,
+    "atr": 3.298571211042399,
+    "atr_pct": 0.0421327271815353,
+    "rsi": 52.53885037472738,
+    "adx": 9.780632875047813,
+    "plus_di": 29.044638725496647,
+    "minus_di": 27.354421476869305,
+    "ema9": 76.89695233815291,
+    "ema21": 76.73425603985771,
+    "ema50": 77.6564261821533,
+    "sma200": 75.9957,
+    "bb_mid": 76.89149999999998,
+    "bb_upper": 83.6895593554337,
+    "bb_lower": 70.09344064456626,
+    "donchian_high20": 84.74,
+    "donchian_low20": 67.7,
+    "donchian_high55": 88.11,
+    "donchian_low55": 67.7,
+    "vol_20d": 0.5187502579924415,
+    "chg_5d": 0.06938942767381517,
+    "chg_21d": 0.012283423842772256,
+    "chg_63d": -0.055723073211916385,
+    "gap_to_sma200": 0.030189866005576826,
+    "rel_strength_63d": -0.016078721747481373,
+    "avg_volume_20d": 929424.8,
+    "dollar_volume_20d": 71480250.435
+   },
+   "fundamentals": {
+    "_ok": true,
+    "symbol": "APH",
+    "quote_type": "EQUITY",
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "employees": 170000,
+    "target_mean": 105.21053,
+    "target_high": 130.0,
+    "target_low": 85.0,
+    "recommendation": "strong_buy",
+    "analyst_count": 19.0,
+    "current_price": 77.1708,
+    "profit_margin": 0.17950001,
+    "operating_margin": 0.28728,
+    "return_on_equity": 0.40078,
+    "revenue_growth": 0.651,
+    "earnings_growth": 0.612,
+    "free_cashflow": 4296674816.0,
+    "total_debt": 17870800896.0,
+    "total_cash": 5301400064.0,
+    "debt_to_equity": 103.47,
+    "forward_pe": 20.96782,
+    "trailing_pe": null,
+    "forward_eps": 3.68044,
+    "trailing_eps": 2.31,
+    "peg_ratio": 1.1,
+    "ev_to_ebitda": 19.08,
+    "price_to_book": 11.124521,
+    "market_cap": 190554865664.0,
+    "beta": 1.272,
+    "next_earnings": "2027-01-27",
+    "_fetched_at": 1797967748.736326
+   },
+   "llm": null,
+   "scoring": {
+    "score": 0.8427,
+    "raw_score": 0.8427,
+    "coverage": 0.948,
+    "eligible": true,
+    "components": [
+     {
+      "key": "trend",
+      "label": "Trend & relative St\u00e4rke",
+      "score": 0.533,
+      "weight": 0.133,
+      "reasons": [
+       "EMA9 \u00fcber EMA21",
+       "EMA21 unter EMA50",
+       "Kurs \u00fcber 200-Tage-Linie (+3.0 %)",
+       "ADX 10 (Trendst\u00e4rke 24 %)",
+       "63 Tage gegen SPY: -1.6 %"
+      ]
+     },
+     {
+      "key": "setup",
+      "label": "Setup-Qualit\u00e4t",
+      "score": 1.0,
+      "weight": 0.237,
+      "reasons": [
+       "Abstand zur EMA21: +0.5 ATR (100 % Eignung)",
+       "RSI 53 (100 % Eignung)",
+       "Luft bis 55-Tage-Hoch: +3.0 ATR"
+      ]
+     },
+     {
+      "key": "volumen",
+      "label": "Volumenbest\u00e4tigung",
+      "score": 0.0,
+      "weight": 0.026,
+      "reasons": [
+       "Tagesvolumen 0.51x des 20-Tage-Schnitts"
+      ]
+     },
+     {
+      "key": "qualitaet",
+      "label": "Fundamentale Qualit\u00e4t",
+      "score": 0.833,
+      "weight": 0.216,
+      "reasons": [
+       "Nettomarge 18.0 %",
+       "Eigenkapitalrendite 40.1 %",
+       "Umsatzwachstum 65.1 %",
+       "Verschuldungsgrad 103 % des Eigenkapitals"
+      ]
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertung vs. Branche",
+      "score": 0.424,
+      "weight": 0.021,
+      "reasons": [
+       "Forward-KGV 21.0 = 1.34x Branchenmedian 15.7",
+       "PEG 1.10"
+      ]
+     },
+     {
+      "key": "analysten",
+      "label": "Analysten-R\u00fcckenwind",
+      "score": 0.959,
+      "weight": 0.315,
+      "reasons": [
+       "Konsensziel +34.4 % \u00fcber Kurs",
+       "Empfehlung: strong_buy",
+       "19 Analysten decken den Titel ab"
+      ]
+     },
+     {
+      "key": "sentiment",
+      "label": "News-Sentiment",
+      "score": null,
+      "weight": 0.052,
+      "reasons": []
+     }
+    ],
+    "penalties": [],
+    "penalty_total": 0.0,
+    "missing": [
+     "sentiment"
+    ]
+   },
+   "targets": {
+    "price": 78.29,
+    "target": 86.35,
+    "upside_pct": 10.3,
+    "band_low": 76.44,
+    "band_high": 96.26,
+    "sigma": 9.91,
+    "method_spread": 3.71,
+    "methods_used": [
+     "atr",
+     "struktur"
+    ],
+    "methods": [
+     {
+      "key": "atr",
+      "label": "ATR-Projektion",
+      "role": "niveau",
+      "value": 84.4,
+      "steps": [
+       "ATR(14) = 3.30 USD, das sind 4.21 % vom Kurs",
+       "Faktor k = 1.85 \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Technologie, gelernter Multiplikator 0.88",
+       "Ziel = 78.29 + 1.85 x 3.30 = 84.40 USD"
+      ],
+      "note": ""
+     },
+     {
+      "key": "struktur",
+      "label": "Struktur / gemessene Bewegung",
+      "role": "niveau",
+      "value": 88.11,
+      "steps": [
+       "55-Tage-Hoch = 88.11 USD, das sind 9.82 USD \u00fcber dem Kurs 78.29",
+       "Abstand gr\u00f6sser als 1 x ATR (3.30 USD) \u2014 echter Widerstand, nicht Rauschen",
+       "Ziel = 88.11 USD (12.54 %)"
+      ],
+      "note": ""
+     },
+     {
+      "key": "analysten",
+      "label": "Analystenkonsens",
+      "role": "neigung",
+      "value": 105.21,
+      "steps": [
+       "Konsensziel auf 12 Monate: 105.21 USD (19 Analysten)",
+       "Abstand zum Kurs 78.29: 34.39 % (gekappt auf 30.00 %)",
+       "Zeitanteilig auf 15 Handelstage w\u00e4ren das nur 79.89 USD \u2014 deshalb kein eigenes Ziel, sondern Neigung",
+       "Neigung = 30.00 % x 0.30 = 9.00 % auf das Gesamtziel"
+      ],
+      "note": "12-Monats-Sicht. Wirkt als Richtungshinweis, nicht als Kursziel f\u00fcr den Horizont."
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertungsanker",
+      "role": "neigung",
+      "value": 57.76,
+      "steps": [
+       "Erwarteter Gewinn je Aktie (12 Monate): 3.68 USD",
+       "Median-Forward-KGV der Branche Technologie: 15.7",
+       "Fairer Wert = 3.68 x 15.7 = 57.76 USD",
+       "Abweichung zum Kurs: -26.23 %",
+       "Neigung = -26.23 % x 0.30 = -7.87 % auf das Gesamtziel"
+      ],
+      "note": "Bewertung wirkt \u00fcber Monate, nicht \u00fcber Wochen \u2014 deshalb nur eine Neigung."
+     }
+    ],
+    "blend_steps": [
+     "Gewichteter Mittelwert der 2 Niveau-Methoden:",
+     "   ATR-Projektion: 84.40 USD x Gewicht 1.00 (50 %)",
+     "   Struktur / gemessene Bewegung: 88.11 USD x Gewicht 1.00 (50 %)",
+     "   = 86.26 USD",
+     "Neigungen: Analysten 30.00 % x 0.30, Bewertung -26.23 % x 0.30 -> Faktor 1.0113 auf den Abstand",
+     "Ziel = 78.29 + 7.97 x 1.0113 = 86.35 USD",
+     "Erwartungsbereich (1 Sigma \u00fcber 15 Tage bei 51.9 % Volatilit\u00e4t): 76.44 bis 96.26 USD"
+    ],
+    "stop": 72.93,
+    "stop_steps": [
+     "Stop-Faktor = 1.62 x ATR \u2014 gemessener Median der Abw\u00e4rtsbewegung",
+     "Stop = 78.29 - 1.62 x 3.30 = 72.93 USD"
+    ],
+    "analyst_tilt": 0.3,
+    "valuation_tilt": -0.2623,
+    "horizon_days": 15,
+    "marks": {
+     "ziel_k": 1.8531009999999999,
+     "stop_k": 1.625,
+     "basis_ziel_k": 2.113,
+     "k_mult": 0.877,
+     "quelle": "kalibriert",
+     "herkunft_text": " \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Technologie, gelernter Multiplikator 0.88"
+    },
+    "risk": 5.36,
+    "reward": 8.06,
+    "reward_risk": 1.5,
+    "ziel_atr": 2.44,
+    "stop_atr": 1.62,
+    "p_ziel_beruehrt": 0.4391,
+    "p_stop_beruehrt": 0.5025,
+    "basisquote": {
+     "p_ziel": 0.3764,
+     "p_stop": 0.4698,
+     "p_zeit": 0.1537,
+     "erwartung_r": 0.1407,
+     "n": 35263,
+     "quelle": "Technologie",
+     "geklemmt": false
+    },
+    "probability_steps": [
+     "Ziel liegt 2.44 ATR \u00fcber dem Kurs, Stop 1.62 ATR darunter",
+     "Historisch ber\u00fchrt: Ziel in 44 % der F\u00e4lle, Stop in 50 %",
+     "Zuerst erreicht wurde bei diesen Marken das Ziel in 38 %, der Stop in 47 %, Zeitablauf 15 %",
+     "Basisquote einer Zufallsauswahl: +0.141 R je Trade (aus 35'263 Beobachtungen, Branche Technologie)",
+     "Die Analyse muss diese Basisquote schlagen \u2014 sonst ist sie nicht besser als W\u00fcrfeln."
+    ],
+    "analyst_target_12m": 105.21,
+    "analyst_count": 19,
+    "analyst_recommendation": "strong_buy"
+   }
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "Kommunikation",
+   "score": 0.8303,
+   "coverage": 0.948,
+   "price": 289.36,
+   "target": 312.9,
+   "upside_pct": 8.13,
+   "stop": 273.7,
+   "reward_risk": 1.5,
+   "p_ziel": 0.3715,
+   "basis_erwartung_r": 0.0591,
+   "tradeable": true,
+   "reject_reason": "",
+   "snapshot": {
+    "bars": 275,
+    "date": "2026-12-23",
+    "close": 289.36,
+    "open": 289.34,
+    "high": 290.22,
+    "low": 286.98,
+    "volume": 452181.0,
+    "atr": 9.319367630251307,
+    "atr_pct": 0.032206827585883696,
+    "rsi": 53.703041976188764,
+    "adx": 15.672443872541281,
+    "plus_di": 32.54927898424658,
+    "minus_di": 27.41896737762584,
+    "ema9": 282.5658133618129,
+    "ema21": 282.6287273767505,
+    "ema50": 294.1932934602442,
+    "sma200": 333.5138500000001,
+    "bb_mid": 281.57349999999985,
+    "bb_upper": 302.47210141253464,
+    "bb_lower": 260.67489858746507,
+    "donchian_high20": 301.41,
+    "donchian_low20": 259.17,
+    "donchian_high55": 359.1,
+    "donchian_low55": 259.17,
+    "vol_20d": 0.4114905129899565,
+    "chg_5d": 0.08874047596651313,
+    "chg_21d": 0.026099290780141837,
+    "chg_63d": -0.1540912678691495,
+    "gap_to_sma200": -0.13238985427441796,
+    "rel_strength_63d": -0.1144469164047145,
+    "avg_volume_20d": 1067770.2,
+    "dollar_volume_20d": 301748393.65674996
+   },
+   "fundamentals": {
+    "_ok": true,
+    "symbol": "GOOGL",
+    "quote_type": "EQUITY",
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "employees": 204757,
+    "target_mean": 391.76465,
+    "target_high": 500.0,
+    "target_low": 300.0,
+    "recommendation": "strong_buy",
+    "analyst_count": 56.0,
+    "current_price": 289.55,
+    "profit_margin": 0.50031,
+    "operating_margin": 0.33321,
+    "return_on_equity": 0.44286,
+    "revenue_growth": 0.247,
+    "earnings_growth": -0.262,
+    "free_cashflow": -1162499968.0,
+    "total_debt": 150330998784.0,
+    "total_cash": 265098002432.0,
+    "debt_to_equity": 22.187,
+    "forward_pe": 18.72124,
+    "trailing_pe": null,
+    "forward_eps": 15.39839,
+    "trailing_eps": 19.33,
+    "peg_ratio": 0.51,
+    "ev_to_ebitda": 18.707,
+    "price_to_book": 5.39742,
+    "market_cap": 3559727562752.0,
+    "beta": 1.197,
+    "next_earnings": "2027-02-03",
+    "_fetched_at": 1797967759.199351
+   },
+   "llm": null,
+   "scoring": {
+    "score": 0.8303,
+    "raw_score": 0.8303,
+    "coverage": 0.948,
+    "eligible": true,
+    "components": [
+     {
+      "key": "trend",
+      "label": "Trend & relative St\u00e4rke",
+      "score": 0.078,
+      "weight": 0.133,
+      "reasons": [
+       "EMA9 unter EMA21",
+       "EMA21 unter EMA50",
+       "Kurs unter 200-Tage-Linie (-13.2 %)",
+       "ADX 16 (Trendst\u00e4rke 39 %)",
+       "63 Tage gegen SPY: -11.4 %"
+      ]
+     },
+     {
+      "key": "setup",
+      "label": "Setup-Qualit\u00e4t",
+      "score": 1.0,
+      "weight": 0.237,
+      "reasons": [
+       "Abstand zur EMA21: +0.7 ATR (100 % Eignung)",
+       "RSI 54 (100 % Eignung)",
+       "Luft bis 55-Tage-Hoch: +7.5 ATR"
+      ]
+     },
+     {
+      "key": "volumen",
+      "label": "Volumenbest\u00e4tigung",
+      "score": 0.0,
+      "weight": 0.026,
+      "reasons": [
+       "Tagesvolumen 0.42x des 20-Tage-Schnitts"
+      ]
+     },
+     {
+      "key": "qualitaet",
+      "label": "Fundamentale Qualit\u00e4t",
+      "score": 0.98,
+      "weight": 0.216,
+      "reasons": [
+       "Nettomarge 50.0 %",
+       "Eigenkapitalrendite 44.3 %",
+       "Umsatzwachstum 24.7 %",
+       "Verschuldungsgrad 22 % des Eigenkapitals"
+      ]
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertung vs. Branche",
+      "score": 0.606,
+      "weight": 0.021,
+      "reasons": [
+       "Forward-KGV 18.7 = 1.22x Branchenmedian 15.4",
+       "PEG 0.51"
+      ]
+     },
+     {
+      "key": "analysten",
+      "label": "Analysten-R\u00fcckenwind",
+      "score": 1.0,
+      "weight": 0.315,
+      "reasons": [
+       "Konsensziel +35.4 % \u00fcber Kurs",
+       "Empfehlung: strong_buy",
+       "56 Analysten decken den Titel ab"
+      ]
+     },
+     {
+      "key": "sentiment",
+      "label": "News-Sentiment",
+      "score": null,
+      "weight": 0.052,
+      "reasons": []
+     }
+    ],
+    "penalties": [],
+    "penalty_total": 0.0,
+    "missing": [
+     "sentiment"
+    ]
+   },
+   "targets": {
+    "price": 289.36,
+    "target": 312.9,
+    "upside_pct": 8.13,
+    "band_low": 283.85,
+    "band_high": 341.95,
+    "sigma": 29.05,
+    "method_spread": 10.33,
+    "methods_used": [
+     "atr",
+     "struktur"
+    ],
+    "methods": [
+     {
+      "key": "atr",
+      "label": "ATR-Projektion",
+      "role": "niveau",
+      "value": 306.92,
+      "steps": [
+       "ATR(14) = 9.32 USD, das sind 3.22 % vom Kurs",
+       "Faktor k = 1.88 \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Kommunikation",
+       "Ziel = 289.36 + 1.88 x 9.32 = 306.92 USD"
+      ],
+      "note": ""
+     },
+     {
+      "key": "struktur",
+      "label": "Struktur / gemessene Bewegung",
+      "role": "niveau",
+      "value": 317.24,
+      "steps": [
+       "55-Tage-Hoch = 359.10 USD, das sind 69.74 USD \u00fcber dem Kurs 289.36",
+       "Abstand gr\u00f6sser als 1 x ATR (9.32 USD) \u2014 echter Widerstand, nicht Rauschen",
+       "Ziel = 359.10 USD (24.10 %)",
+       "Gekappt auf 2.99 x ATR \u00fcber dem Kurs = 317.24 USD \u2014 weiter wurde in Kommunikation historisch nur in 30 % der F\u00e4lle gelaufen"
+      ],
+      "note": ""
+     },
+     {
+      "key": "analysten",
+      "label": "Analystenkonsens",
+      "role": "neigung",
+      "value": 391.76,
+      "steps": [
+       "Konsensziel auf 12 Monate: 391.76 USD (56 Analysten)",
+       "Abstand zum Kurs 289.36: 35.39 % (gekappt auf 30.00 %)",
+       "Zeitanteilig auf 15 Handelstage w\u00e4ren das nur 295.46 USD \u2014 deshalb kein eigenes Ziel, sondern Neigung",
+       "Neigung = 30.00 % x 0.30 = 9.00 % auf das Gesamtziel"
+      ],
+      "note": "12-Monats-Sicht. Wirkt als Richtungshinweis, nicht als Kursziel f\u00fcr den Horizont."
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertungsanker",
+      "role": "neigung",
+      "value": 236.67,
+      "steps": [
+       "Erwarteter Gewinn je Aktie (12 Monate): 15.40 USD",
+       "Median-Forward-KGV der Branche Kommunikation: 15.4",
+       "Fairer Wert = 15.40 x 15.4 = 236.67 USD",
+       "Abweichung zum Kurs: -18.21 %",
+       "Neigung = -18.21 % x 0.30 = -5.46 % auf das Gesamtziel"
+      ],
+      "note": "Bewertung wirkt \u00fcber Monate, nicht \u00fcber Wochen \u2014 deshalb nur eine Neigung."
+     }
+    ],
+    "blend_steps": [
+     "Gewichteter Mittelwert der 2 Niveau-Methoden:",
+     "   ATR-Projektion: 306.92 USD x Gewicht 1.00 (50 %)",
+     "   Struktur / gemessene Bewegung: 317.24 USD x Gewicht 1.00 (50 %)",
+     "   = 312.09 USD",
+     "Neigungen: Analysten 30.00 % x 0.30, Bewertung -18.21 % x 0.30 -> Faktor 1.0354 auf den Abstand",
+     "Ziel = 289.36 + 22.73 x 1.0354 = 312.90 USD",
+     "Erwartungsbereich (1 Sigma \u00fcber 15 Tage bei 41.1 % Volatilit\u00e4t): 283.85 bis 341.95 USD"
+    ],
+    "stop": 273.7,
+    "stop_steps": [
+     "Stop-Faktor = 1.68 x ATR \u2014 gemessener Median der Abw\u00e4rtsbewegung",
+     "Stop = 289.36 - 1.68 x 9.32 = 273.70 USD"
+    ],
+    "analyst_tilt": 0.3,
+    "valuation_tilt": -0.1821,
+    "horizon_days": 15,
+    "marks": {
+     "ziel_k": 1.884,
+     "stop_k": 1.68,
+     "basis_ziel_k": 1.884,
+     "k_mult": 1.0,
+     "quelle": "kalibriert",
+     "herkunft_text": " \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Kommunikation"
+    },
+    "risk": 15.66,
+    "reward": 23.54,
+    "reward_risk": 1.5,
+    "ziel_atr": 2.53,
+    "stop_atr": 1.68,
+    "p_ziel_beruehrt": 0.3715,
+    "p_stop_beruehrt": 0.5013,
+    "basisquote": {
+     "p_ziel": 0.322,
+     "p_stop": 0.4771,
+     "p_zeit": 0.2009,
+     "erwartung_r": 0.0591,
+     "n": 9631,
+     "quelle": "Kommunikation",
+     "geklemmt": false
+    },
+    "probability_steps": [
+     "Ziel liegt 2.53 ATR \u00fcber dem Kurs, Stop 1.68 ATR darunter",
+     "Historisch ber\u00fchrt: Ziel in 37 % der F\u00e4lle, Stop in 50 %",
+     "Zuerst erreicht wurde bei diesen Marken das Ziel in 32 %, der Stop in 48 %, Zeitablauf 20 %",
+     "Basisquote einer Zufallsauswahl: +0.059 R je Trade (aus 9'631 Beobachtungen, Branche Kommunikation)",
+     "Die Analyse muss diese Basisquote schlagen \u2014 sonst ist sie nicht besser als W\u00fcrfeln."
+    ],
+    "analyst_target_12m": 391.76,
+    "analyst_count": 56,
+    "analyst_recommendation": "strong_buy"
+   }
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "sector": "Technologie",
+   "score": 0.8245,
+   "coverage": 1.0,
+   "price": 460.1,
+   "target": 497.84,
+   "upside_pct": 8.2,
+   "stop": 437.46,
+   "reward_risk": 1.67,
+   "p_ziel": 0.3957,
+   "basis_erwartung_r": 0.1548,
+   "tradeable": true,
+   "reject_reason": "",
+   "snapshot": {
+    "bars": 275,
+    "date": "2026-12-23",
+    "close": 460.095,
+    "open": 458.28,
+    "high": 460.21,
+    "low": 454.71,
+    "volume": 313819.0,
+    "atr": 13.931420030682443,
+    "atr_pct": 0.03027944235577966,
+    "rsi": 46.74269193978714,
+    "adx": 24.87711878908765,
+    "plus_di": 26.40074246984586,
+    "minus_di": 30.491417576740638,
+    "ema9": 451.44415397123714,
+    "ema21": 461.28170057190977,
+    "ema50": 480.2482304584332,
+    "sma200": 448.7547499999996,
+    "bb_mid": 457.73949999999934,
+    "bb_upper": 499.29395113342184,
+    "bb_lower": 416.18504886657684,
+    "donchian_high20": 500.2,
+    "donchian_low20": 418.67,
+    "donchian_high55": 558.04,
+    "donchian_low55": 418.67,
+    "vol_20d": 0.3804485225900032,
+    "chg_5d": 0.0912033962622143,
+    "chg_21d": -0.0666497616391114,
+    "chg_63d": -0.07356583371926784,
+    "gap_to_sma200": 0.025270484602113896,
+    "rel_strength_63d": -0.033921482254832824,
+    "avg_volume_20d": 847590.0,
+    "dollar_volume_20d": 386756058.716
+   },
+   "fundamentals": {
+    "_ok": true,
+    "symbol": "MSFT",
+    "quote_type": "EQUITY",
+    "sector": "Technology",
+    "industry": "Software - Infrastructure",
+    "employees": 223000,
+    "target_mean": 634.13947,
+    "target_high": 870.0,
+    "target_low": 440.0,
+    "recommendation": "strong_buy",
+    "analyst_count": 54.0,
+    "current_price": 457.317,
+    "profit_margin": 0.41169998,
+    "operating_margin": 0.47104,
+    "return_on_equity": 0.34221,
+    "revenue_growth": 0.188,
+    "earnings_growth": 0.323,
+    "free_cashflow": 2994125056.0,
+    "total_debt": 133930999808.0,
+    "total_cash": 64509001728.0,
+    "debt_to_equity": 28.465,
+    "forward_pe": 18.83842,
+    "trailing_pe": null,
+    "forward_eps": 24.22781,
+    "trailing_eps": 19.16,
+    "peg_ratio": 1.45,
+    "ev_to_ebitda": 16.9,
+    "price_to_book": 7.2187805,
+    "market_cap": 3396124803072.0,
+    "beta": 1.057,
+    "next_earnings": "2027-01-27",
+    "_fetched_at": 1797967722.6091764
+   },
+   "llm": {
+    "sentiment": -0.3,
+    "these": "UK CMA-Untersuchung k\u00f6nnte Microsoft's Gesch\u00e4ftsokosystem beeintr\u00e4chtigen.",
+    "katalysatoren": [
+     "SM-Status k\u00f6nnte Marktposition st\u00e4rken.",
+     "..."
+    ],
+    "risiken": [
+     "Untersuchung k\u00f6nnte Investoren Sorge erregen.",
+     "Marktstatus k\u00f6nnte Wettbewerbsvorteile einschr\u00e4nken."
+    ],
+    "news_count": 1
+   },
+   "scoring": {
+    "score": 0.8245,
+    "raw_score": 0.8245,
+    "coverage": 1.0,
+    "eligible": true,
+    "components": [
+     {
+      "key": "trend",
+      "label": "Trend & relative St\u00e4rke",
+      "score": 0.39,
+      "weight": 0.133,
+      "reasons": [
+       "EMA9 unter EMA21",
+       "EMA21 unter EMA50",
+       "Kurs \u00fcber 200-Tage-Linie (+2.5 %)",
+       "ADX 25 (Trendst\u00e4rke 62 %)",
+       "63 Tage gegen SPY: -3.4 %"
+      ]
+     },
+     {
+      "key": "setup",
+      "label": "Setup-Qualit\u00e4t",
+      "score": 0.972,
+      "weight": 0.237,
+      "reasons": [
+       "Abstand zur EMA21: -0.1 ATR (91 % Eignung)",
+       "RSI 47 (100 % Eignung)",
+       "Luft bis 55-Tage-Hoch: +7.0 ATR"
+      ]
+     },
+     {
+      "key": "volumen",
+      "label": "Volumenbest\u00e4tigung",
+      "score": 0.0,
+      "weight": 0.026,
+      "reasons": [
+       "Tagesvolumen 0.37x des 20-Tage-Schnitts"
+      ]
+     },
+     {
+      "key": "qualitaet",
+      "label": "Fundamentale Qualit\u00e4t",
+      "score": 0.926,
+      "weight": 0.216,
+      "reasons": [
+       "Nettomarge 41.2 %",
+       "Eigenkapitalrendite 34.2 %",
+       "Umsatzwachstum 18.8 %",
+       "Verschuldungsgrad 28 % des Eigenkapitals"
+      ]
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertung vs. Branche",
+      "score": 0.428,
+      "weight": 0.021,
+      "reasons": [
+       "Forward-KGV 18.8 = 1.20x Branchenmedian 15.7",
+       "PEG 1.45"
+      ]
+     },
+     {
+      "key": "analysten",
+      "label": "Analysten-R\u00fcckenwind",
+      "score": 1.0,
+      "weight": 0.315,
+      "reasons": [
+       "Konsensziel +37.8 % \u00fcber Kurs",
+       "Empfehlung: strong_buy",
+       "54 Analysten decken den Titel ab"
+      ]
+     },
+     {
+      "key": "sentiment",
+      "label": "News-Sentiment",
+      "score": 0.35,
+      "weight": 0.052,
+      "reasons": [
+       "Stimmung -0.30 aus 1 Meldungen",
+       "UK CMA-Untersuchung k\u00f6nnte Microsoft's Gesch\u00e4ftsokosystem beeintr\u00e4chtigen."
+      ]
+     }
+    ],
+    "penalties": [],
+    "penalty_total": 0.0,
+    "missing": []
+   },
+   "targets": {
+    "price": 460.1,
+    "target": 497.84,
+    "upside_pct": 8.2,
+    "band_low": 455.13,
+    "band_high": 540.55,
+    "sigma": 42.71,
+    "method_spread": 21.05,
+    "methods_used": [
+     "atr",
+     "struktur"
+    ],
+    "methods": [
+     {
+      "key": "atr",
+      "label": "ATR-Projektion",
+      "role": "niveau",
+      "value": 485.91,
+      "steps": [
+       "ATR(14) = 13.93 USD, das sind 3.03 % vom Kurs",
+       "Faktor k = 1.85 \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Technologie, gelernter Multiplikator 0.88",
+       "Ziel = 460.10 + 1.85 x 13.93 = 485.91 USD"
+      ],
+      "note": ""
+     },
+     {
+      "key": "struktur",
+      "label": "Struktur / gemessene Bewegung",
+      "role": "niveau",
+      "value": 506.96,
+      "steps": [
+       "55-Tage-Hoch = 558.04 USD, das sind 97.94 USD \u00fcber dem Kurs 460.10",
+       "Abstand gr\u00f6sser als 1 x ATR (13.93 USD) \u2014 echter Widerstand, nicht Rauschen",
+       "Ziel = 558.04 USD (21.29 %)",
+       "Gekappt auf 3.36 x ATR \u00fcber dem Kurs = 506.96 USD \u2014 weiter wurde in Technologie historisch nur in 30 % der F\u00e4lle gelaufen"
+      ],
+      "note": ""
+     },
+     {
+      "key": "analysten",
+      "label": "Analystenkonsens",
+      "role": "neigung",
+      "value": 634.14,
+      "steps": [
+       "Konsensziel auf 12 Monate: 634.14 USD (54 Analysten)",
+       "Abstand zum Kurs 460.10: 37.83 % (gekappt auf 30.00 %)",
+       "Zeitanteilig auf 15 Handelstage w\u00e4ren das nur 470.45 USD \u2014 deshalb kein eigenes Ziel, sondern Neigung",
+       "Neigung = 30.00 % x 0.30 = 9.00 % auf das Gesamtziel"
+      ],
+      "note": "12-Monats-Sicht. Wirkt als Richtungshinweis, nicht als Kursziel f\u00fcr den Horizont."
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertungsanker",
+      "role": "neigung",
+      "value": 380.21,
+      "steps": [
+       "Erwarteter Gewinn je Aktie (12 Monate): 24.23 USD",
+       "Median-Forward-KGV der Branche Technologie: 15.7",
+       "Fairer Wert = 24.23 x 15.7 = 380.21 USD",
+       "Abweichung zum Kurs: -17.36 %",
+       "Neigung = -17.36 % x 0.30 = -5.21 % auf das Gesamtziel"
+      ],
+      "note": "Bewertung wirkt \u00fcber Monate, nicht \u00fcber Wochen \u2014 deshalb nur eine Neigung."
+     }
+    ],
+    "blend_steps": [
+     "Gewichteter Mittelwert der 2 Niveau-Methoden:",
+     "   ATR-Projektion: 485.91 USD x Gewicht 1.00 (50 %)",
+     "   Struktur / gemessene Bewegung: 506.96 USD x Gewicht 1.00 (50 %)",
+     "   = 496.46 USD",
+     "Neigungen: Analysten 30.00 % x 0.30, Bewertung -17.36 % x 0.30 -> Faktor 1.0379 auf den Abstand",
+     "Ziel = 460.10 + 36.37 x 1.0379 = 497.84 USD",
+     "Erwartungsbereich (1 Sigma \u00fcber 15 Tage bei 38.0 % Volatilit\u00e4t): 455.13 bis 540.55 USD"
+    ],
+    "stop": 437.46,
+    "stop_steps": [
+     "Stop-Faktor = 1.62 x ATR \u2014 gemessener Median der Abw\u00e4rtsbewegung",
+     "Stop = 460.10 - 1.62 x 13.93 = 437.46 USD"
+    ],
+    "analyst_tilt": 0.3,
+    "valuation_tilt": -0.1736,
+    "horizon_days": 15,
+    "marks": {
+     "ziel_k": 1.8531009999999999,
+     "stop_k": 1.625,
+     "basis_ziel_k": 2.113,
+     "k_mult": 0.877,
+     "quelle": "kalibriert",
+     "herkunft_text": " \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Technologie, gelernter Multiplikator 0.88"
+    },
+    "risk": 22.64,
+    "reward": 37.75,
+    "reward_risk": 1.67,
+    "ziel_atr": 2.71,
+    "stop_atr": 1.62,
+    "p_ziel_beruehrt": 0.3957,
+    "p_stop_beruehrt": 0.5026,
+    "basisquote": {
+     "p_ziel": 0.3409,
+     "p_stop": 0.4775,
+     "p_zeit": 0.1815,
+     "erwartung_r": 0.1548,
+     "n": 35263,
+     "quelle": "Technologie",
+     "geklemmt": false
+    },
+    "probability_steps": [
+     "Ziel liegt 2.71 ATR \u00fcber dem Kurs, Stop 1.62 ATR darunter",
+     "Historisch ber\u00fchrt: Ziel in 40 % der F\u00e4lle, Stop in 50 %",
+     "Zuerst erreicht wurde bei diesen Marken das Ziel in 34 %, der Stop in 48 %, Zeitablauf 18 %",
+     "Basisquote einer Zufallsauswahl: +0.155 R je Trade (aus 35'263 Beobachtungen, Branche Technologie)",
+     "Die Analyse muss diese Basisquote schlagen \u2014 sonst ist sie nicht besser als W\u00fcrfeln."
+    ],
+    "analyst_target_12m": 634.14,
+    "analyst_count": 54,
+    "analyst_recommendation": "strong_buy"
+   }
+  },
+  {
+   "symbol": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+   "sector": "Technologie",
+   "score": 0.8203,
+   "coverage": 0.948,
+   "price": 349.77,
+   "target": 395.64,
+   "upside_pct": 13.11,
+   "stop": 323.94,
+   "reward_risk": 1.78,
+   "p_ziel": 0.368,
+   "basis_erwartung_r": 0.1638,
+   "tradeable": true,
+   "reject_reason": "",
+   "snapshot": {
+    "bars": 275,
+    "date": "2026-12-23",
+    "close": 349.775,
+    "open": 339.39,
+    "high": 350.35,
+    "low": 339.39,
+    "volume": 361284.0,
+    "atr": 15.895399099988794,
+    "atr_pct": 0.04544464041166119,
+    "rsi": 47.95731501274985,
+    "adx": 19.482988865163097,
+    "plus_di": 28.170921074505102,
+    "minus_di": 31.645529285157888,
+    "ema9": 346.54702061774515,
+    "ema21": 350.9030338007518,
+    "ema50": 371.7413309835684,
+    "sma200": 400.231825,
+    "bb_mid": 347.54574999999977,
+    "bb_upper": 380.9475749913083,
+    "bb_lower": 314.14392500869127,
+    "donchian_high20": 380.7,
+    "donchian_low20": 317.325,
+    "donchian_high55": 474.56,
+    "donchian_low55": 317.325,
+    "vol_20d": 0.5304682301079522,
+    "chg_5d": 0.049555902298505705,
+    "chg_21d": -0.034970340736653394,
+    "chg_63d": -0.2226185713650709,
+    "gap_to_sma200": -0.12606899763655732,
+    "rel_strength_63d": -0.1829742199006359,
+    "avg_volume_20d": 571939.25,
+    "dollar_volume_20d": 198863612.38
+   },
+   "fundamentals": {
+    "_ok": true,
+    "symbol": "TSM",
+    "quote_type": "EQUITY",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "employees": 76907,
+    "target_mean": 592.09296,
+    "target_high": 1000.0,
+    "target_low": 440.0,
+    "recommendation": "strong_buy",
+    "analyst_count": 20.0,
+    "current_price": 345.8564,
+    "profit_margin": 0.51116,
+    "operating_margin": 0.57961,
+    "return_on_equity": 0.4186,
+    "revenue_growth": 0.509,
+    "earnings_growth": 0.687,
+    "free_cashflow": 1042594725888.0,
+    "total_debt": 1069741834240.0,
+    "total_cash": 4016968302592.0,
+    "debt_to_equity": 15.188,
+    "forward_pe": 14.764711,
+    "trailing_pe": null,
+    "forward_eps": 23.42453,
+    "trailing_eps": 15.43,
+    "peg_ratio": 0.66,
+    "ev_to_ebitda": 3.32,
+    "price_to_book": 66.43267,
+    "market_cap": 1793774977024.0,
+    "beta": 1.236,
+    "next_earnings": "2027-01-14",
+    "_fetched_at": 1797967778.6478972
+   },
+   "llm": null,
+   "scoring": {
+    "score": 0.8203,
+    "raw_score": 0.8203,
+    "coverage": 0.948,
+    "eligible": true,
+    "components": [
+     {
+      "key": "trend",
+      "label": "Trend & relative St\u00e4rke",
+      "score": 0.097,
+      "weight": 0.133,
+      "reasons": [
+       "EMA9 unter EMA21",
+       "EMA21 unter EMA50",
+       "Kurs unter 200-Tage-Linie (-12.6 %)",
+       "ADX 19 (Trendst\u00e4rke 49 %)",
+       "63 Tage gegen SPY: -18.3 %"
+      ]
+     },
+     {
+      "key": "setup",
+      "label": "Setup-Qualit\u00e4t",
+      "score": 0.976,
+      "weight": 0.237,
+      "reasons": [
+       "Abstand zur EMA21: -0.1 ATR (93 % Eignung)",
+       "RSI 48 (100 % Eignung)",
+       "Luft bis 55-Tage-Hoch: +7.9 ATR"
+      ]
+     },
+     {
+      "key": "volumen",
+      "label": "Volumenbest\u00e4tigung",
+      "score": 0.0,
+      "weight": 0.026,
+      "reasons": [
+       "Tagesvolumen 0.63x des 20-Tage-Schnitts"
+      ]
+     },
+     {
+      "key": "qualitaet",
+      "label": "Fundamentale Qualit\u00e4t",
+      "score": 0.988,
+      "weight": 0.216,
+      "reasons": [
+       "Nettomarge 51.1 %",
+       "Eigenkapitalrendite 41.9 %",
+       "Umsatzwachstum 50.9 %",
+       "Verschuldungsgrad 15 % des Eigenkapitals"
+      ]
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertung vs. Branche",
+      "score": 0.728,
+      "weight": 0.021,
+      "reasons": [
+       "Forward-KGV 14.8 = 0.94x Branchenmedian 15.7",
+       "PEG 0.66"
+      ]
+     },
+     {
+      "key": "analysten",
+      "label": "Analysten-R\u00fcckenwind",
+      "score": 0.966,
+      "weight": 0.315,
+      "reasons": [
+       "Konsensziel +69.3 % \u00fcber Kurs",
+       "Empfehlung: strong_buy",
+       "20 Analysten decken den Titel ab"
+      ]
+     },
+     {
+      "key": "sentiment",
+      "label": "News-Sentiment",
+      "score": null,
+      "weight": 0.052,
+      "reasons": []
+     }
+    ],
+    "penalties": [],
+    "penalty_total": 0.0,
+    "missing": [
+     "sentiment"
+    ]
+   },
+   "targets": {
+    "price": 349.77,
+    "target": 395.64,
+    "upside_pct": 13.11,
+    "band_low": 350.37,
+    "band_high": 440.91,
+    "sigma": 45.27,
+    "method_spread": 24.02,
+    "methods_used": [
+     "atr",
+     "struktur"
+    ],
+    "methods": [
+     {
+      "key": "atr",
+      "label": "ATR-Projektion",
+      "role": "niveau",
+      "value": 379.23,
+      "steps": [
+       "ATR(14) = 15.90 USD, das sind 4.54 % vom Kurs",
+       "Faktor k = 1.85 \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Technologie, gelernter Multiplikator 0.88",
+       "Ziel = 349.77 + 1.85 x 15.90 = 379.23 USD"
+      ],
+      "note": ""
+     },
+     {
+      "key": "struktur",
+      "label": "Struktur / gemessene Bewegung",
+      "role": "niveau",
+      "value": 403.25,
+      "steps": [
+       "55-Tage-Hoch = 474.56 USD, das sind 124.79 USD \u00fcber dem Kurs 349.77",
+       "Abstand gr\u00f6sser als 1 x ATR (15.90 USD) \u2014 echter Widerstand, nicht Rauschen",
+       "Ziel = 474.56 USD (35.68 %)",
+       "Gekappt auf 3.36 x ATR \u00fcber dem Kurs = 403.25 USD \u2014 weiter wurde in Technologie historisch nur in 30 % der F\u00e4lle gelaufen"
+      ],
+      "note": ""
+     },
+     {
+      "key": "analysten",
+      "label": "Analystenkonsens",
+      "role": "neigung",
+      "value": 592.09,
+      "steps": [
+       "Konsensziel auf 12 Monate: 592.09 USD (20 Analysten)",
+       "Abstand zum Kurs 349.77: 69.28 % (gekappt auf 30.00 %)",
+       "Zeitanteilig auf 15 Handelstage w\u00e4ren das nur 364.20 USD \u2014 deshalb kein eigenes Ziel, sondern Neigung",
+       "Neigung = 30.00 % x 0.30 = 9.00 % auf das Gesamtziel"
+      ],
+      "note": "12-Monats-Sicht. Wirkt als Richtungshinweis, nicht als Kursziel f\u00fcr den Horizont."
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertungsanker",
+      "role": "neigung",
+      "value": 367.6,
+      "steps": [
+       "Erwarteter Gewinn je Aktie (12 Monate): 23.42 USD",
+       "Median-Forward-KGV der Branche Technologie: 15.7",
+       "Fairer Wert = 23.42 x 15.7 = 367.60 USD",
+       "Abweichung zum Kurs: 5.10 %",
+       "Neigung = 5.10 % x 0.30 = 1.53 % auf das Gesamtziel"
+      ],
+      "note": "Bewertung wirkt \u00fcber Monate, nicht \u00fcber Wochen \u2014 deshalb nur eine Neigung."
+     }
+    ],
+    "blend_steps": [
+     "Gewichteter Mittelwert der 2 Niveau-Methoden:",
+     "   ATR-Projektion: 379.23 USD x Gewicht 1.00 (50 %)",
+     "   Struktur / gemessene Bewegung: 403.25 USD x Gewicht 1.00 (50 %)",
+     "   = 391.27 USD",
+     "Neigungen: Analysten 30.00 % x 0.30, Bewertung 5.10 % x 0.30 -> Faktor 1.1053 auf den Abstand",
+     "Ziel = 349.77 + 41.49 x 1.1053 = 395.64 USD",
+     "Erwartungsbereich (1 Sigma \u00fcber 15 Tage bei 53.0 % Volatilit\u00e4t): 350.37 bis 440.91 USD"
+    ],
+    "stop": 323.94,
+    "stop_steps": [
+     "Stop-Faktor = 1.62 x ATR \u2014 gemessener Median der Abw\u00e4rtsbewegung",
+     "Stop = 349.77 - 1.62 x 15.90 = 323.94 USD"
+    ],
+    "analyst_tilt": 0.3,
+    "valuation_tilt": 0.051,
+    "horizon_days": 15,
+    "marks": {
+     "ziel_k": 1.8531009999999999,
+     "stop_k": 1.625,
+     "basis_ziel_k": 2.113,
+     "k_mult": 0.877,
+     "quelle": "kalibriert",
+     "herkunft_text": " \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Technologie, gelernter Multiplikator 0.88"
+    },
+    "risk": 25.83,
+    "reward": 45.86,
+    "reward_risk": 1.78,
+    "ziel_atr": 2.89,
+    "stop_atr": 1.63,
+    "p_ziel_beruehrt": 0.368,
+    "p_stop_beruehrt": 0.5024,
+    "basisquote": {
+     "p_ziel": 0.3182,
+     "p_stop": 0.4817,
+     "p_zeit": 0.2,
+     "erwartung_r": 0.1638,
+     "n": 35263,
+     "quelle": "Technologie",
+     "geklemmt": false
+    },
+    "probability_steps": [
+     "Ziel liegt 2.89 ATR \u00fcber dem Kurs, Stop 1.63 ATR darunter",
+     "Historisch ber\u00fchrt: Ziel in 37 % der F\u00e4lle, Stop in 50 %",
+     "Zuerst erreicht wurde bei diesen Marken das Ziel in 32 %, der Stop in 48 %, Zeitablauf 20 %",
+     "Basisquote einer Zufallsauswahl: +0.164 R je Trade (aus 35'263 Beobachtungen, Branche Technologie)",
+     "Die Analyse muss diese Basisquote schlagen \u2014 sonst ist sie nicht besser als W\u00fcrfeln."
+    ],
+    "analyst_target_12m": 592.09,
+    "analyst_count": 20,
+    "analyst_recommendation": "strong_buy"
+   }
+  },
+  {
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies Corp. Class A Common Stock",
+   "sector": "Industrie",
+   "score": 0.8101,
+   "coverage": 1.0,
+   "price": 154.91,
+   "target": 170.3,
+   "upside_pct": 9.93,
+   "stop": 143.7,
+   "reward_risk": 1.37,
+   "p_ziel": 0.4783,
+   "basis_erwartung_r": 0.1213,
+   "tradeable": true,
+   "reject_reason": "",
+   "snapshot": {
+    "bars": 135,
+    "date": "2026-12-23",
+    "close": 154.91,
+    "open": 154.05,
+    "high": 159.88,
+    "low": 152.08,
+    "volume": 4610556.0,
+    "atr": 7.085776928443347,
+    "atr_pct": 0.04574124929599992,
+    "rsi": 62.06156676507346,
+    "adx": 12.476615682999396,
+    "plus_di": 31.04247362355441,
+    "minus_di": 20.97447356443041,
+    "ema9": 149.43447563502065,
+    "ema21": 144.76747452169542,
+    "ema50": 143.28545281690103,
+    "sma200": null,
+    "bb_mid": 141.9332499999999,
+    "bb_upper": 158.64885028087525,
+    "bb_lower": 125.21764971912455,
+    "donchian_high20": 159.88,
+    "donchian_low20": 113.965,
+    "donchian_high55": 171.1,
+    "donchian_low55": 113.965,
+    "vol_20d": 0.413421040740844,
+    "chg_5d": 0.052878406851084137,
+    "chg_21d": 0.16202835496211843,
+    "chg_63d": 0.0459471321022249,
+    "gap_to_sma200": null,
+    "rel_strength_63d": 0.08559148356665991,
+    "avg_volume_20d": 4003815.0,
+    "dollar_volume_20d": 574959231.952
+   },
+   "fundamentals": {
+    "_ok": true,
+    "symbol": "SPCX",
+    "quote_type": "EQUITY",
+    "sector": "Industrials",
+    "industry": "Aerospace & Defense",
+    "employees": 21000,
+    "target_mean": 251.358,
+    "target_high": 800.0,
+    "target_low": 70.0,
+    "recommendation": "buy",
+    "analyst_count": 40.0,
+    "current_price": 150.18,
+    "profit_margin": -0.08613,
+    "operating_margin": 0.01794,
+    "return_on_equity": null,
+    "revenue_growth": 1.614,
+    "earnings_growth": null,
+    "free_cashflow": null,
+    "total_debt": 39217999872.0,
+    "total_cash": 89855000576.0,
+    "debt_to_equity": 22.186,
+    "forward_pe": 45.117523,
+    "trailing_pe": null,
+    "forward_eps": 3.32864,
+    "trailing_eps": 0.23,
+    "peg_ratio": null,
+    "ev_to_ebitda": 171.316,
+    "price_to_book": 11.536334,
+    "market_cap": 2039604183040.0,
+    "beta": null,
+    "next_earnings": "2027-02-09",
+    "_fetched_at": 1797967642.1826737
+   },
+   "llm": {
+    "sentiment": 0.5,
+    "these": "Die Nachrichten zeigen sowohl positive als auch negative Aspekte f\u00fcr SPCX, was eine gemischte Nachrichtslage ergibt.",
+    "katalysatoren": [
+     "Erfolg bei Starship-Testflug",
+     "..."
+    ],
+    "risiken": [
+     "Verlust von Wert durch Verkauf von Anteilen",
+     "...",
+     "Unbestimmtheit der Starship-Startdatum"
+    ],
+    "news_count": 5
+   },
+   "scoring": {
+    "score": 0.8101,
+    "raw_score": 0.8101,
+    "coverage": 1.0,
+    "eligible": true,
+    "components": [
+     {
+      "key": "trend",
+      "label": "Trend & relative St\u00e4rke",
+      "score": 0.81,
+      "weight": 0.133,
+      "reasons": [
+       "EMA9 \u00fcber EMA21",
+       "EMA21 \u00fcber EMA50",
+       "ADX 12 (Trendst\u00e4rke 31 %)",
+       "63 Tage gegen SPY: +8.6 %"
+      ]
+     },
+     {
+      "key": "setup",
+      "label": "Setup-Qualit\u00e4t",
+      "score": 1.0,
+      "weight": 0.237,
+      "reasons": [
+       "Abstand zur EMA21: +1.4 ATR (100 % Eignung)",
+       "RSI 62 (100 % Eignung)",
+       "Luft bis 55-Tage-Hoch: +2.3 ATR"
+      ]
+     },
+     {
+      "key": "volumen",
+      "label": "Volumenbest\u00e4tigung",
+      "score": 0.41,
+      "weight": 0.026,
+      "reasons": [
+       "Tagesvolumen 1.15x des 20-Tage-Schnitts"
+      ]
+     },
+     {
+      "key": "qualitaet",
+      "label": "Fundamentale Qualit\u00e4t",
+      "score": 0.576,
+      "weight": 0.216,
+      "reasons": [
+       "Nettomarge -8.6 %",
+       "Umsatzwachstum 161.4 %",
+       "Verschuldungsgrad 22 % des Eigenkapitals"
+      ]
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertung vs. Branche",
+      "score": 0.0,
+      "weight": 0.021,
+      "reasons": [
+       "Forward-KGV 45.1 = 2.31x Branchenmedian 19.6"
+      ]
+     },
+     {
+      "key": "analysten",
+      "label": "Analysten-R\u00fcckenwind",
+      "score": 0.925,
+      "weight": 0.315,
+      "reasons": [
+       "Konsensziel +62.3 % \u00fcber Kurs",
+       "Empfehlung: buy",
+       "40 Analysten decken den Titel ab"
+      ]
+     },
+     {
+      "key": "sentiment",
+      "label": "News-Sentiment",
+      "score": 0.75,
+      "weight": 0.052,
+      "reasons": [
+       "Stimmung +0.50 aus 5 Meldungen",
+       "Die Nachrichten zeigen sowohl positive als auch negative Aspekte f\u00fcr SPCX, was eine gemischte Nachrichtslage ergibt."
+      ]
+     }
+    ],
+    "penalties": [],
+    "penalty_total": 0.0,
+    "missing": []
+   },
+   "targets": {
+    "price": 154.91,
+    "target": 170.3,
+    "upside_pct": 9.93,
+    "band_low": 154.67,
+    "band_high": 185.92,
+    "sigma": 15.62,
+    "method_spread": 1.61,
+    "methods_used": [
+     "atr",
+     "struktur"
+    ],
+    "methods": [
+     {
+      "key": "atr",
+      "label": "ATR-Projektion",
+      "role": "niveau",
+      "value": 169.49,
+      "steps": [
+       "ATR(14) = 7.09 USD, das sind 4.57 % vom Kurs",
+       "Faktor k = 2.06 \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Industrie",
+       "Ziel = 154.91 + 2.06 x 7.09 = 169.49 USD"
+      ],
+      "note": ""
+     },
+     {
+      "key": "struktur",
+      "label": "Struktur / gemessene Bewegung",
+      "role": "niveau",
+      "value": 171.1,
+      "steps": [
+       "55-Tage-Hoch = 171.10 USD, das sind 16.19 USD \u00fcber dem Kurs 154.91",
+       "Abstand gr\u00f6sser als 1 x ATR (7.09 USD) \u2014 echter Widerstand, nicht Rauschen",
+       "Ziel = 171.10 USD (10.45 %)"
+      ],
+      "note": ""
+     },
+     {
+      "key": "analysten",
+      "label": "Analystenkonsens",
+      "role": "neigung",
+      "value": 251.36,
+      "steps": [
+       "Konsensziel auf 12 Monate: 251.36 USD (40 Analysten)",
+       "Abstand zum Kurs 154.91: 62.26 % (gekappt auf 30.00 %)",
+       "Zeitanteilig auf 15 Handelstage w\u00e4ren das nur 160.65 USD \u2014 deshalb kein eigenes Ziel, sondern Neigung",
+       "Neigung = 30.00 % x 0.30 = 9.00 % auf das Gesamtziel"
+      ],
+      "note": "12-Monats-Sicht. Wirkt als Richtungshinweis, nicht als Kursziel f\u00fcr den Horizont."
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertungsanker",
+      "role": "neigung",
+      "value": 65.14,
+      "steps": [
+       "Erwarteter Gewinn je Aktie (12 Monate): 3.33 USD",
+       "Median-Forward-KGV der Branche Industrie: 19.6",
+       "Fairer Wert = 3.33 x 19.6 = 65.14 USD",
+       "Abweichung zum Kurs: -57.95 % (gekappt auf -30.00 %)",
+       "Neigung = -30.00 % x 0.30 = -9.00 % auf das Gesamtziel"
+      ],
+      "note": "Bewertung wirkt \u00fcber Monate, nicht \u00fcber Wochen \u2014 deshalb nur eine Neigung."
+     }
+    ],
+    "blend_steps": [
+     "Gewichteter Mittelwert der 2 Niveau-Methoden:",
+     "   ATR-Projektion: 169.49 USD x Gewicht 1.00 (50 %)",
+     "   Struktur / gemessene Bewegung: 171.10 USD x Gewicht 1.00 (50 %)",
+     "   = 170.30 USD",
+     "Neigungen: Analysten 30.00 % x 0.30, Bewertung -30.00 % x 0.30 -> Faktor 1.0000 auf den Abstand",
+     "Ziel = 154.91 + 15.39 x 1.0000 = 170.30 USD",
+     "Erwartungsbereich (1 Sigma \u00fcber 15 Tage bei 41.3 % Volatilit\u00e4t): 154.67 bis 185.92 USD"
+    ],
+    "stop": 143.7,
+    "stop_steps": [
+     "Stop-Faktor = 1.58 x ATR \u2014 gemessener Median der Abw\u00e4rtsbewegung",
+     "Stop = 154.91 - 1.58 x 7.09 = 143.70 USD"
+    ],
+    "analyst_tilt": 0.3,
+    "valuation_tilt": -0.3,
+    "horizon_days": 15,
+    "marks": {
+     "ziel_k": 2.058,
+     "stop_k": 1.582,
+     "basis_ziel_k": 2.058,
+     "k_mult": 1.0,
+     "quelle": "kalibriert",
+     "herkunft_text": " \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Industrie"
+    },
+    "risk": 11.21,
+    "reward": 15.39,
+    "reward_risk": 1.37,
+    "ziel_atr": 2.17,
+    "stop_atr": 1.58,
+    "p_ziel_beruehrt": 0.4783,
+    "p_stop_beruehrt": 0.501,
+    "basisquote": {
+     "p_ziel": 0.4087,
+     "p_stop": 0.4662,
+     "p_zeit": 0.125,
+     "erwartung_r": 0.1213,
+     "n": 33552,
+     "quelle": "Industrie",
+     "geklemmt": false
+    },
+    "probability_steps": [
+     "Ziel liegt 2.17 ATR \u00fcber dem Kurs, Stop 1.58 ATR darunter",
+     "Historisch ber\u00fchrt: Ziel in 48 % der F\u00e4lle, Stop in 50 %",
+     "Zuerst erreicht wurde bei diesen Marken das Ziel in 41 %, der Stop in 47 %, Zeitablauf 12 %",
+     "Basisquote einer Zufallsauswahl: +0.121 R je Trade (aus 33'552 Beobachtungen, Branche Industrie)",
+     "Die Analyse muss diese Basisquote schlagen \u2014 sonst ist sie nicht besser als W\u00fcrfeln."
+    ],
+    "analyst_target_12m": 251.36,
+    "analyst_count": 40,
+    "analyst_recommendation": "buy"
+   }
+  },
+  {
+   "symbol": "GOOG",
+   "name": "Alphabet Inc. (Class C)",
+   "sector": "Kommunikation",
+   "score": 0.7976,
+   "coverage": 1.0,
+   "price": 285.48,
+   "target": 308.41,
+   "upside_pct": 8.03,
+   "stop": 270.28,
+   "reward_risk": 1.51,
+   "p_ziel": 0.3702,
+   "basis_erwartung_r": 0.0594,
+   "tradeable": true,
+   "reject_reason": "",
+   "snapshot": {
+    "bars": 275,
+    "date": "2026-12-23",
+    "close": 285.48,
+    "open": 285.72,
+    "high": 286.46,
+    "low": 283.125,
+    "volume": 246508.0,
+    "atr": 9.048587486989613,
+    "atr_pct": 0.03169604696297328,
+    "rsi": 53.54864399565874,
+    "adx": 16.487346221778157,
+    "plus_di": 33.04730828854416,
+    "minus_di": 27.644863017375933,
+    "ema9": 278.6594860832582,
+    "ema21": 279.00300999294916,
+    "ema50": 290.9338949604118,
+    "sma200": 330.9698749999999,
+    "bb_mid": 277.90274999999997,
+    "bb_upper": 298.6544228181127,
+    "bb_lower": 257.1510771818872,
+    "donchian_high20": 297.92,
+    "donchian_low20": 255.86,
+    "donchian_high55": 354.91,
+    "donchian_low55": 255.86,
+    "vol_20d": 0.4010003982625322,
+    "chg_5d": 0.09051320740302149,
+    "chg_21d": 0.021943798102738388,
+    "chg_63d": -0.15722973371907656,
+    "gap_to_sma200": -0.13744415560479606,
+    "rel_strength_63d": -0.11758538225464155,
+    "avg_volume_20d": 622887.0,
+    "dollar_volume_20d": 173285060.52899998
+   },
+   "fundamentals": {
+    "_ok": true,
+    "symbol": "GOOG",
+    "quote_type": "EQUITY",
+    "sector": "Communication Services",
+    "industry": "Internet Content & Information",
+    "employees": 204757,
+    "target_mean": 389.2,
+    "target_high": 460.0,
+    "target_low": 320.0,
+    "recommendation": "strong_buy",
+    "analyst_count": 15.0,
+    "current_price": 285.67,
+    "profit_margin": 0.50031,
+    "operating_margin": 0.33321,
+    "return_on_equity": 0.44286,
+    "revenue_growth": 0.247,
+    "earnings_growth": -0.262,
+    "free_cashflow": -1162499968.0,
+    "total_debt": 150330998784.0,
+    "total_cash": 265098002432.0,
+    "debt_to_equity": 22.187,
+    "forward_pe": 18.470375,
+    "trailing_pe": null,
+    "forward_eps": 15.39839,
+    "trailing_eps": 19.38,
+    "peg_ratio": 0.5,
+    "ev_to_ebitda": 18.423,
+    "price_to_book": 5.325094,
+    "market_cap": 3512027054080.0,
+    "beta": 1.197,
+    "next_earnings": "2027-02-03",
+    "_fetched_at": 1797967805.9010372
+   },
+   "llm": {
+    "sentiment": 0.2,
+    "these": "Die Nachrichten sind gemischt, mit einem positiven Analystenbericht und einem strafrechtlichen Vorwurf an einer Tochtergesellschaft.",
+    "katalysatoren": [
+     "Rosenblatts h\u00f6here Preisprognose stimmt zu.",
+     "..."
+    ],
+    "risiken": [
+     "Waymos Strafverfahren k\u00f6nnte negativ wirken.",
+     "..."
+    ],
+    "news_count": 2
+   },
+   "scoring": {
+    "score": 0.7976,
+    "raw_score": 0.7976,
+    "coverage": 1.0,
+    "eligible": true,
+    "components": [
+     {
+      "key": "trend",
+      "label": "Trend & relative St\u00e4rke",
+      "score": 0.082,
+      "weight": 0.133,
+      "reasons": [
+       "EMA9 unter EMA21",
+       "EMA21 unter EMA50",
+       "Kurs unter 200-Tage-Linie (-13.7 %)",
+       "ADX 16 (Trendst\u00e4rke 41 %)",
+       "63 Tage gegen SPY: -11.8 %"
+      ]
+     },
+     {
+      "key": "setup",
+      "label": "Setup-Qualit\u00e4t",
+      "score": 1.0,
+      "weight": 0.237,
+      "reasons": [
+       "Abstand zur EMA21: +0.7 ATR (100 % Eignung)",
+       "RSI 54 (100 % Eignung)",
+       "Luft bis 55-Tage-Hoch: +7.7 ATR"
+      ]
+     },
+     {
+      "key": "volumen",
+      "label": "Volumenbest\u00e4tigung",
+      "score": 0.0,
+      "weight": 0.026,
+      "reasons": [
+       "Tagesvolumen 0.40x des 20-Tage-Schnitts"
+      ]
+     },
+     {
+      "key": "qualitaet",
+      "label": "Fundamentale Qualit\u00e4t",
+      "score": 0.98,
+      "weight": 0.216,
+      "reasons": [
+       "Nettomarge 50.0 %",
+       "Eigenkapitalrendite 44.3 %",
+       "Umsatzwachstum 24.7 %",
+       "Verschuldungsgrad 22 % des Eigenkapitals"
+      ]
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertung vs. Branche",
+      "score": 0.617,
+      "weight": 0.021,
+      "reasons": [
+       "Forward-KGV 18.5 = 1.20x Branchenmedian 15.4",
+       "PEG 0.50"
+      ]
+     },
+     {
+      "key": "analysten",
+      "label": "Analysten-R\u00fcckenwind",
+      "score": 0.932,
+      "weight": 0.315,
+      "reasons": [
+       "Konsensziel +36.3 % \u00fcber Kurs",
+       "Empfehlung: strong_buy",
+       "15 Analysten decken den Titel ab"
+      ]
+     },
+     {
+      "key": "sentiment",
+      "label": "News-Sentiment",
+      "score": 0.6,
+      "weight": 0.052,
+      "reasons": [
+       "Stimmung +0.20 aus 2 Meldungen",
+       "Die Nachrichten sind gemischt, mit einem positiven Analystenbericht und einem strafrechtlichen Vorwurf an einer Tochtergesellschaft."
+      ]
+     }
+    ],
+    "penalties": [],
+    "penalty_total": 0.0,
+    "missing": []
+   },
+   "targets": {
+    "price": 285.48,
+    "target": 308.41,
+    "upside_pct": 8.03,
+    "band_low": 280.48,
+    "band_high": 336.34,
+    "sigma": 27.93,
+    "method_spread": 10.03,
+    "methods_used": [
+     "atr",
+     "struktur"
+    ],
+    "methods": [
+     {
+      "key": "atr",
+      "label": "ATR-Projektion",
+      "role": "niveau",
+      "value": 302.53,
+      "steps": [
+       "ATR(14) = 9.05 USD, das sind 3.17 % vom Kurs",
+       "Faktor k = 1.88 \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Kommunikation",
+       "Ziel = 285.48 + 1.88 x 9.05 = 302.53 USD"
+      ],
+      "note": ""
+     },
+     {
+      "key": "struktur",
+      "label": "Struktur / gemessene Bewegung",
+      "role": "niveau",
+      "value": 312.55,
+      "steps": [
+       "55-Tage-Hoch = 354.91 USD, das sind 69.43 USD \u00fcber dem Kurs 285.48",
+       "Abstand gr\u00f6sser als 1 x ATR (9.05 USD) \u2014 echter Widerstand, nicht Rauschen",
+       "Ziel = 354.91 USD (24.32 %)",
+       "Gekappt auf 2.99 x ATR \u00fcber dem Kurs = 312.55 USD \u2014 weiter wurde in Kommunikation historisch nur in 30 % der F\u00e4lle gelaufen"
+      ],
+      "note": ""
+     },
+     {
+      "key": "analysten",
+      "label": "Analystenkonsens",
+      "role": "neigung",
+      "value": 389.2,
+      "steps": [
+       "Konsensziel auf 12 Monate: 389.20 USD (15 Analysten)",
+       "Abstand zum Kurs 285.48: 36.33 % (gekappt auf 30.00 %)",
+       "Zeitanteilig auf 15 Handelstage w\u00e4ren das nur 291.65 USD \u2014 deshalb kein eigenes Ziel, sondern Neigung",
+       "Neigung = 30.00 % x 0.30 = 9.00 % auf das Gesamtziel"
+      ],
+      "note": "12-Monats-Sicht. Wirkt als Richtungshinweis, nicht als Kursziel f\u00fcr den Horizont."
+     },
+     {
+      "key": "bewertung",
+      "label": "Bewertungsanker",
+      "role": "neigung",
+      "value": 236.67,
+      "steps": [
+       "Erwarteter Gewinn je Aktie (12 Monate): 15.40 USD",
+       "Median-Forward-KGV der Branche Kommunikation: 15.4",
+       "Fairer Wert = 15.40 x 15.4 = 236.67 USD",
+       "Abweichung zum Kurs: -17.10 %",
+       "Neigung = -17.10 % x 0.30 = -5.13 % auf das Gesamtziel"
+      ],
+      "note": "Bewertung wirkt \u00fcber Monate, nicht \u00fcber Wochen \u2014 deshalb nur eine Neigung."
+     }
+    ],
+    "blend_steps": [
+     "Gewichteter Mittelwert der 2 Niveau-Methoden:",
+     "   ATR-Projektion: 302.53 USD x Gewicht 1.00 (50 %)",
+     "   Struktur / gemessene Bewegung: 312.55 USD x Gewicht 1.00 (50 %)",
+     "   = 307.55 USD",
+     "Neigungen: Analysten 30.00 % x 0.30, Bewertung -17.10 % x 0.30 -> Faktor 1.0387 auf den Abstand",
+     "Ziel = 285.48 + 22.07 x 1.0387 = 308.41 USD",
+     "Erwartungsbereich (1 Sigma \u00fcber 15 Tage bei 40.1 % Volatilit\u00e4t): 280.48 bis 336.34 USD"
+    ],
+    "stop": 270.28,
+    "stop_steps": [
+     "Stop-Faktor = 1.68 x ATR \u2014 gemessener Median der Abw\u00e4rtsbewegung",
+     "Stop = 285.48 - 1.68 x 9.05 = 270.28 USD"
+    ],
+    "analyst_tilt": 0.3,
+    "valuation_tilt": -0.171,
+    "horizon_days": 15,
+    "marks": {
+     "ziel_k": 1.884,
+     "stop_k": 1.68,
+     "basis_ziel_k": 1.884,
+     "k_mult": 1.0,
+     "quelle": "kalibriert",
+     "herkunft_text": " \u2014 gemessener Median der Aufw\u00e4rtsbewegung in Kommunikation"
+    },
+    "risk": 15.2,
+    "reward": 22.93,
+    "reward_risk": 1.51,
+    "ziel_atr": 2.53,
+    "stop_atr": 1.68,
+    "p_ziel_beruehrt": 0.3702,
+    "p_stop_beruehrt": 0.5014,
+    "basisquote": {
+     "p_ziel": 0.3209,
+     "p_stop": 0.4774,
+     "p_zeit": 0.2017,
+     "erwartung_r": 0.0594,
+     "n": 9631,
+     "quelle": "Kommunikation",
+     "geklemmt": false
+    },
+    "probability_steps": [
+     "Ziel liegt 2.53 ATR \u00fcber dem Kurs, Stop 1.68 ATR darunter",
+     "Historisch ber\u00fchrt: Ziel in 37 % der F\u00e4lle, Stop in 50 %",
+     "Zuerst erreicht wurde bei diesen Marken das Ziel in 32 %, der Stop in 48 %, Zeitablauf 20 %",
+     "Basisquote einer Zufallsauswahl: +0.059 R je Trade (aus 9'631 Beobachtungen, Branche Kommunikation)",
+     "Die Analyse muss diese Basisquote schlagen \u2014 sonst ist sie nicht besser als W\u00fcrfeln."
+    ],
+    "analyst_target_12m": 389.2,
+    "analyst_count": 15,
+    "analyst_recommendation": "strong_buy"
+   }
+  }
+ ],
+ "kaeufe": {
+  "ki": [
+   {
+    "symbol": "APH",
+    "name": "Amphenol",
+    "sector": "Technologie",
+    "score": 0.8427,
+    "target": 86.35,
+    "stop": 72.93,
+    "atr_at_entry": 3.298571211042399,
+    "ziel_atr": 2.44,
+    "stop_atr": 1.62,
+    "basis_p_ziel": 0.3764,
+    "basis_erwartung_r": 0.1407,
+    "score_components": {
+     "trend": 0.533,
+     "setup": 1.0,
+     "volumen": 0.0,
+     "qualitaet": 0.833,
+     "bewertung": 0.424,
+     "analysten": 0.959
+    },
+    "target_methods": {
+     "atr": 84.4,
+     "struktur": 88.11
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc. (Class A)",
+    "sector": "Kommunikation",
+    "score": 0.8303,
+    "target": 312.9,
+    "stop": 273.7,
+    "atr_at_entry": 9.319367630251307,
+    "ziel_atr": 2.53,
+    "stop_atr": 1.68,
+    "basis_p_ziel": 0.322,
+    "basis_erwartung_r": 0.0591,
+    "score_components": {
+     "trend": 0.078,
+     "setup": 1.0,
+     "volumen": 0.0,
+     "qualitaet": 0.98,
+     "bewertung": 0.606,
+     "analysten": 1.0
+    },
+    "target_methods": {
+     "atr": 306.92,
+     "struktur": 317.24
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "sector": "Technologie",
+    "score": 0.8245,
+    "target": 497.84,
+    "stop": 437.46,
+    "atr_at_entry": 13.931420030682443,
+    "ziel_atr": 2.71,
+    "stop_atr": 1.62,
+    "basis_p_ziel": 0.3409,
+    "basis_erwartung_r": 0.1548,
+    "score_components": {
+     "trend": 0.39,
+     "setup": 0.972,
+     "volumen": 0.0,
+     "qualitaet": 0.926,
+     "bewertung": 0.428,
+     "analysten": 1.0,
+     "sentiment": 0.35
+    },
+    "target_methods": {
+     "atr": 485.91,
+     "struktur": 506.96
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "TSM",
+    "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+    "sector": "Technologie",
+    "score": 0.8203,
+    "target": 395.64,
+    "stop": 323.94,
+    "atr_at_entry": 15.895399099988794,
+    "ziel_atr": 2.89,
+    "stop_atr": 1.63,
+    "basis_p_ziel": 0.3182,
+    "basis_erwartung_r": 0.1638,
+    "score_components": {
+     "trend": 0.097,
+     "setup": 0.976,
+     "volumen": 0.0,
+     "qualitaet": 0.988,
+     "bewertung": 0.728,
+     "analysten": 0.966
+    },
+    "target_methods": {
+     "atr": 379.23,
+     "struktur": 403.25
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "SPCX",
+    "name": "Space Exploration Technologies Corp. Class A Common Stock",
+    "sector": "Industrie",
+    "score": 0.8101,
+    "target": 170.3,
+    "stop": 143.7,
+    "atr_at_entry": 7.085776928443347,
+    "ziel_atr": 2.17,
+    "stop_atr": 1.58,
+    "basis_p_ziel": 0.4087,
+    "basis_erwartung_r": 0.1213,
+    "score_components": {
+     "trend": 0.81,
+     "setup": 1.0,
+     "volumen": 0.41,
+     "qualitaet": 0.576,
+     "bewertung": 0.0,
+     "analysten": 0.925,
+     "sentiment": 0.75
+    },
+    "target_methods": {
+     "atr": 169.49,
+     "struktur": 171.1
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "GOOG",
+    "name": "Alphabet Inc. (Class C)",
+    "sector": "Kommunikation",
+    "score": 0.7976,
+    "target": 308.41,
+    "stop": 270.28,
+    "atr_at_entry": 9.048587486989613,
+    "ziel_atr": 2.53,
+    "stop_atr": 1.68,
+    "basis_p_ziel": 0.3209,
+    "basis_erwartung_r": 0.0594,
+    "score_components": {
+     "trend": 0.082,
+     "setup": 1.0,
+     "volumen": 0.0,
+     "qualitaet": 0.98,
+     "bewertung": 0.617,
+     "analysten": 0.932,
+     "sentiment": 0.6
+    },
+    "target_methods": {
+     "atr": 302.53,
+     "struktur": 312.55
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   }
+  ],
+  "zufall": [
+   {
+    "symbol": "SPCX",
+    "name": "Space Exploration Technologies Corp. Class A Common Stock",
+    "sector": "Industrie",
+    "score": 0.8101,
+    "target": 170.3,
+    "stop": 143.7,
+    "atr_at_entry": 7.085776928443347,
+    "ziel_atr": 2.17,
+    "stop_atr": 1.58,
+    "basis_p_ziel": 0.4087,
+    "basis_erwartung_r": 0.1213,
+    "score_components": {
+     "trend": 0.81,
+     "setup": 1.0,
+     "volumen": 0.41,
+     "qualitaet": 0.576,
+     "bewertung": 0.0,
+     "analysten": 0.925,
+     "sentiment": 0.75
+    },
+    "target_methods": {
+     "atr": 169.49,
+     "struktur": 171.1
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "C",
+    "name": "Citigroup",
+    "sector": "Finanzen",
+    "score": 0.7173,
+    "target": 119.53,
+    "stop": 107.14,
+    "atr_at_entry": 2.7453720344021315,
+    "ziel_atr": 2.93,
+    "stop_atr": 1.58,
+    "basis_p_ziel": 0.2786,
+    "basis_erwartung_r": 0.1352,
+    "score_components": {
+     "trend": 0.15,
+     "setup": 0.93,
+     "volumen": 0.0,
+     "qualitaet": 0.538,
+     "bewertung": 0.499,
+     "analysten": 0.993
+    },
+    "target_methods": {
+     "atr": 116.81,
+     "struktur": 119.78
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "CLS",
+    "name": "Celestica, Inc.",
+    "sector": "Technologie",
+    "score": 0.8083,
+    "target": 279.19,
+    "stop": 200.82,
+    "atr_at_entry": 16.655481671739807,
+    "ziel_atr": 3.08,
+    "stop_atr": 1.63,
+    "basis_p_ziel": 0.2941,
+    "basis_erwartung_r": 0.1731,
+    "score_components": {
+     "trend": 0.281,
+     "setup": 1.0,
+     "volumen": 0.0,
+     "qualitaet": 0.769,
+     "bewertung": 0.918,
+     "analysten": 0.973
+    },
+    "target_methods": {
+     "atr": 258.75,
+     "struktur": 283.92
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "GL",
+    "name": "Globe Life",
+    "sector": "Finanzen",
+    "score": 0.5791,
+    "target": 150.66,
+    "stop": 137.11,
+    "atr_at_entry": 3.0023976745789613,
+    "ziel_atr": 2.93,
+    "stop_atr": 1.59,
+    "basis_p_ziel": 0.2791,
+    "basis_erwartung_r": 0.135,
+    "score_components": {
+     "trend": 0.2,
+     "setup": 0.469,
+     "volumen": 0.0,
+     "qualitaet": 0.615,
+     "bewertung": 0.866,
+     "analysten": 0.825
+    },
+    "target_methods": {
+     "atr": 147.7,
+     "struktur": 150.95
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "ALAB",
+    "name": "Astera Labs, Inc. Common Stock",
+    "sector": "Technologie",
+    "score": 0.7757,
+    "target": 264.47,
+    "stop": 179.13,
+    "atr_at_entry": 20.150537227930265,
+    "ziel_atr": 2.61,
+    "stop_atr": 1.62,
+    "basis_p_ziel": 0.3537,
+    "basis_erwartung_r": 0.1497,
+    "score_components": {
+     "trend": 0.282,
+     "setup": 1.0,
+     "volumen": 0.0,
+     "qualitaet": 0.98,
+     "bewertung": 0.334,
+     "analysten": 0.918
+    },
+    "target_methods": {
+     "atr": 249.21,
+     "struktur": 279.66
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   },
+   {
+    "symbol": "LHX",
+    "name": "L3Harris",
+    "sector": "Industrie",
+    "score": 0.6596,
+    "target": 284.31,
+    "stop": 265.42,
+    "atr_at_entry": 5.528720117417402,
+    "ziel_atr": 1.83,
+    "stop_atr": 1.58,
+    "basis_p_ziel": 0.4651,
+    "basis_erwartung_r": 0.1003,
+    "score_components": {
+     "trend": 0.665,
+     "setup": 0.89,
+     "volumen": 0.18,
+     "qualitaet": 0.415,
+     "bewertung": 0.313,
+     "analysten": 0.715
+    },
+    "target_methods": {
+     "atr": 285.54,
+     "struktur": 282.16
+    },
+    "regime": {
+     "trend": "aufwaerts",
+     "vix_level": "ruhig"
+    }
+   }
+  ]
+ },
+ "statistik": {
+  "ki": {
+   "depot": "ki",
+   "label": "Depot KI",
+   "equity": 93879.79,
+   "cash": 60776.61,
+   "open_positions": 35,
+   "return_pct": -6.12,
+   "trades": 85,
+   "max_drawdown_pct": -7.0,
+   "win_rate": 14.1,
+   "wins": 12,
+   "losses": 73,
+   "expectancy_r": -1.255,
+   "avg_win_r": 2.214,
+   "avg_loss_r": -1.826,
+   "profit_factor": 0.13,
+   "avg_hold_days": 4.0,
+   "exit_reasons": {
+    "stop_luecke": 43,
+    "stop": 28,
+    "ziel_luecke": 8,
+    "ziel": 6
+   },
+   "total_pnl": -6120.23
+  },
+  "zufall": {
+   "depot": "zufall",
+   "label": "Depot Zufall",
+   "equity": 96589.94,
+   "cash": 69332.88,
+   "open_positions": 28,
+   "return_pct": -3.41,
+   "trades": 92,
+   "max_drawdown_pct": -3.65,
+   "win_rate": 26.1,
+   "wins": 24,
+   "losses": 68,
+   "expectancy_r": -0.785,
+   "avg_win_r": 2.199,
+   "avg_loss_r": -1.838,
+   "profit_factor": 0.34,
+   "avg_hold_days": 4.2,
+   "exit_reasons": {
+    "stop_luecke": 43,
+    "stop": 25,
+    "ziel_luecke": 14,
+    "ziel": 10
+   },
+   "total_pnl": -3410.04
+  }
+ },
+ "seconds": 607.1
+}
