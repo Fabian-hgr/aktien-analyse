@@ -1042,377 +1042,6 @@
  ],
  "pending": [
   {
-   "symbol": "PNW",
-   "name": "Pinnacle West Capital",
-   "sector": "Versorger",
-   "score": 0.4465,
-   "target": 103.17,
-   "stop": 95.8,
-   "atr_at_entry": 1.9027330496105577,
-   "ziel_atr": 2.32,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.3362,
-   "basis_erwartung_r": 0.0538,
-   "score_components": {
-    "trend": 0.303,
-    "setup": 0.579,
-    "volumen": 0.255,
-    "qualitaet": 0.31,
-    "bewertung": 0.32,
-    "analysten": 0.519
-   },
-   "target_methods": {
-    "atr": 102.18,
-    "struktur": 104.02
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-18",
-   "tries": 2
-  },
-  {
-   "symbol": "HAL",
-   "name": "Halliburton",
-   "sector": "Energie",
-   "score": 0.5891,
-   "target": 31.89,
-   "stop": 27.2,
-   "atr_at_entry": 1.0412553295166014,
-   "ziel_atr": 3.1,
-   "stop_atr": 1.4,
-   "basis_p_ziel": 0.2885,
-   "basis_erwartung_r": 0.2802,
-   "score_components": {
-    "trend": 0.141,
-    "setup": 0.563,
-    "volumen": 0.118,
-    "qualitaet": 0.443,
-    "bewertung": 0.83,
-    "analysten": 0.925
-   },
-   "target_methods": {
-    "atr": 30.94,
-    "struktur": 32.07
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-18",
-   "tries": 2
-  },
-  {
-   "symbol": "ETR",
-   "name": "Entergy",
-   "sector": "Versorger",
-   "score": 0.5852,
-   "target": 108.59,
-   "stop": 100.16,
-   "atr_at_entry": 2.187207346709893,
-   "ziel_atr": 2.29,
-   "stop_atr": 1.56,
-   "basis_p_ziel": 0.34,
-   "basis_erwartung_r": 0.0538,
-   "score_components": {
-    "trend": 0.308,
-    "setup": 0.725,
-    "volumen": 0.557,
-    "qualitaet": 0.459,
-    "bewertung": 0.245,
-    "analysten": 0.702
-   },
-   "target_methods": {
-    "atr": 107.5,
-    "struktur": 109.62
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-18",
-   "tries": 2
-  },
-  {
-   "symbol": "RBLX",
-   "name": "Roblox Corporation",
-   "sector": "Kommunikation",
-   "score": 0.4837,
-   "target": 79.64,
-   "stop": 65.4,
-   "atr_at_entry": 3.6084011096930095,
-   "ziel_atr": 2.26,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.3607,
-   "basis_erwartung_r": 0.0474,
-   "score_components": {
-    "trend": 0.986,
-    "setup": 0.612,
-    "volumen": 0.286,
-    "qualitaet": 0.215,
-    "analysten": 0.375
-   },
-   "target_methods": {
-    "atr": 78.23,
-    "struktur": 82.2
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-18",
-   "tries": 2
-  },
-  {
-   "symbol": "PSX",
-   "name": "Phillips 66",
-   "sector": "Energie",
-   "score": 0.684,
-   "target": 265.01,
-   "stop": 230.57,
-   "atr_at_entry": 7.6058787561418955,
-   "ziel_atr": 3.12,
-   "stop_atr": 1.4,
-   "basis_p_ziel": 0.2857,
-   "basis_erwartung_r": 0.2808,
-   "score_components": {
-    "trend": 0.338,
-    "setup": 0.841,
-    "volumen": 0.0,
-    "qualitaet": 0.748,
-    "bewertung": 0.889,
-    "analysten": 0.697
-   },
-   "target_methods": {
-    "atr": 257.88,
-    "struktur": 266.13
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-18",
-   "tries": 2
-  },
-  {
-   "symbol": "SBUX",
-   "name": "Starbucks",
-   "sector": "Konsum zyklisch",
-   "score": 0.5167,
-   "target": 108.8,
-   "stop": 98.59,
-   "atr_at_entry": 2.5437938781173934,
-   "ziel_atr": 2.37,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.3662,
-   "basis_erwartung_r": 0.0902,
-   "score_components": {
-    "trend": 0.715,
-    "setup": 0.636,
-    "volumen": 1.0,
-    "qualitaet": 0.153,
-    "bewertung": 0.012,
-    "analysten": 0.588
-   },
-   "target_methods": {
-    "atr": 107.8,
-    "struktur": 110.63
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-18",
-   "tries": 2
-  },
-  {
-   "symbol": "SMCI",
-   "name": "Supermicro",
-   "sector": "Technologie",
-   "score": 0.7137,
-   "target": 32.0,
-   "stop": 23.01,
-   "atr_at_entry": 1.888702481366554,
-   "ziel_atr": 3.14,
-   "stop_atr": 1.63,
-   "basis_p_ziel": 0.2877,
-   "basis_erwartung_r": 0.1754,
-   "score_components": {
-    "trend": 0.124,
-    "setup": 1.0,
-    "volumen": 0.029,
-    "qualitaet": 0.736,
-    "bewertung": 1.0,
-    "analysten": 0.903
-   },
-   "target_methods": {
-    "atr": 29.76,
-    "struktur": 32.43
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-21",
-   "tries": 2
-  },
-  {
-   "symbol": "URI",
-   "name": "United Rentals",
-   "sector": "Industrie",
-   "score": 0.7533,
-   "target": 1205.76,
-   "stop": 1030.72,
-   "atr_at_entry": 46.005286267515295,
-   "ziel_atr": 2.22,
-   "stop_atr": 1.58,
-   "basis_p_ziel": 0.4008,
-   "basis_erwartung_r": 0.1245,
-   "score_components": {
-    "trend": 0.662,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.688,
-    "bewertung": 0.694,
-    "analysten": 0.702
-   },
-   "target_methods": {
-    "atr": 1198.18,
-    "struktur": 1198.79
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-21",
-   "tries": 2
-  },
-  {
-   "symbol": "XOM",
-   "name": "ExxonMobil",
-   "sector": "Energie",
-   "score": 0.627,
-   "target": 164.34,
-   "stop": 149.13,
-   "atr_at_entry": 3.5757290073116264,
-   "ziel_atr": 2.83,
-   "stop_atr": 1.42,
-   "basis_p_ziel": 0.3322,
-   "basis_erwartung_r": 0.2686,
-   "score_components": {
-    "trend": 0.265,
-    "setup": 0.632,
-    "volumen": 0.539,
-    "qualitaet": 0.671,
-    "bewertung": 0.676,
-    "analysten": 0.748
-   },
-   "target_methods": {
-    "atr": 162.15,
-    "struktur": 165.98
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-21",
-   "tries": 2
-  },
-  {
-   "symbol": "HPQ",
-   "name": "HP Inc.",
-   "sector": "Technologie",
-   "score": 0.4898,
-   "target": 33.44,
-   "stop": 27.68,
-   "atr_at_entry": 1.3401484238466583,
-   "ziel_atr": 2.67,
-   "stop_atr": 1.63,
-   "basis_p_ziel": 0.3461,
-   "basis_erwartung_r": 0.1527,
-   "score_components": {
-    "trend": 0.347,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.417,
-    "bewertung": 0.6,
-    "analysten": 0.215
-   },
-   "target_methods": {
-    "atr": 32.47,
-    "struktur": 33.92
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-21",
-   "tries": 2
-  },
-  {
-   "symbol": "OMC",
-   "name": "Omnicom Group",
-   "sector": "Kommunikation",
-   "score": 0.6442,
-   "target": 93.05,
-   "stop": 82.23,
-   "atr_at_entry": 2.4122608272670982,
-   "ziel_atr": 2.81,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.2857,
-   "basis_erwartung_r": 0.0689,
-   "score_components": {
-    "trend": 0.716,
-    "setup": 0.729,
-    "volumen": 0.738,
-    "qualitaet": 0.448,
-    "bewertung": 0.584,
-    "analysten": 0.68
-   },
-   "target_methods": {
-    "atr": 90.82,
-    "struktur": 93.5
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-21",
-   "tries": 2
-  },
-  {
-   "symbol": "COIN",
-   "name": "Coinbase",
-   "sector": "Finanzen",
-   "score": 0.4591,
-   "target": 111.63,
-   "stop": 82.21,
-   "atr_at_entry": 7.233360213827164,
-   "ziel_atr": 2.48,
-   "stop_atr": 1.58,
-   "basis_p_ziel": 0.3444,
-   "basis_erwartung_r": 0.1197,
-   "score_components": {
-    "trend": 0.2,
-    "setup": 0.557,
-    "volumen": 0.0,
-    "qualitaet": 0.16,
-    "bewertung": 0.0,
-    "analysten": 0.925
-   },
-   "target_methods": {
-    "atr": 107.71,
-    "struktur": 115.54
-   },
-   "regime": {
-    "trend": "abwaerts",
-    "vix_level": "erhoeht"
-   },
-   "order_date": "2026-12-21",
-   "tries": 2
-  },
-  {
    "symbol": "VICI",
    "name": "Vici Properties",
    "sector": "Immobilien",
@@ -1441,7 +1070,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-22",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "PPG",
@@ -1472,7 +1101,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-22",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "MCD",
@@ -1503,7 +1132,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-22",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "PEP",
@@ -1534,7 +1163,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-22",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "DTE",
@@ -1565,7 +1194,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-22",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "VLO",
@@ -1596,7 +1225,7 @@
     "vix_level": "erhoeht"
    },
    "order_date": "2026-12-22",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "JCI",
@@ -1626,7 +1255,8 @@
     "trend": "abwaerts",
     "vix_level": "ruhig"
    },
-   "order_date": "2026-12-23"
+   "order_date": "2026-12-23",
+   "tries": 1
   },
   {
    "symbol": "GEHC",
@@ -1656,7 +1286,8 @@
     "trend": "abwaerts",
     "vix_level": "ruhig"
    },
-   "order_date": "2026-12-23"
+   "order_date": "2026-12-23",
+   "tries": 1
   },
   {
    "symbol": "CI",
@@ -1686,7 +1317,8 @@
     "trend": "abwaerts",
     "vix_level": "ruhig"
    },
-   "order_date": "2026-12-23"
+   "order_date": "2026-12-23",
+   "tries": 1
   },
   {
    "symbol": "KLAC",
@@ -1716,7 +1348,8 @@
     "trend": "abwaerts",
     "vix_level": "ruhig"
    },
-   "order_date": "2026-12-23"
+   "order_date": "2026-12-23",
+   "tries": 1
   },
   {
    "symbol": "GPC",
@@ -1746,7 +1379,8 @@
     "trend": "abwaerts",
     "vix_level": "ruhig"
    },
-   "order_date": "2026-12-23"
+   "order_date": "2026-12-23",
+   "tries": 1
   },
   {
    "symbol": "INTC",
@@ -1776,7 +1410,8 @@
     "trend": "abwaerts",
     "vix_level": "ruhig"
    },
-   "order_date": "2026-12-23"
+   "order_date": "2026-12-23",
+   "tries": 1
   }
  ],
  "closed": [
@@ -7216,6 +6851,14 @@
    "positions": 28,
    "invested_pct": 28.22,
    "return_pct": -3.41
+  },
+  {
+   "date": "2026-12-24",
+   "equity": 96589.94,
+   "cash": 69332.88,
+   "positions": 28,
+   "invested_pct": 28.22,
+   "return_pct": -3.41
   }
  ],
  "skipped": [
@@ -8957,6 +8600,66 @@
   {
    "date": "2026-12-23",
    "symbol": "USB",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PNW",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "HAL",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "ETR",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "RBLX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "PSX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "SBUX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "SMCI",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "URI",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "XOM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "HPQ",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "OMC",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-24",
+   "symbol": "COIN",
    "reason": "Kein Kurs an drei Handelstagen"
   }
  ]
