@@ -1690,6 +1690,189 @@
    },
    "order_date": "2026-12-30",
    "tries": 1
+  },
+  {
+   "symbol": "APH",
+   "name": "Amphenol",
+   "sector": "Technologie",
+   "score": 0.836,
+   "target": 84.39,
+   "stop": 73.2,
+   "atr_at_entry": 2.7584810317700668,
+   "ziel_atr": 2.41,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.3784,
+   "basis_erwartung_r": 0.1237,
+   "score_components": {
+    "trend": 0.506,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.833,
+    "bewertung": 0.423,
+    "analysten": 0.959
+   },
+   "target_methods": {
+    "atr": 82.59,
+    "struktur": 85.96
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-31"
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "Kommunikation",
+   "score": 0.8341,
+   "target": 303.03,
+   "stop": 267.74,
+   "atr_at_entry": 8.31486330180639,
+   "ziel_atr": 2.56,
+   "stop_atr": 1.69,
+   "basis_p_ziel": 0.3166,
+   "basis_erwartung_r": 0.0546,
+   "score_components": {
+    "trend": 0.266,
+    "setup": 0.908,
+    "volumen": 0.078,
+    "qualitaet": 0.98,
+    "bewertung": 0.633,
+    "analysten": 1.0
+   },
+   "target_methods": {
+    "atr": 297.42,
+    "struktur": 306.61
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-31"
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft",
+   "sector": "Technologie",
+   "score": 0.8238,
+   "target": 494.31,
+   "stop": 442.19,
+   "atr_at_entry": 12.126339866732124,
+   "ziel_atr": 2.65,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.3447,
+   "basis_erwartung_r": 0.136,
+   "score_components": {
+    "trend": 0.338,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.926,
+    "bewertung": 0.421,
+    "analysten": 1.0,
+    "sentiment": 0.35
+   },
+   "target_methods": {
+    "atr": 483.46,
+    "struktur": 502.67
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-31"
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "sector": "Technologie",
+   "score": 0.8062,
+   "target": 130.94,
+   "stop": 103.79,
+   "atr_at_entry": 5.83078435260924,
+   "ziel_atr": 3.01,
+   "stop_atr": 1.65,
+   "basis_p_ziel": 0.2986,
+   "basis_erwartung_r": 0.1528,
+   "score_components": {
+    "trend": 0.29,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.79,
+    "bewertung": 0.643,
+    "analysten": 1.0,
+    "sentiment": 0.65
+   },
+   "target_methods": {
+    "atr": 123.63,
+    "struktur": 132.87
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-31"
+  },
+  {
+   "symbol": "ALNY",
+   "name": "Alnylam Pharmaceuticals, Inc. Common Stock",
+   "sector": "Gesundheit",
+   "score": 0.7991,
+   "target": 190.02,
+   "stop": 163.88,
+   "atr_at_entry": 5.866315804701687,
+   "ziel_atr": 2.93,
+   "stop_atr": 1.53,
+   "basis_p_ziel": 0.2803,
+   "basis_erwartung_r": 0.1595,
+   "score_components": {
+    "trend": 0.252,
+    "setup": 1.0,
+    "volumen": 0.0,
+    "qualitaet": 0.864,
+    "bewertung": 0.624,
+    "analysten": 0.925
+   },
+   "target_methods": {
+    "atr": 184.97,
+    "struktur": 191.36
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-31"
+  },
+  {
+   "symbol": "GOOG",
+   "name": "Alphabet Inc. (Class C)",
+   "sector": "Kommunikation",
+   "score": 0.7896,
+   "target": 299.03,
+   "stop": 264.72,
+   "atr_at_entry": 8.067283864463185,
+   "ziel_atr": 2.56,
+   "stop_atr": 1.69,
+   "basis_p_ziel": 0.3157,
+   "basis_erwartung_r": 0.0549,
+   "score_components": {
+    "trend": 0.269,
+    "setup": 0.916,
+    "volumen": 0.0,
+    "qualitaet": 0.98,
+    "bewertung": 0.643,
+    "analysten": 0.932,
+    "sentiment": 0.35
+   },
+   "target_methods": {
+    "atr": 293.52,
+    "struktur": 302.44
+   },
+   "regime": {
+    "trend": "abwaerts",
+    "vix_level": "erhoeht"
+   },
+   "order_date": "2026-12-31"
   }
  ],
  "closed": [
