@@ -1317,382 +1317,6 @@
  ],
  "pending": [
   {
-   "symbol": "APH",
-   "name": "Amphenol",
-   "sector": "Technologie",
-   "score": 0.8427,
-   "target": 86.35,
-   "stop": 72.93,
-   "atr_at_entry": 3.298571211042399,
-   "ziel_atr": 2.44,
-   "stop_atr": 1.62,
-   "basis_p_ziel": 0.3764,
-   "basis_erwartung_r": 0.1407,
-   "score_components": {
-    "trend": 0.533,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.833,
-    "bewertung": 0.424,
-    "analysten": 0.959
-   },
-   "target_methods": {
-    "atr": 84.4,
-    "struktur": 88.11
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-24",
-   "tries": 2
-  },
-  {
-   "symbol": "GOOGL",
-   "name": "Alphabet Inc. (Class A)",
-   "sector": "Kommunikation",
-   "score": 0.8303,
-   "target": 312.9,
-   "stop": 273.7,
-   "atr_at_entry": 9.319367630251307,
-   "ziel_atr": 2.53,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.322,
-   "basis_erwartung_r": 0.0591,
-   "score_components": {
-    "trend": 0.078,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.98,
-    "bewertung": 0.606,
-    "analysten": 1.0
-   },
-   "target_methods": {
-    "atr": 306.92,
-    "struktur": 317.24
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-24",
-   "tries": 2
-  },
-  {
-   "symbol": "MSFT",
-   "name": "Microsoft",
-   "sector": "Technologie",
-   "score": 0.8245,
-   "target": 497.84,
-   "stop": 437.46,
-   "atr_at_entry": 13.931420030682443,
-   "ziel_atr": 2.71,
-   "stop_atr": 1.62,
-   "basis_p_ziel": 0.3409,
-   "basis_erwartung_r": 0.1548,
-   "score_components": {
-    "trend": 0.39,
-    "setup": 0.972,
-    "volumen": 0.0,
-    "qualitaet": 0.926,
-    "bewertung": 0.428,
-    "analysten": 1.0,
-    "sentiment": 0.35
-   },
-   "target_methods": {
-    "atr": 485.91,
-    "struktur": 506.96
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-24",
-   "tries": 2
-  },
-  {
-   "symbol": "TSM",
-   "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
-   "sector": "Technologie",
-   "score": 0.8203,
-   "target": 395.64,
-   "stop": 323.94,
-   "atr_at_entry": 15.895399099988794,
-   "ziel_atr": 2.89,
-   "stop_atr": 1.63,
-   "basis_p_ziel": 0.3182,
-   "basis_erwartung_r": 0.1638,
-   "score_components": {
-    "trend": 0.097,
-    "setup": 0.976,
-    "volumen": 0.0,
-    "qualitaet": 0.988,
-    "bewertung": 0.728,
-    "analysten": 0.966
-   },
-   "target_methods": {
-    "atr": 379.23,
-    "struktur": 403.25
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-24",
-   "tries": 2
-  },
-  {
-   "symbol": "SPCX",
-   "name": "Space Exploration Technologies Corp. Class A Common Stock",
-   "sector": "Industrie",
-   "score": 0.8101,
-   "target": 170.3,
-   "stop": 143.7,
-   "atr_at_entry": 7.085776928443347,
-   "ziel_atr": 2.17,
-   "stop_atr": 1.58,
-   "basis_p_ziel": 0.4087,
-   "basis_erwartung_r": 0.1213,
-   "score_components": {
-    "trend": 0.81,
-    "setup": 1.0,
-    "volumen": 0.41,
-    "qualitaet": 0.576,
-    "bewertung": 0.0,
-    "analysten": 0.925,
-    "sentiment": 0.75
-   },
-   "target_methods": {
-    "atr": 169.49,
-    "struktur": 171.1
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-24",
-   "tries": 2
-  },
-  {
-   "symbol": "GOOG",
-   "name": "Alphabet Inc. (Class C)",
-   "sector": "Kommunikation",
-   "score": 0.7976,
-   "target": 308.41,
-   "stop": 270.28,
-   "atr_at_entry": 9.048587486989613,
-   "ziel_atr": 2.53,
-   "stop_atr": 1.68,
-   "basis_p_ziel": 0.3209,
-   "basis_erwartung_r": 0.0594,
-   "score_components": {
-    "trend": 0.082,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.98,
-    "bewertung": 0.617,
-    "analysten": 0.932,
-    "sentiment": 0.6
-   },
-   "target_methods": {
-    "atr": 302.53,
-    "struktur": 312.55
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-24",
-   "tries": 2
-  },
-  {
-   "symbol": "ALNY",
-   "name": "Alnylam Pharmaceuticals, Inc. Common Stock",
-   "sector": "Gesundheit",
-   "score": 0.8049,
-   "target": 190.61,
-   "stop": 162.16,
-   "atr_at_entry": 6.3909652092366,
-   "ziel_atr": 2.92,
-   "stop_atr": 1.53,
-   "basis_p_ziel": 0.2812,
-   "basis_erwartung_r": 0.1593,
-   "score_components": {
-    "trend": 0.262,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.864,
-    "bewertung": 0.614,
-    "analysten": 0.925
-   },
-   "target_methods": {
-    "atr": 185.14,
-    "struktur": 192.1
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-28",
-   "tries": 2
-  },
-  {
-   "symbol": "ADI",
-   "name": "Analog Devices",
-   "sector": "Technologie",
-   "score": 0.7899,
-   "target": 403.06,
-   "stop": 332.23,
-   "atr_at_entry": 16.435399963850692,
-   "ziel_atr": 2.66,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.3433,
-   "basis_erwartung_r": 0.1365,
-   "score_components": {
-    "trend": 0.34,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.82,
-    "bewertung": 0.449,
-    "analysten": 0.889
-   },
-   "target_methods": {
-    "atr": 389.42,
-    "struktur": 414.21
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-28",
-   "tries": 2
-  },
-  {
-   "symbol": "ORCL",
-   "name": "Oracle Corporation",
-   "sector": "Technologie",
-   "score": 0.7826,
-   "target": 138.73,
-   "stop": 109.86,
-   "atr_at_entry": 6.142040176984778,
-   "ziel_atr": 3.05,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.2936,
-   "basis_erwartung_r": 0.1546,
-   "score_components": {
-    "trend": 0.313,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.79,
-    "bewertung": 0.624,
-    "analysten": 1.0,
-    "sentiment": 0.1
-   },
-   "target_methods": {
-    "atr": 131.23,
-    "struktur": 140.49
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-28",
-   "tries": 2
-  },
-  {
-   "symbol": "DXCM",
-   "name": "Dexcom",
-   "sector": "Gesundheit",
-   "score": 0.7786,
-   "target": 88.31,
-   "stop": 77.61,
-   "atr_at_entry": 2.637509128913262,
-   "ziel_atr": 2.53,
-   "stop_atr": 1.53,
-   "basis_p_ziel": 0.338,
-   "basis_erwartung_r": 0.1494,
-   "score_components": {
-    "trend": 0.538,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.774,
-    "bewertung": 0.092,
-    "analysten": 0.826
-   },
-   "target_methods": {
-    "atr": 87.09,
-    "struktur": 89.97
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-28",
-   "tries": 2
-  },
-  {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "sector": "Technologie",
-   "score": 0.7778,
-   "target": 167.92,
-   "stop": 127.78,
-   "atr_at_entry": 8.539475554341331,
-   "ziel_atr": 3.05,
-   "stop_atr": 1.65,
-   "basis_p_ziel": 0.2936,
-   "basis_erwartung_r": 0.1546,
-   "score_components": {
-    "trend": 0.163,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.988,
-    "bewertung": 0.99,
-    "analysten": 0.925
-   },
-   "target_methods": {
-    "atr": 157.49,
-    "struktur": 170.37
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-28",
-   "tries": 2
-  },
-  {
-   "symbol": "B",
-   "name": "Barrick Mining Corporation",
-   "sector": "Grundstoffe",
-   "score": 0.7763,
-   "target": 39.47,
-   "stop": 33.66,
-   "atr_at_entry": 1.2287301365000733,
-   "ziel_atr": 3.06,
-   "stop_atr": 1.67,
-   "basis_p_ziel": 0.2799,
-   "basis_erwartung_r": 0.1252,
-   "score_components": {
-    "trend": 0.114,
-    "setup": 1.0,
-    "volumen": 0.0,
-    "qualitaet": 0.938,
-    "bewertung": 0.937,
-    "analysten": 0.83
-   },
-   "target_methods": {
-    "atr": 38.15,
-    "struktur": 39.64
-   },
-   "regime": {
-    "trend": "aufwaerts",
-    "vix_level": "ruhig"
-   },
-   "order_date": "2026-12-28",
-   "tries": 2
-  },
-  {
    "symbol": "CLS",
    "name": "Celestica, Inc.",
    "sector": "Technologie",
@@ -1721,7 +1345,7 @@
     "vix_level": "ruhig"
    },
    "order_date": "2026-12-29",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "META",
@@ -1753,7 +1377,7 @@
     "vix_level": "ruhig"
    },
    "order_date": "2026-12-29",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "CEG",
@@ -1784,7 +1408,7 @@
     "vix_level": "ruhig"
    },
    "order_date": "2026-12-29",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "SNDK",
@@ -1815,7 +1439,7 @@
     "vix_level": "ruhig"
    },
    "order_date": "2026-12-29",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "RDDT",
@@ -1846,7 +1470,7 @@
     "vix_level": "ruhig"
    },
    "order_date": "2026-12-29",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "AMAT",
@@ -1877,7 +1501,7 @@
     "vix_level": "ruhig"
    },
    "order_date": "2026-12-29",
-   "tries": 1
+   "tries": 2
   },
   {
    "symbol": "ASML",
@@ -1908,7 +1532,8 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-30"
+   "order_date": "2026-12-30",
+   "tries": 1
   },
   {
    "symbol": "NFLX",
@@ -1938,7 +1563,8 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-30"
+   "order_date": "2026-12-30",
+   "tries": 1
   },
   {
    "symbol": "DVN",
@@ -1968,7 +1594,8 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-30"
+   "order_date": "2026-12-30",
+   "tries": 1
   },
   {
    "symbol": "TXN",
@@ -1999,7 +1626,8 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-30"
+   "order_date": "2026-12-30",
+   "tries": 1
   },
   {
    "symbol": "BLK",
@@ -2029,7 +1657,8 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-30"
+   "order_date": "2026-12-30",
+   "tries": 1
   },
   {
    "symbol": "OXY",
@@ -2059,7 +1688,8 @@
     "trend": "aufwaerts",
     "vix_level": "erhoeht"
    },
-   "order_date": "2026-12-30"
+   "order_date": "2026-12-30",
+   "tries": 1
   }
  ],
  "closed": [
@@ -7188,6 +6818,14 @@
    "positions": 35,
    "invested_pct": 35.26,
    "return_pct": -6.12
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 93879.79,
+   "cash": 60776.61,
+   "positions": 35,
+   "invested_pct": 35.26,
+   "return_pct": -6.12
   }
  ],
  "skipped": [
@@ -9049,6 +8687,66 @@
   {
    "date": "2026-12-30",
    "symbol": "GNRC",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "APH",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "GOOGL",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "MSFT",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "TSM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "SPCX",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "GOOG",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "ALNY",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "ADI",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "ORCL",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "DXCM",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "NVDA",
+   "reason": "Kein Kurs an drei Handelstagen"
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "B",
    "reason": "Kein Kurs an drei Handelstagen"
   }
  ]
